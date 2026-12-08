@@ -11,15 +11,15 @@
     },
     "scale": "number",
     "label_de": "Unveränderliche Personen-ID",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 2110000301.0,
-      "1st Qu.": 2110940401.5,
-      "Median": 2111893002.0,
-      "Mean": 2111894929.6712708,
-      "3rd Qu.": 2112839801.0,
+      "1st Qu.": 2110941476.0,
+      "Median": 2111895901.5,
+      "Mean": 2111896696.4291112,
+      "3rd Qu.": 2112840751.0,
       "Max.": 2113800001.0,
-      "valid": 17303,
+      "valid": 17464,
       "invalid": 0
     }
   },
@@ -35,15 +35,15 @@
     },
     "scale": "number",
     "label_de": "Ursprüngliche Haushalts-ID",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 21100003.0,
-      "1st Qu.": 21109404.0,
-      "Median": 21118930.0,
-      "Mean": 21118949.28359244,
-      "3rd Qu.": 21128398.0,
+      "1st Qu.": 21109414.75,
+      "Median": 21118959.0,
+      "Mean": 21118966.950927623,
+      "3rd Qu.": 21128407.5,
       "Max.": 21138000.0,
-      "valid": 17303,
+      "valid": 17464,
       "invalid": 0
     }
   },
@@ -65,14 +65,14 @@
         false
       ],
       "frequencies": [
-        17303
+        17464
       ]
     },
     "scale": "cat",
     "label_de": "Stichprobe",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
-      "valid": 17303,
+      "valid": 17464,
       "invalid": 0
     }
   },
@@ -96,7 +96,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -108,7 +108,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -138,13 +138,13 @@
         0,
         0,
         0,
-        274,
+        435,
         0
       ]
     },
     "scale": "number",
     "label_de": "Aktuelle Haushalts-ID Welle 1 Teil 1",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 21100003.0,
       "1st Qu.": 21109405.0,
@@ -153,7 +153,7 @@
       "3rd Qu.": 21128402.0,
       "Max.": 21138000.0,
       "valid": 17029,
-      "invalid": 274
+      "invalid": 435
     }
   },
   {
@@ -176,7 +176,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -188,7 +188,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -218,13 +218,13 @@
         0,
         0,
         0,
-        5649,
+        5810,
         0
       ]
     },
     "scale": "number",
     "label_de": "Aktuelle Haushalts-ID Welle 1 Teil 2",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 21100003.0,
       "1st Qu.": 21109452.75,
@@ -233,7 +233,7 @@
       "3rd Qu.": 21128607.0,
       "Max.": 21137991.0,
       "valid": 11654,
-      "invalid": 5649
+      "invalid": 5810
     }
   },
   {
@@ -256,7 +256,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -268,7 +268,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -298,13 +298,13 @@
         0,
         0,
         0,
-        5434,
+        5595,
         0
       ]
     },
     "scale": "number",
     "label_de": "Aktuelle Haushalts-ID Welle 2",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 21100003.0,
       "1st Qu.": 21109434.0,
@@ -313,7 +313,87 @@
       "3rd Qu.": 21128598.0,
       "Max.": 22125622.0,
       "valid": 11869,
-      "invalid": 5434
+      "invalid": 5595
+    }
+  },
+  {
+    "name": "hid23",
+    "dataset": "ppath",
+    "label": "Current Household ID Wave 3",
+    "categories": {
+      "values": [
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1
+      ],
+      "labels": [
+        "[-10] Break-off [only CAWI]",
+        "[-9] Don't want to answer [only CAWI]",
+        "[-8] Question not part of the questionnaires this wave",
+        "[-7] Only available in less restricted edition",
+        "[-6] Version of questionnaire with modified filtering",
+        "[-5] Not included in this version of the questionnaire",
+        "[-4] Inadmissible multiple response",
+        "[-3] Implausible value",
+        "[-2] Does not apply",
+        "[-1] No answer"
+      ],
+      "labels_de": [
+        "[-10] Abbruch [nur CAWI]",
+        "[-9] Möchte ich nicht beantworten [nur CAWI]",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
+        "[-7] Nur in weniger eingeschränkter Edition verfügbar",
+        "[-6] Fragebogenversion mit geänderter Filterführung",
+        "[-5] In Fragebogenversion nicht enthalten",
+        "[-4] Unzulässige Mehrfachantwort",
+        "[-3] Nicht valide",
+        "[-2] Trifft nicht zu",
+        "[-1] Keine Angabe"
+      ],
+      "missings": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "frequencies": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5584,
+        0
+      ]
+    },
+    "scale": "number",
+    "label_de": "Aktuelle Haushalts-ID Welle 3",
+    "study": "scp",
+    "statistics": {
+      "Min.": 21100003.0,
+      "1st Qu.": 21109497.75,
+      "Median": 21119062.5,
+      "Mean": 21125065.658838384,
+      "3rd Qu.": 21128819.0,
+      "Max.": 22250052.0,
+      "valid": 11880,
+      "invalid": 5584
     }
   },
   {
@@ -328,15 +408,15 @@
     },
     "scale": "number",
     "label_de": "Jahr des ersten Kontaktes",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 2021.0,
       "1st Qu.": 2021.0,
       "Median": 2021.0,
-      "Mean": 2021.036814425244,
+      "Mean": 2021.0549129638114,
       "3rd Qu.": 2021.0,
-      "Max.": 2022.0,
-      "valid": 17303,
+      "Max.": 2023.0,
+      "valid": 17464,
       "invalid": 0
     }
   },
@@ -348,19 +428,23 @@
       "values": [
         1,
         2,
-        3
+        3,
+        4
       ],
       "labels": [
         "[1] Wave 1, part 1 (2021/22)",
         "[2] Wave 1, part 2 (2021/22)",
-        "[3] Wave 2 (2022/23)"
+        "[3] Wave 2 (2022/23)",
+        "[4] Wave 3 (2023)"
       ],
       "labels_de": [
         "[1] Welle 1, Teil 1 (2021/22)",
         "[2] Welle 1, Teil 2 (2021/22)",
-        "[3] Welle 2 (2022/23)"
+        "[3] Welle 2 (2022/23)",
+        "[4] Welle 3 (2023)"
       ],
       "missings": [
+        false,
         false,
         false,
         false
@@ -368,14 +452,15 @@
       "frequencies": [
         17029,
         0,
-        274
+        274,
+        161
       ]
     },
     "scale": "cat",
     "label_de": "Welle des ersten Kontaktes",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
-      "valid": 17303,
+      "valid": 17464,
       "invalid": 0
     }
   },
@@ -391,15 +476,15 @@
     },
     "scale": "number",
     "label_de": "Jahr der ersten Befragung",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 2021.0,
       "1st Qu.": 2021.0,
       "Median": 2021.0,
-      "Mean": 2021.0512627868,
+      "Mean": 2021.0692281264314,
       "3rd Qu.": 2021.0,
       "Max.": 2023.0,
-      "valid": 17303,
+      "valid": 17464,
       "invalid": 0
     }
   },
@@ -411,19 +496,23 @@
       "values": [
         1,
         2,
-        3
+        3,
+        4
       ],
       "labels": [
         "[1] Wave 1, part 1 (2021/22)",
         "[2] Wave 1, part 2 (2021/22)",
-        "[3] Wave 2 (2022/23)"
+        "[3] Wave 2 (2022/23)",
+        "[4] Wave 3 (2023)"
       ],
       "labels_de": [
         "[1] Welle 1, Teil 1 (2021/22)",
         "[2] Welle 1, Teil 2 (2021/22)",
-        "[3] Welle 2 (2022/23)"
+        "[3] Welle 2 (2022/23)",
+        "[4] Welle 3 (2023)"
       ],
       "missings": [
+        false,
         false,
         false,
         false
@@ -431,14 +520,15 @@
       "frequencies": [
         17029,
         0,
-        274
+        274,
+        161
       ]
     },
     "scale": "cat",
     "label_de": "Welle der ersten Befragung",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
-      "valid": 17303,
+      "valid": 17464,
       "invalid": 0
     }
   },
@@ -454,15 +544,15 @@
     },
     "scale": "number",
     "label_de": "Jahr des letzten Kontaktes",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 2021.0,
       "1st Qu.": 2021.0,
-      "Median": 2022.0,
-      "Mean": 2021.7117262902386,
-      "3rd Qu.": 2022.0,
+      "Median": 2023.0,
+      "Mean": 2022.3858795235915,
+      "3rd Qu.": 2023.0,
       "Max.": 2023.0,
-      "valid": 17303,
+      "valid": 17464,
       "invalid": 0
     }
   },
@@ -474,19 +564,23 @@
       "values": [
         1,
         2,
-        3
+        3,
+        4
       ],
       "labels": [
         "[1] Wave 1, part 1 (2021/22)",
         "[2] Wave 1, part 2 (2021/22)",
-        "[3] Wave 2 (2022/23)"
+        "[3] Wave 2 (2022/23)",
+        "[4] Wave 3 (2023)"
       ],
       "labels_de": [
         "[1] Welle 1, Teil 1 (2021/22)",
         "[2] Welle 1, Teil 2 (2021/22)",
-        "[3] Welle 2 (2022/23)"
+        "[3] Welle 2 (2022/23)",
+        "[4] Welle 3 (2023)"
       ],
       "missings": [
+        false,
         false,
         false,
         false
@@ -494,14 +588,15 @@
       "frequencies": [
         5370,
         64,
-        11869
+        150,
+        11880
       ]
     },
     "scale": "cat",
     "label_de": "Welle des letzten Kontaktes",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
-      "valid": 17303,
+      "valid": 17464,
       "invalid": 0
     }
   },
@@ -517,15 +612,15 @@
     },
     "scale": "number",
     "label_de": "Jahr der letzten Befragung",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 2021.0,
       "1st Qu.": 2021.0,
       "Median": 2022.0,
-      "Mean": 2021.5871236201815,
-      "3rd Qu.": 2022.0,
+      "Mean": 2022.060352725607,
+      "3rd Qu.": 2023.0,
       "Max.": 2023.0,
-      "valid": 17303,
+      "valid": 17464,
       "invalid": 0
     }
   },
@@ -537,34 +632,39 @@
       "values": [
         1,
         2,
-        3
+        3,
+        4
       ],
       "labels": [
         "[1] Wave 1, part 1 (2021/22)",
         "[2] Wave 1, part 2 (2021/22)",
-        "[3] Wave 2 (2022/23)"
+        "[3] Wave 2 (2022/23)",
+        "[4] Wave 3 (2023)"
       ],
       "labels_de": [
         "[1] Welle 1, Teil 1 (2021/22)",
         "[2] Welle 1, Teil 2 (2021/22)",
-        "[3] Welle 2 (2022/23)"
+        "[3] Welle 2 (2022/23)",
+        "[4] Welle 3 (2023)"
       ],
       "missings": [
+        false,
         false,
         false,
         false
       ],
       "frequencies": [
-        7291,
-        1370,
-        8642
+        7102,
+        988,
+        1382,
+        7992
       ]
     },
     "scale": "cat",
     "label_de": "Welle der letzten Befragung",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
-      "valid": 17303,
+      "valid": 17464,
       "invalid": 0
     }
   },
@@ -591,7 +691,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -606,7 +706,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -643,18 +743,18 @@
         0,
         0,
         0,
-        197,
-        8391,
-        8674,
+        195,
+        8473,
+        8755,
         41
       ]
     },
     "scale": "cat",
     "label_de": "Geschlecht",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
-      "valid": 17106,
-      "invalid": 197
+      "valid": 17269,
+      "invalid": 195
     }
   },
   {
@@ -679,15 +779,15 @@
         false
       ],
       "frequencies": [
-        17113,
-        190
+        17230,
+        234
       ]
     },
     "scale": "cat",
     "label_de": "Flag Geschlecht",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
-      "valid": 17303,
+      "valid": 17464,
       "invalid": 0
     }
   },
@@ -796,7 +896,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -893,7 +993,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -1108,10 +1208,10 @@
         29,
         26,
         36,
-        59,
-        82,
+        60,
+        83,
         79,
-        86,
+        87,
         99,
         177,
         178,
@@ -1121,72 +1221,72 @@
         186,
         124,
         147,
-        183,
+        185,
         217,
         233,
-        295,
-        266,
-        274,
-        314,
+        296,
+        268,
+        275,
+        315,
         307,
-        323,
-        300,
         324,
-        299,
-        342,
-        337,
-        354,
+        300,
+        325,
+        301,
+        344,
+        338,
+        357,
         369,
-        372,
-        381,
-        394,
-        363,
-        343,
-        332,
-        297,
-        280,
-        288,
-        237,
-        202,
-        211,
+        374,
+        384,
+        399,
+        364,
+        346,
+        336,
+        299,
+        282,
+        289,
+        242,
+        207,
+        213,
         176,
         184,
+        223,
+        192,
         221,
-        191,
-        220,
-        246,
-        233,
-        241,
-        254,
-        225,
-        253,
-        259,
-        288,
-        284,
-        274,
-        266,
-        258,
-        249,
-        222,
-        203,
-        197,
-        221,
-        224,
-        235,
-        217,
-        246,
-        246,
+        250,
         234,
-        171,
-        21,
-        2
+        245,
+        255,
+        226,
+        257,
+        260,
+        293,
+        286,
+        279,
+        269,
+        261,
+        254,
+        226,
+        206,
+        201,
+        223,
+        226,
+        235,
+        223,
+        251,
+        247,
+        235,
+        175,
+        41,
+        13
       ]
     },
     "scale": "cat",
     "label_de": "Geburtsjahr",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
-      "valid": 17062,
+      "valid": 17223,
       "invalid": 241
     }
   },
@@ -1212,15 +1312,15 @@
         false
       ],
       "frequencies": [
-        17024,
-        279
+        17140,
+        324
       ]
     },
     "scale": "cat",
     "label_de": "Flag Geburtsjahr",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
-      "valid": 17303,
+      "valid": 17464,
       "invalid": 0
     }
   },
@@ -1246,7 +1346,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -1260,7 +1360,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -1295,17 +1395,17 @@
         0,
         0,
         0,
-        264,
-        15526,
-        1513
+        267,
+        15666,
+        1531
       ]
     },
     "scale": "cat",
     "label_de": "In Deutschland geboren",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
-      "valid": 17039,
-      "invalid": 264
+      "valid": 17197,
+      "invalid": 267
     }
   },
   {
@@ -1324,34 +1424,6 @@
         -3,
         -2,
         -1,
-        1921,
-        1922,
-        1923,
-        1924,
-        1925,
-        1926,
-        1927,
-        1928,
-        1929,
-        1930,
-        1931,
-        1932,
-        1933,
-        1934,
-        1935,
-        1936,
-        1937,
-        1938,
-        1939,
-        1940,
-        1941,
-        1942,
-        1943,
-        1944,
-        1945,
-        1946,
-        1947,
-        1948,
         1949,
         1950,
         1951,
@@ -1430,7 +1502,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -1438,34 +1510,6 @@
         "[-3] Implausible value",
         "[-2] Does not apply",
         "[-1] No answer",
-        "[1921] 1921 and before",
-        "[1922] 1922",
-        "[1923] 1923",
-        "[1924] 1924",
-        "[1925] 1925",
-        "[1926] 1926",
-        "[1927] 1927",
-        "[1928] 1928",
-        "[1929] 1929",
-        "[1930] 1930",
-        "[1931] 1931",
-        "[1932] 1932",
-        "[1933] 1933",
-        "[1934] 1934",
-        "[1935] 1935",
-        "[1936] 1936",
-        "[1937] 1937",
-        "[1938] 1938",
-        "[1939] 1939",
-        "[1940] 1940",
-        "[1941] 1941",
-        "[1942] 1942",
-        "[1943] 1943",
-        "[1944] 1944",
-        "[1945] 1945",
-        "[1946] 1946",
-        "[1947] 1947",
-        "[1948] 1948",
         "[1949] 1949",
         "[1950] 1950",
         "[1951] 1951",
@@ -1544,7 +1588,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -1552,34 +1596,6 @@
         "[-3] Nicht valide",
         "[-2] Trifft nicht zu",
         "[-1] Keine Angabe",
-        "[1921] 1921 und früher",
-        "[1922] 1922",
-        "[1923] 1923",
-        "[1924] 1924",
-        "[1925] 1925",
-        "[1926] 1926",
-        "[1927] 1927",
-        "[1928] 1928",
-        "[1929] 1929",
-        "[1930] 1930",
-        "[1931] 1931",
-        "[1932] 1932",
-        "[1933] 1933",
-        "[1934] 1934",
-        "[1935] 1935",
-        "[1936] 1936",
-        "[1937] 1937",
-        "[1938] 1938",
-        "[1939] 1939",
-        "[1940] 1940",
-        "[1941] 1941",
-        "[1942] 1942",
-        "[1943] 1943",
-        "[1944] 1944",
-        "[1945] 1945",
-        "[1946] 1946",
-        "[1947] 1947",
-        "[1948] 1948",
         "[1949] 1949",
         "[1950] 1950",
         "[1951] 1951",
@@ -1739,34 +1755,6 @@
         false,
         false,
         false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
-        false,
         false
       ],
       "frequencies": [
@@ -1778,36 +1766,8 @@
         0,
         0,
         0,
-        15526,
-        264,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        15666,
+        267,
         1,
         3,
         1,
@@ -1835,7 +1795,7 @@
         13,
         3,
         9,
-        9,
+        10,
         16,
         9,
         10,
@@ -1848,48 +1808,48 @@
         19,
         17,
         32,
-        46,
+        47,
         60,
         25,
         29,
         22,
-        38,
         39,
+        40,
         28,
         21,
         31,
-        28,
-        51,
+        31,
+        52,
         31,
         32,
         20,
         27,
         23,
-        15,
         16,
+        17,
         14,
         16,
         23,
         20,
-        25,
+        26,
         29,
         30,
-        115,
+        116,
         72,
-        58,
-        54,
+        59,
+        55,
         60,
         42,
-        13,
-        1
+        14,
+        4
       ]
     },
     "scale": "cat",
     "label_de": "Jahr der Einwanderung nach Deutschland",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
-      "valid": 1513,
-      "invalid": 15790
+      "valid": 1531,
+      "invalid": 15933
     }
   },
   {
@@ -2162,7 +2122,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -2424,7 +2384,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -2955,7 +2915,7 @@
         0,
         0,
         0,
-        293,
+        296,
         22,
         11,
         0,
@@ -2967,7 +2927,7 @@
         2,
         4,
         4,
-        38,
+        39,
         0,
         0,
         0,
@@ -3039,11 +2999,11 @@
         3,
         0,
         1,
-        15526,
-        5,
+        15666,
+        6,
         0,
         0,
-        14,
+        15,
         0,
         0,
         0,
@@ -3055,20 +3015,20 @@
         0,
         0,
         0,
-        2,
+        3,
         17,
         0,
-        37,
+        38,
         8,
         25,
         17,
         5,
         2,
-        27,
+        28,
         1,
         0,
         1,
-        88,
+        89,
         2,
         3,
         1,
@@ -3081,8 +3041,8 @@
         6,
         0,
         3,
-        0,
-        12,
+        1,
+        14,
         1,
         0,
         0,
@@ -3119,7 +3079,7 @@
         5,
         0,
         0,
-        2,
+        3,
         0,
         0,
         0,
@@ -3140,7 +3100,7 @@
         0,
         0,
         90,
-        100,
+        101,
         0,
         0,
         0,
@@ -3164,7 +3124,7 @@
         1,
         10,
         1,
-        14,
+        15,
         0,
         1,
         0,
@@ -3172,7 +3132,7 @@
         0,
         0,
         3,
-        20,
+        21,
         87,
         6,
         10,
@@ -3182,14 +3142,14 @@
         0,
         1,
         6,
-        111,
+        113,
         0,
         0,
         0,
         1,
         39,
         11,
-        4,
+        5,
         22,
         0,
         0,
@@ -3198,7 +3158,7 @@
         29,
         0,
         0,
-        1,
+        2,
         4,
         3,
         0,
@@ -3210,10 +3170,10 @@
     },
     "scale": "cat",
     "label_de": "Herkunftsland",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
-      "valid": 17010,
-      "invalid": 293
+      "valid": 17168,
+      "invalid": 296
     }
   },
   {
@@ -3240,7 +3200,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -3256,7 +3216,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -3295,19 +3255,19 @@
         0,
         0,
         0,
-        956,
-        12186,
-        1819,
-        2337,
+        959,
+        12290,
+        1844,
+        2366,
         5
       ]
     },
     "scale": "cat",
     "label_de": "Migrationshintergrund",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
-      "valid": 16347,
-      "invalid": 956
+      "valid": 16505,
+      "invalid": 959
     }
   },
   {
@@ -3333,7 +3293,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -3348,7 +3308,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -3384,7 +3344,7 @@
         0,
         0,
         0,
-        274,
+        435,
         0,
         11063,
         5212,
@@ -3393,10 +3353,10 @@
     },
     "scale": "cat",
     "label_de": "Akt. Stichprobenregion Welle 1 Teil 1",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "valid": 17029,
-      "invalid": 274
+      "invalid": 435
     }
   },
   {
@@ -3422,7 +3382,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -3437,7 +3397,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -3473,7 +3433,7 @@
         0,
         0,
         0,
-        274,
+        435,
         0,
         11063,
         5212,
@@ -3482,10 +3442,10 @@
     },
     "scale": "cat",
     "label_de": "Akt. Stichprobenregion Welle 1 Teil 2",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "valid": 17029,
-      "invalid": 274
+      "invalid": 435
     }
   },
   {
@@ -3511,7 +3471,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -3526,7 +3486,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -3562,7 +3522,7 @@
         0,
         0,
         0,
-        5434,
+        5595,
         0,
         7749,
         3552,
@@ -3571,10 +3531,99 @@
     },
     "scale": "cat",
     "label_de": "Akt. Stichprobenregion Welle 2",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "valid": 11869,
-      "invalid": 5434
+      "invalid": 5595
+    }
+  },
+  {
+    "name": "sampreg_scp23",
+    "dataset": "ppath",
+    "label": "Current Sample Region Wave 3",
+    "categories": {
+      "values": [
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        1,
+        2,
+        3
+      ],
+      "labels": [
+        "[-10] Break-off [only CAWI]",
+        "[-9] Don't want to answer [only CAWI]",
+        "[-8] Question not part of the questionnaires this wave",
+        "[-7] Only available in less restricted edition",
+        "[-6] Version of questionnaire with modified filtering",
+        "[-5] Not included in this version of the questionnaire",
+        "[-4] Inadmissible multiple response",
+        "[-3] Implausible value",
+        "[-2] Does not apply",
+        "[-1] No answer",
+        "[1] Western Germany",
+        "[2] Eastern Germany",
+        "[3] Berlin"
+      ],
+      "labels_de": [
+        "[-10] Abbruch [nur CAWI]",
+        "[-9] Möchte ich nicht beantworten [nur CAWI]",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
+        "[-7] Nur in weniger eingeschränkter Edition verfügbar",
+        "[-6] Fragebogenversion mit geänderter Filterführung",
+        "[-5] In Fragebogenversion nicht enthalten",
+        "[-4] Unzulässige Mehrfachantwort",
+        "[-3] Nicht valide",
+        "[-2] Trifft nicht zu",
+        "[-1] Keine Angabe",
+        "[1] Westdeutschland",
+        "[2] Ostdeutschland",
+        "[3] Berlin"
+      ],
+      "missings": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "frequencies": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5584,
+        0,
+        7759,
+        3550,
+        571
+      ]
+    },
+    "scale": "cat",
+    "label_de": "Akt. Stichprobenregion Welle 3",
+    "study": "scp",
+    "statistics": {
+      "valid": 11880,
+      "invalid": 5584
     }
   }
 ]

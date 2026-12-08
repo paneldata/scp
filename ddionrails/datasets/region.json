@@ -1,5 +1,29 @@
 [
   {
+    "name": "pid",
+    "dataset": "region",
+    "label": "Never Changing Person ID",
+    "categories": {
+      "values": [],
+      "labels": [],
+      "missings": [],
+      "frequencies": []
+    },
+    "scale": "number",
+    "label_de": "Unveränderliche Personen-ID",
+    "study": "scp",
+    "statistics": {
+      "Min.": 0.0,
+      "1st Qu.": 0.0,
+      "Median": 0.0,
+      "Mean": 0.0,
+      "3rd Qu.": 0.0,
+      "Max.": 0.0,
+      "valid": 0,
+      "invalid": 0
+    }
+  },
+  {
     "name": "hid",
     "dataset": "region",
     "label": "Current Household ID",
@@ -11,7 +35,7 @@
     },
     "scale": "number",
     "label_de": "Aktuelle Haushalts-ID",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 0.0,
       "1st Qu.": 0.0,
@@ -35,7 +59,7 @@
     },
     "scale": "number",
     "label_de": "Ursprüngliche Haushalts-ID",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 0.0,
       "1st Qu.": 0.0,
@@ -55,19 +79,23 @@
       "values": [
         1,
         2,
-        3
+        3,
+        4
       ],
       "labels": [
         "[1] Wave 1, part 1 (2021/22)",
         "[2] Wave 1, part 2 (2021/22)",
-        "[3] Wave 2 (2022/23)"
+        "[3] Wave 2 (2022/23)",
+        "[4] Wave 3 (2023)"
       ],
       "labels_de": [
         "[1] Welle 1, Teil 1 (2021/22)",
         "[2] Welle 1, Teil 2 (2021/22)",
-        "[3] Welle 2 (2022/23)"
+        "[3] Welle 2 (2022/23)",
+        "[4] Welle 3 (2023)"
       ],
       "missings": [
+        false,
         false,
         false,
         false
@@ -75,12 +103,13 @@
       "frequencies": [
         0,
         0,
+        0,
         0
       ]
     },
     "scale": "cat",
     "label_de": "Erhebungswelle",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "valid": 0,
       "invalid": 0
@@ -122,7 +151,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -150,7 +179,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -234,7 +263,7 @@
     },
     "scale": "cat",
     "label_de": "Bundesland",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "valid": 0,
       "invalid": 0
@@ -276,7 +305,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -304,7 +333,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -388,7 +417,7 @@
     },
     "scale": "cat",
     "label_de": "NUTS-Systematik Level 1 (Bundesländer)",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "valid": 0,
       "invalid": 0
@@ -445,7 +474,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -488,7 +517,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -617,7 +646,7 @@
     },
     "scale": "cat",
     "label_de": "Regierungsbezirk",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "valid": 0,
       "invalid": 0
@@ -681,7 +710,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -731,7 +760,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -881,7 +910,7 @@
     },
     "scale": "cat",
     "label_de": "NUTS-Systematik Level 2 (Regierungsbezirke etc.)",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "valid": 0,
       "invalid": 0
@@ -1308,7 +1337,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -1721,7 +1750,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -2960,7 +2989,7 @@
     },
     "scale": "cat",
     "label_de": "Kreiskennziffer",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "valid": 0,
       "invalid": 0
@@ -3387,7 +3416,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -3800,7 +3829,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -5039,7 +5068,7 @@
     },
     "scale": "cat",
     "label_de": "Rekodierte Kreiskennziffer (Gebietsstand 31.12.2019)",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "valid": 0,
       "invalid": 0
@@ -5466,7 +5495,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -5879,7 +5908,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -7118,7 +7147,7 @@
     },
     "scale": "cat",
     "label_de": "NUTS-Systematik Level 3 (Kreise und Städte)",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "valid": 0,
       "invalid": 0
@@ -7240,7 +7269,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -7348,7 +7377,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -7672,7 +7701,7 @@
     },
     "scale": "cat",
     "label_de": "Raumordnungsregion seit 1996",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "valid": 0,
       "invalid": 0
@@ -7698,7 +7727,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -7710,7 +7739,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -7746,7 +7775,7 @@
     },
     "scale": "number",
     "label_de": "Postleitzahl",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 0.0,
       "1st Qu.": 0.0,
@@ -7785,7 +7814,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -7804,7 +7833,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -7861,7 +7890,7 @@
     },
     "scale": "cat",
     "label_de": "Gemeindegrößenklasse (politisch)",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "valid": 0,
       "invalid": 0
@@ -7904,7 +7933,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -7933,7 +7962,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -8020,7 +8049,7 @@
     },
     "scale": "cat",
     "label_de": "Gemeinde-/Kreis-/Regionstyp",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "valid": 0,
       "invalid": 0
@@ -8056,7 +8085,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -8078,7 +8107,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -8144,7 +8173,7 @@
     },
     "scale": "cat",
     "label_de": "Gemeindetyp nach BIK-Region",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "valid": 0,
       "invalid": 0
@@ -8170,7 +8199,7 @@
       "labels": [
         "[-10] Break-off [only CAWI]",
         "[-9] Don't want to answer [only CAWI]",
-        "[-8] Question not part of the survey program this year",
+        "[-8] Question not part of the questionnaires this wave",
         "[-7] Only available in less restricted edition",
         "[-6] Version of questionnaire with modified filtering",
         "[-5] Not included in this version of the questionnaire",
@@ -8182,7 +8211,7 @@
       "labels_de": [
         "[-10] Abbruch [nur CAWI]",
         "[-9] Möchte ich nicht beantworten [nur CAWI]",
-        "[-8] Frage in diesem Jahr nicht Teil des Frageprogramms",
+        "[-8] Frage in dieser Erhebungswelle nicht Teil des Frageprogramms",
         "[-7] Nur in weniger eingeschränkter Edition verfügbar",
         "[-6] Fragebogenversion mit geänderter Filterführung",
         "[-5] In Fragebogenversion nicht enthalten",
@@ -8218,7 +8247,7 @@
     },
     "scale": "number",
     "label_de": "Gemeindekennziffer",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 0.0,
       "1st Qu.": 0.0,
@@ -8242,7 +8271,7 @@
     },
     "scale": "54",
     "label_de": "Name der Gemeinde",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {}
   }
 ]

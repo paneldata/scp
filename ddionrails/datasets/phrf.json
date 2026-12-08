@@ -11,15 +11,15 @@
     },
     "scale": "number",
     "label_de": "Unveränderliche Personen-ID",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 2110000301.0,
-      "1st Qu.": 2110936802.0,
-      "Median": 2111889601.0,
-      "Mean": 2111895671.5282028,
-      "3rd Qu.": 2112845001.0,
+      "1st Qu.": 2110936501.0,
+      "Median": 2111890401.0,
+      "Mean": 2111896096.8290176,
+      "3rd Qu.": 2112847101.0,
       "Max.": 2113800001.0,
-      "valid": 34837,
+      "valid": 42829,
       "invalid": 0
     }
   },
@@ -35,15 +35,15 @@
     },
     "scale": "number",
     "label_de": "Aktuelle Haushalts-ID",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 21100003.0,
-      "1st Qu.": 21109368.0,
-      "Median": 21118899.0,
-      "Mean": 21119128.932600398,
-      "3rd Qu.": 21128460.0,
-      "Max.": 22125622.0,
-      "valid": 34837,
+      "1st Qu.": 21109371.0,
+      "Median": 21118935.0,
+      "Mean": 21120461.883163277,
+      "3rd Qu.": 21128514.0,
+      "Max.": 22250051.0,
+      "valid": 42829,
       "invalid": 0
     }
   },
@@ -59,15 +59,15 @@
     },
     "scale": "number",
     "label_de": "Ursprüngliche Haushalts-ID",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 21100003.0,
-      "1st Qu.": 21109368.0,
-      "Median": 21118896.0,
-      "Mean": 21118956.701926112,
-      "3rd Qu.": 21128450.0,
+      "1st Qu.": 21109365.0,
+      "Median": 21118904.0,
+      "Mean": 21118960.954703588,
+      "3rd Qu.": 21128471.0,
       "Max.": 21138000.0,
-      "valid": 34837,
+      "valid": 42829,
       "invalid": 0
     }
   },
@@ -79,19 +79,23 @@
       "values": [
         1,
         2,
-        3
+        3,
+        4
       ],
       "labels": [
         "[1] Wave 1, part 1 (2021/22)",
         "[2] Wave 1, part 2 (2021/22)",
-        "[3] Wave 2 (2022/23)"
+        "[3] Wave 2 (2022/23)",
+        "[4] Wave 3 (2023)"
       ],
       "labels_de": [
         "[1] Welle 1, Teil 1 (2021/22)",
         "[2] Welle 1, Teil 2 (2021/22)",
-        "[3] Welle 2 (2022/23)"
+        "[3] Welle 2 (2022/23)",
+        "[4] Welle 3 (2023)"
       ],
       "missings": [
+        false,
         false,
         false,
         false
@@ -99,14 +103,15 @@
       "frequencies": [
         17027,
         9168,
-        8642
+        8642,
+        7992
       ]
     },
     "scale": "cat",
     "label_de": "Erhebungswelle",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
-      "valid": 34837,
+      "valid": 42829,
       "invalid": 0
     }
   },
@@ -122,15 +127,15 @@
     },
     "scale": "number",
     "label_de": "Inverse Ziehungswahrscheinlichkeit AP",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 0.0,
       "1st Qu.": 0.0,
-      "Median": 1612.620634920635,
-      "Mean": 1337.143255601666,
+      "Median": 905.8849368816105,
+      "Mean": 1312.8248573034716,
       "3rd Qu.": 2297.7783182192907,
       "Max.": 2297.7783182192916,
-      "valid": 34837,
+      "valid": 42829,
       "invalid": 0
     }
   },
@@ -146,15 +151,15 @@
     },
     "scale": "number",
     "label_de": "Inverse Ziehungswahrscheinlichkeit",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 0.0,
       "1st Qu.": 453.1925964355469,
       "Median": 1149.13916015625,
-      "Mean": 995.6358032226562,
+      "Mean": 984.516845703125,
       "3rd Qu.": 1149.13916015625,
       "Max.": 2297.7783203125,
-      "valid": 34837,
+      "valid": 42829,
       "invalid": 0
     }
   },
@@ -170,15 +175,15 @@
     },
     "scale": "number",
     "label_de": "Hochrechnungsfaktor",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 107.98843820544649,
-      "1st Qu.": 1899.8270625591786,
-      "Median": 3568.8586393271758,
-      "Mean": 5956.468410023822,
-      "3rd Qu.": 7233.065698850117,
-      "Max.": 87190.67297734672,
-      "valid": 34837,
+      "1st Qu.": 1964.9992329219183,
+      "Median": 3761.034578417793,
+      "Mean": 6442.538700413272,
+      "3rd Qu.": 7722.154754156346,
+      "Max.": 105785.83347568553,
+      "valid": 42829,
       "invalid": 0
     }
   },
@@ -194,15 +199,15 @@
     },
     "scale": "number",
     "label_de": "Hochrechnungsfaktor AP",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 0.0,
       "1st Qu.": 0.0,
-      "Median": 4346.858964163897,
-      "Mean": 5956.468410023829,
-      "3rd Qu.": 7536.428858248718,
-      "Max.": 124303.05352946375,
-      "valid": 34837,
+      "Median": 4395.454599336799,
+      "Mean": 6442.538700413275,
+      "3rd Qu.": 7943.196739767859,
+      "Max.": 142213.84277983732,
+      "valid": 42829,
       "invalid": 0
     }
   },
@@ -218,15 +223,15 @@
     },
     "scale": "number",
     "label_de": "Inverse Bleibewahrscheinlichkeit ",
-    "study": "soep-fgz",
+    "study": "scp",
     "statistics": {
       "Min.": 0.0,
       "1st Qu.": 0.0,
-      "Median": 0.0,
-      "Mean": 0.7517993450164795,
-      "3rd Qu.": 1.329461932182312,
+      "Median": 1.093356728553772,
+      "Mean": 0.8131820559501648,
+      "3rd Qu.": 1.2859930992126465,
       "Max.": 7.498714923858643,
-      "valid": 34837,
+      "valid": 42829,
       "invalid": 0
     }
   }
