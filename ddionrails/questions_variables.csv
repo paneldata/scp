@@ -463,7 +463,6 @@ scp,p,pfatherocc01,w2,Q115v,pfatherocc01
 scp,p,pfatherocc02,w2,Q115v_a,pfatherocc02
 scp,p,pfatherocc03,w2,Q115v_b,pfatherocc03
 scp,p,pfatherocc04,w2,Q115v_c,pfatherocc04
-scp,p,pfatherocc05,w2,Q115v_d,pfatherocc05
 scp,p,pfathothcount,w2,Q112v,pfathothcount
 scp,p,pfeelnow01,w1_2,Q2,pfeelnow01
 scp,p,pfeelnow02,w1_2,Q2,pfeelnow02
@@ -734,7 +733,6 @@ scp,p,pmotherocc01,w2,Q115m,pmotherocc01
 scp,p,pmotherocc02,w2,Q115m_a,pmotherocc02
 scp,p,pmotherocc03,w2,Q115m_b,pmotherocc03
 scp,p,pmotherocc04,w2,Q115m_c,pmotherocc04
-scp,p,pmotherocc05,w2,Q115m_d,pmotherocc05
 scp,p,pmothothcount,w2,Q112m,pmothothcount
 scp,p,pnarcism01,w1_2,Q25,pnarcism01
 scp,p,pnarcism02,w1_2,Q25,pnarcism02
@@ -846,8 +844,6 @@ scp,p,pschwartz20,w1_2,Q24,pschwartz20
 scp,p,pschwartz21,w1_2,Q24,pschwartz21
 scp,p,pselfeffic01,w2,Q16,pselfeffic01
 scp,p,pselfeffic02,w2,Q16,pselfeffic02
-scp,p,pselfemp,w2,Q104,pselfemp_n
-scp,p,pselfemp,w2,Q64,pselfemp
 scp,p,pshorttime,w2,Q71,pshorttime
 scp,p,pshorttime,w2,Q95,pshorttime_n
 scp,p,psoccoh01,w1_2,Q3,psoccoh01
@@ -1121,6 +1117,8 @@ scp,pgen,pgriscm01,w1_2,Q24,pschwartz18
 scp,pgen,pgriscm01,w1_2,Q24,pschwartz19
 scp,pgen,pgriscm01,w1_2,Q24,pschwartz20
 scp,pgen,pgriscm01,w1_2,Q24,pschwartz21
+scp,pgen,pgriscm01,w1_2,Q51,hhhsize
+scp,pgen,pgriscm01,w1_2,Q78,hhhincnet
 scp,pgen,pgriscm02,w1_1,Q34,pedu01
 scp,pgen,pgriscm02,w1_1,Q35,pedu02
 scp,pgen,pgriscm02,w1_2,Q24,pschwartz01
@@ -1144,6 +1142,8 @@ scp,pgen,pgriscm02,w1_2,Q24,pschwartz18
 scp,pgen,pgriscm02,w1_2,Q24,pschwartz19
 scp,pgen,pgriscm02,w1_2,Q24,pschwartz20
 scp,pgen,pgriscm02,w1_2,Q24,pschwartz21
+scp,pgen,pgriscm02,w1_2,Q51,hhhsize
+scp,pgen,pgriscm02,w1_2,Q78,hhhincnet
 scp,pgen,pgriscm03,w1_1,Q34,pedu01
 scp,pgen,pgriscm03,w1_1,Q35,pedu02
 scp,pgen,pgriscm03,w1_2,Q24,pschwartz01
@@ -1167,6 +1167,8 @@ scp,pgen,pgriscm03,w1_2,Q24,pschwartz18
 scp,pgen,pgriscm03,w1_2,Q24,pschwartz19
 scp,pgen,pgriscm03,w1_2,Q24,pschwartz20
 scp,pgen,pgriscm03,w1_2,Q24,pschwartz21
+scp,pgen,pgriscm03,w1_2,Q51,hhhsize
+scp,pgen,pgriscm03,w1_2,Q78,hhhincnet
 scp,pgen,pgriscm04,w1_1,Q34,pedu01
 scp,pgen,pgriscm04,w1_1,Q35,pedu02
 scp,pgen,pgriscm04,w1_2,Q24,pschwartz01
@@ -1190,6 +1192,8 @@ scp,pgen,pgriscm04,w1_2,Q24,pschwartz18
 scp,pgen,pgriscm04,w1_2,Q24,pschwartz19
 scp,pgen,pgriscm04,w1_2,Q24,pschwartz20
 scp,pgen,pgriscm04,w1_2,Q24,pschwartz21
+scp,pgen,pgriscm04,w1_2,Q51,hhhsize
+scp,pgen,pgriscm04,w1_2,Q78,hhhincnet
 scp,pgen,pgriscm05,w1_1,Q34,pedu01
 scp,pgen,pgriscm05,w1_1,Q35,pedu02
 scp,pgen,pgriscm05,w1_2,Q24,pschwartz01
@@ -1213,6 +1217,8 @@ scp,pgen,pgriscm05,w1_2,Q24,pschwartz18
 scp,pgen,pgriscm05,w1_2,Q24,pschwartz19
 scp,pgen,pgriscm05,w1_2,Q24,pschwartz20
 scp,pgen,pgriscm05,w1_2,Q24,pschwartz21
+scp,pgen,pgriscm05,w1_2,Q51,hhhsize
+scp,pgen,pgriscm05,w1_2,Q78,hhhincnet
 scp,pgen,pgriscm06,w1_1,Q34,pedu01
 scp,pgen,pgriscm06,w1_1,Q35,pedu02
 scp,pgen,pgriscm06,w1_2,Q24,pschwartz01
@@ -1236,6 +1242,8 @@ scp,pgen,pgriscm06,w1_2,Q24,pschwartz18
 scp,pgen,pgriscm06,w1_2,Q24,pschwartz19
 scp,pgen,pgriscm06,w1_2,Q24,pschwartz20
 scp,pgen,pgriscm06,w1_2,Q24,pschwartz21
+scp,pgen,pgriscm06,w1_2,Q51,hhhsize
+scp,pgen,pgriscm06,w1_2,Q78,hhhincnet
 scp,pgen,pgriscm07,w1_1,Q34,pedu01
 scp,pgen,pgriscm07,w1_1,Q35,pedu02
 scp,pgen,pgriscm07,w1_2,Q24,pschwartz01
@@ -1259,6 +1267,8 @@ scp,pgen,pgriscm07,w1_2,Q24,pschwartz18
 scp,pgen,pgriscm07,w1_2,Q24,pschwartz19
 scp,pgen,pgriscm07,w1_2,Q24,pschwartz20
 scp,pgen,pgriscm07,w1_2,Q24,pschwartz21
+scp,pgen,pgriscm07,w1_2,Q51,hhhsize
+scp,pgen,pgriscm07,w1_2,Q78,hhhincnet
 scp,pgen,pgriscm08,w1_1,Q34,pedu01
 scp,pgen,pgriscm08,w1_1,Q35,pedu02
 scp,pgen,pgriscm08,w1_2,Q24,pschwartz01
@@ -1282,6 +1292,8 @@ scp,pgen,pgriscm08,w1_2,Q24,pschwartz18
 scp,pgen,pgriscm08,w1_2,Q24,pschwartz19
 scp,pgen,pgriscm08,w1_2,Q24,pschwartz20
 scp,pgen,pgriscm08,w1_2,Q24,pschwartz21
+scp,pgen,pgriscm08,w1_2,Q51,hhhsize
+scp,pgen,pgriscm08,w1_2,Q78,hhhincnet
 scp,pgen,pgriscmilieu,w1_1,Q34,pedu01
 scp,pgen,pgriscmilieu,w1_1,Q35,pedu02
 scp,pgen,pgriscmilieu,w1_2,Q24,pschwartz01
@@ -1305,6 +1317,8 @@ scp,pgen,pgriscmilieu,w1_2,Q24,pschwartz18
 scp,pgen,pgriscmilieu,w1_2,Q24,pschwartz19
 scp,pgen,pgriscmilieu,w1_2,Q24,pschwartz20
 scp,pgen,pgriscmilieu,w1_2,Q24,pschwartz21
+scp,pgen,pgriscmilieu,w1_2,Q51,hhhsize
+scp,pgen,pgriscmilieu,w1_2,Q78,hhhincnet
 scp,pgen,pgsiops08_scp,w2,Q102,poccupation_n
 scp,pgen,pgsiops08_scp,w2,Q62,poccupation
 scp,pgen,pgstib_scp_v1,w1_1,Q36,pempstat1
