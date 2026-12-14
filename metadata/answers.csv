@@ -204,7 +204,7 @@ scp,w1_1,236,6,"Self-employed in trade, hospitality, crafts, industry, services,
 scp,w1_1,236,7,"Self-employed in trade, hospitality, crafts, industry, services, also Me Incorporated or GDR Producers‘ Cooperative member with five or more employees","Selbstständige/r im Handel, Gastgewerbe, im Handwerk, in der Industrie, der Dienstleistung, auch Ich-AG oder PGH-Mitglied mit 5 und mehr Mitarbeitenden"
 scp,w1_1,237,1,... a private flat or house?,"... in einer privaten Wohnung, einem privaten Haus?"
 scp,w1_1,237,2,... a shared flat with joint or separate funds?,... in einer Wohngemeinschaft mit gemeinsamer oder getrennter Kasse?
-scp,w1_1,237,3,"... shared accommocation such as a monastery, a homeless shelter or a refugee hostel?","... in einer Gemeinschaftsunterkunft wie zum Beispiel einem Kloster, einer Obdachlosenunterkunft oder einem Flüchtlingswohnheim?"
+scp,w1_1,237,3,"... shared accommodation such as a monastery, a homeless shelter or a refugee hostel?","... in einer Gemeinschaftsunterkunft wie zum Beispiel einem Kloster, einer Obdachlosenunterkunft oder einem Flüchtlingswohnheim?"
 scp,w1_1,237,4,"... a retirement or nursing home or home for the disabled where you do not run an independent household, i.e. do not manage your own affairs?","... in einem Seniorenheim, Altenheim, Pflegeheim oder Behindertenheim, in dem Sie keinen eigenständigen Haushalt führen, also nicht eigenständig wirtschaften?"
 scp,w1_1,239,1,Self-employed and liberal professions,Selbstständige und freie Berufe
 scp,w1_1,239,2,Civil servant,Beamte
@@ -272,6 +272,466 @@ scp,w1_1,interviewsprache,5,English,Englisch
 scp,w1_1,intvollst,1,Completed,Vollständig
 scp,w1_1,intvollst,2,"Break-off, compl. criteria achieved","Abgebrochen, Vollst.-Kriterium erreicht"
 scp,w1_1,intvollst,3,"Break-off, compl. criteria not achieved","Abgebrochen, Vollst.-Kriterium nicht erreicht"
+scp,w3,1+99,1,Yes,Ja
+scp,w3,1+99,2,No,Nein
+scp,w3,5,1,Not at all,Überhaupt nicht
+scp,w3,5,2,Rather not,Eher nicht
+scp,w3,5,3,In part,Teils-teils
+scp,w3,5,4,Rather so,Eher schon
+scp,w3,5,5,Totally,Voll und ganz
+scp,w3,6,1,Disagree completely,Stimme überhaupt nicht zu
+scp,w3,6,2,Disagree,Stimme eher nicht zu
+scp,w3,6,3,Neither agree nor disagree,Teils-teils
+scp,w3,6,4,Agree,Stimme eher zu
+scp,w3,6,5,Agree completely,Stimme voll und ganz zu
+scp,w3,7,1,Very rarely,Sehr selten
+scp,w3,7,2,Seldom,Selten
+scp,w3,7,3,Sometimes,Manchmal
+scp,w3,7,4,Often,Oft
+scp,w3,7,5,Very often,Sehr oft
+scp,w3,9,0,0 Not at all valuable or useful,0 Überhaupt nicht wertvoll und nützlich
+scp,w3,9,1,1,1
+scp,w3,9,2,2,2
+scp,w3,9,3,3,3
+scp,w3,9,4,4,4
+scp,w3,9,5,5,5
+scp,w3,9,6,6,6
+scp,w3,9,7,7,7
+scp,w3,9,8,8,8
+scp,w3,9,9,9,9
+scp,w3,9,10,10 Completely valuable and useful,10 Vollkommen wertvoll und nützlich
+scp,w3,10,1,Not at all worried,Überhaupt nicht besorgt
+scp,w3,10,2,Not very worried,Nicht sehr besorgt
+scp,w3,10,3,Somewhat worried,Etwas besorgt
+scp,w3,10,4,Very worried,Sehr besorgt
+scp,w3,10,5,Extremely worried,Äußerst besorgt
+scp,w3,11,1,Not at all convinced,Überhaupt nicht überzeugt
+scp,w3,11,2,Not too convinced,Wenig überzeugt
+scp,w3,11,3,In part,Teilweise überzeugt
+scp,w3,11,4,Somewhat convinced,Ziemlich überzeugt
+scp,w3,11,5,Very convinced,Voll und ganz überzeugt
+scp,w3,12,0,0 Not at all affected,0 Überhaupt nicht betroffen
+scp,w3,12,1,1,1
+scp,w3,12,2,2,2
+scp,w3,12,3,3,3
+scp,w3,12,4,4,4
+scp,w3,12,5,5,5
+scp,w3,12,6,6,6
+scp,w3,12,7,7,7
+scp,w3,12,8,8,8
+scp,w3,12,9,9,9
+scp,w3,12,10,10 Very affected,10 Sehr betroffen
+scp,w3,14,0,0 Completely dissatisfied,0 Ganz und gar unzufrieden
+scp,w3,14,1,1,1
+scp,w3,14,2,2,2
+scp,w3,14,3,3,3
+scp,w3,14,4,4,4
+scp,w3,14,5,5,5
+scp,w3,14,6,6,6
+scp,w3,14,7,7,7
+scp,w3,14,8,8,8
+scp,w3,14,9,9,9
+scp,w3,14,10,10 Completely satisfied,10 Ganz und gar zufrieden
+scp,w3,15,1,Very much less than my fair share,Viel weniger als meinen gerechten Anteil
+scp,w3,15,2,Somewhat less than my fair share,Etwas weniger als meinen gerechten Anteil
+scp,w3,15,3,My fair share,Meinen gerechten Anteil
+scp,w3,15,4,Somewhat more than my fair share,Etwas mehr als meinen gerechten Anteil
+scp,w3,15,5,Very much more than my fair share,Viel mehr als meinen gerechten Anteil
+scp,w3,198_2,10,10 Top,10 Oben
+scp,w3,198_2,9,9,9
+scp,w3,198_2,8,8,8
+scp,w3,198_2,7,7,7
+scp,w3,198_2,6,6,6
+scp,w3,198_2,5,5,5
+scp,w3,198_2,4,4,4
+scp,w3,198_2,3,3,3
+scp,w3,198_2,2,2,2
+scp,w3,198_2,1,1 Bottom,1 Unten
+scp,w3,16,1,Very unlikely,Sehr unwahrscheinlich
+scp,w3,16,2,Rather unlikely,Eher unwahrscheinlich
+scp,w3,16,3,Rather likely,Eher wahrscheinlich
+scp,w3,16,4,Very likely,Sehr wahrscheinlich
+scp,w3,17,0,0 No trust at all,0 Vertraue überhaupt nicht
+scp,w3,17,1,1,1
+scp,w3,17,2,2,2
+scp,w3,17,3,3,3
+scp,w3,17,4,4,4
+scp,w3,17,5,5,5
+scp,w3,17,6,6,6
+scp,w3,17,7,7,7
+scp,w3,17,8,8,8
+scp,w3,17,9,9,9
+scp,w3,17,10,10 Complete trust,10 Vertraue voll und ganz
+scp,w3,18,1,SPD,SPD
+scp,w3,18,2,CDU/CSU,CDU/CSU
+scp,w3,18,3,FDP,FDP
+scp,w3,18,4,Bündnis 90/Die Grünen,Bündnis 90/Die Grünen
+scp,w3,18,5,Die Linke,Die Linke
+scp,w3,18,6,Alternative für Deutschland (AfD),Alternative für Deutschland (AfD)
+scp,w3,18,7,NPD/Republikaner/Die Rechte,NPD/Republikaner/Die Rechte
+scp,w3,18,8,Other,Andere
+scp,w3,18,9,I would not vote,Würde nicht wählen
+scp,w3,18,10,I am not eligible to vote,Bin nicht wahlberechtigt
+scp,w3,19,0,0 Very unlikeable,0 Sehr unsympathisch
+scp,w3,19,1,1,1
+scp,w3,19,2,2,2
+scp,w3,19,3,3,3
+scp,w3,19,4,4,4
+scp,w3,19,5,5,5
+scp,w3,19,6,6,6
+scp,w3,19,7,7,7
+scp,w3,19,8,8,8
+scp,w3,19,9,9,9
+scp,w3,19,10,10 Very likeable,10 Sehr sympathisch
+scp,w3,20,1,None,Keiner
+scp,w3,20,2,Very few of them,Wenige von ihnen
+scp,w3,20,3,Several of them,Einige von ihnen
+scp,w3,20,4,Many of them,Viele von ihnen
+scp,w3,20,5,Most of them,Die meisten
+scp,w3,20,6,All of them,Alle
+scp,w3,20,7,Don't know,Weiß nicht
+scp,w3,22,0,0 You can’t be too careful,0 Man kann nicht vorsichtig genug sein
+scp,w3,22,1,1,1
+scp,w3,22,2,2,2
+scp,w3,22,3,3,3
+scp,w3,22,4,4,4
+scp,w3,22,5,5,5
+scp,w3,22,6,6,6
+scp,w3,22,7,7,7
+scp,w3,22,8,8,8
+scp,w3,22,9,9,9
+scp,w3,22,10,10 Most people can be trusted,10 Den meisten Menschen kann man vertrauen
+scp,w3,23,1,Never,Nie
+scp,w3,23,2,Seldom,Selten
+scp,w3,23,3,Sometimes,Manchmal
+scp,w3,23,4,Often,Oft
+scp,w3,23,5,Always,Immer
+scp,w3,23a,1,Never,Nie
+scp,w3,23a,2,Seldom,Selten
+scp,w3,23a,3,Sometimes,Manchmal
+scp,w3,23a,4,Often,Oft
+scp,w3,23a,5,Always,Immer
+scp,w3,23a,6,I don't work,Habe keine Arbeit
+scp,w3,24,1,Does not apply at all,Trifft überhaupt nicht zu
+scp,w3,24,2,Rather does not apply,Trifft eher nicht zu
+scp,w3,24,3,Partly-partly,Teils-teils
+scp,w3,24,4,Rather applies,Trifft eher zu
+scp,w3,24,5,Applies completely,Trifft voll und ganz zu
+scp,w3,25,1,Daily,Täglich
+scp,w3,25,2,At least one time a week,Mindestens 1 Mal pro Woche
+scp,w3,25,3,At least one time a month,Mindestens 1 Mal pro Monat
+scp,w3,25,4,Less frequently,Seltener
+scp,w3,25,5,Never,Nie
+scp,w3,26,1,Very good,Sehr gut
+scp,w3,26,2,Good,Gut
+scp,w3,26,3,Satisfatory,Zufriedenstellend
+scp,w3,26,4,Less good,Weniger gut
+scp,w3,26,5,Bad,Schlecht
+scp,w3,27,1,Male,Männlich
+scp,w3,27,2,Female,Weiblich
+scp,w3,27,3,Diverse,Divers
+scp,w3,28,1,Married,Verheiratet
+scp,w3,28,2,Registered same-sex partnership,Eingetragene gleichgeschlechtliche Partnerschaft
+scp,w3,28,3,"Single, I’ve never been married",Ledig (war nie verheiratet)
+scp,w3,28,4,Divorced,Geschieden
+scp,w3,28,5,Registered same-sex partnership annulled,Eingetragene gleichgeschlechtliche Partnerschaft aufgehoben
+scp,w3,28,6,Widowed,Verwitwet
+scp,w3,28,7,Life partner from registered same-sex partnership deceased,Lebenspartner/-in aus eingetragener gleichgeschlechtlicher Partnerschaft verstorben
+scp,w3,29,1,Less than 20,Unter 20
+scp,w3,29,2,20-49,20-49
+scp,w3,29,3,50-64,50-64
+scp,w3,29,4,65-79,65-79
+scp,w3,29,5,80-100,80-100
+scp,w3,30,1,Lower secondary school,"Hauptschulabschluss, Volksschulabschluss, DDR 8. oder 9. Klasse"
+scp,w3,30,2,"Secondary school, O-level, or equivalent qualification",Realschulabschluss/Mittlere Reife oder gleichwertiger Abschluss
+scp,w3,30,3,Polytechnic secondary school,Polytechnische Oberschule der DDR mit Abschluss der 10. Klasse
+scp,w3,30,4,"Advanced technical certificate, higher secondary vocational school","Fachhochschulreife, Abschluss Fachoberschule"
+scp,w3,30,5,"High school, A-level, general or subject-linked higher education entrance qualification",Abitur/Allgemeine oder fachgebundene Hochschulreife
+scp,w3,30,6,Other school leaving certificate,Sonstiger Schulabschluss
+scp,w3,30,7,Currently a full-time student attending general school,"Aktuell Schüler/in, besuche eine allgemeinbildende Vollzeitschule"
+scp,w3,30,8,Left school without graduating,Von der Schule abgegangen ohne Schulabschluss
+scp,w3,31,1,Vocational-in-company training (apprenticeship),Beruflich-betriebliche Ausbildung (Lehre)
+scp,w3,31,2,Professional qualification from a vocational-school and training programme,Berufsqualifizierender Abschluss einer beruflich-schulischen Ausbildung
+scp,w3,31,3,Preparatory service for the intermediate civil service in public administration,Vorbereitungsdienst für den mittleren Dienst in der öffentlichen Verwaltung
+scp,w3,31,4,Completion of one-year training at a healthcare school,Abschluss einer einjährigen Ausbildung an einer Schule des Gesundheitswesens
+scp,w3,31,5,Completion of two-to-three years training at a healthcare school,Abschluss einer zwei-bis dreijährigen Ausbildung an einer Schule des Gesundheitswesens
+scp,w3,31,6,Completion of training as a care worker,Abschluss einer Ausbildung zum Erzieher/zur Erzieherin
+scp,w3,31,7,Graduation from a technical school in GDR,Abschluss einer Fachschule der DDR
+scp,w3,31,8,"Graduation from a technical school, master craftsperson school, administration and business academy, or technical academy","Abschluss einer Fach-, Meister-, Technikerschule, Verwaltungs- und Wirtschaftsakademie oder Fachakademie "
+scp,w3,31,9,Bachelor,Bachelor
+scp,w3,31,10,"Diploma, Master, Magister, State examination","Diplom, Master, Magister, Staatsexamen"
+scp,w3,31,11,PhD,Promotion/Ph.D.
+scp,w3,31,12,Other degree,Sonstiger Abschluss
+scp,w3,31,13,"Still in vocational training (in vocational preparation year, apprenticeship, internship, study)","Noch in beruflicher Ausbildung (in Berufsvorbereitungsjahr, Ausbildung, Praktikum, Studium)"
+scp,w3,31,14,"Currently a student in a vocationally oriented college, technical college, or similar","Aktuell Schüler/in in berufsorientierter Aufbau-, Fachschule oder Ähnliches"
+scp,w3,31,15,"No vocational qualification, not in vocational training",Keinen beruflichen Abschluss/nicht in beruflicher Ausbildung
+scp,w3,32,1,"Yes, Mini-Job (up to 520 euros)","Ja, Mini-Job (bis 520 Euro)"
+scp,w3,32,2,"Yes, Midi-Job (520 to 1.600 euros)","Ja, Midi-Job (über 520 bis 1.600 Euro)"
+scp,w3,32,3,No,Nein
+scp,w3,33,1,Self-Employed,Selbständige und freie Berufe
+scp,w3,33,2,Civil Servant,Beamte
+scp,w3,33,3,White Collar Worker,Angestellte
+scp,w3,33,4,Blue Collar Worker,Arbeiter
+scp,w3,33,5,Apprentice,Auszubildende und Praktikanten
+scp,w3,34,1,Self-employed or cooperative farmer,Selbständige/r Landwirt/-in bzw. Genossenschaftsbauer/-bäuerin
+scp,w3,34,2,"Academics in a freelance profession (doctor, lawyer, tax consultant, etc.) with no employees","Akademiker/-in in freiem Beruf (Arzt/Ärztin, Rechtsanwalt/-anwältin, Steuerberater/-in u.Ä.) mit keinen weiteren Mitarbeitenden"
+scp,w3,34,3,"Academics in a freelance profession (doctor, lawyer, tax consultant, etc.) with 1 employee","Akademiker/-in in freiem Beruf (Arzt/Ärztin, Rechtsanwalt/-anwältin, Steuerberater/-in u.Ä.) mit 1 Mitarbeitenden"
+scp,w3,34,4,"Academics in a freelance profession (doctor, lawyer, tax consultant, etc.) with 2 to 4 employees","Akademiker/-in in freiem Beruf (Arzt/Ärztin, Rechtsanwalt/-anwältin, Steuerberater/-in u.Ä.) mit 2 bis 4 Mitarbeitenden"
+scp,w3,34,5,"Academics in a freelance profession (doctor, lawyer, tax consultant, etc.) with 5 to 9 employees","Akademiker/-in in freiem Beruf (Arzt/Ärztin, Rechtsanwalt/-anwältin, Steuerberater/-in u.Ä.) mit 5 bis 9 Mitarbeitenden"
+scp,w3,34,6,"Academics in a freelance profession (doctor, lawyer, tax consultant, etc.) with 10 or more employees","Akademiker/-in in freiem Beruf (Arzt/Ärztin, Rechtsanwalt/-anwältin, Steuerberater/-in u.Ä.) mit 10 und mehr Mitarbeitenden"
+scp,w3,34,7,"Self-employed in trade, hospitality in the craft, in industry, the service, also Ich-AG or PGH member with no employees","Selbständige/r im Handel, Gastgewerbe im Handwerk, in der Industrie, der Dienstleistung, auch Ich-AG oder PGH-Mitglied mit keinen weiteren Mitarbeitenden"
+scp,w3,34,8,"Self-employed in trade, hospitality in the craft, in industry, the service, also Ich-AG or PGH member with 1 employee","Selbständige/r im Handel, Gastgewerbe im Handwerk, in der Industrie, der Dienstleistung, auch Ich-AG oder PGH-Mitglied mit 1 Mitarbeitenden"
+scp,w3,34,9,"Self-employed in trade, hospitality in the craft, in industry, the service, also Ich-AG or PGH member with 2 to 4 employees","Selbständige/r im Handel, Gastgewerbe im Handwerk, in der Industrie, der Dienstleistung, auch Ich-AG oder PGH-Mitglied mit 2 bis 4 Mitarbeitenden"
+scp,w3,34,10,"Self-employed in trade, hospitality in the craft, in industry, the service, also Ich-AG or PGH member with 5 to 9 employees","Selbständige/r im Handel, Gastgewerbe im Handwerk, in der Industrie, der Dienstleistung, auch Ich-AG oder PGH-Mitglied mit 5 bis 9 Mitarbeitenden"
+scp,w3,34,11,"Self-employed in trade, hospitality in the craft, in industry, the service, also Ich-AG or PGH member with 10 or more employees","Selbständige/r im Handel, Gastgewerbe im Handwerk, in der Industrie, der Dienstleistung, auch Ich-AG oder PGH-Mitglied mit 10 und mehr Mitarbeitenden"
+scp,w3,35,1,Lower level,Einfacher Dienst
+scp,w3,35,2,Middle level,Mittlerer Dienst
+scp,w3,35,3,Upper level,Gehobener Dienst
+scp,w3,35,4,Executive level,Höherer Dienst
+scp,w3,36,1,"Employee that follows general instructions (e.g. salesperson, data typist, secretarial assistant, care assistant)","Angestellte/r mit ausführender Tätigkeit nach allgemeiner Anweisung (z.B. Verkäufer/-in, Datentypist/-in, Sekretariatsassistent/-in, Pflegehelfer/-in)"
+scp,w3,36,2,"Employee working as professional who follows instructions (e.g. clerk, accountant, technical draftsperson)","Angestellte/r mit einer qualifizierten Tätigkeit, die nach Anweisung erledigt wird  (z.B. Sachbearbeiter/-in, Buchhalter/-in, technische/r Zeichner/-in)"
+scp,w3,36,3,"Employee who works independently and is responsible for personnel (e.g. research assistant, authorised signatory, head of a department, master craftsman in an employment relationship)","Angestellte/r mit eigenständiger Leistung in verantwortlicher Tätigkeit bzw. mit Fachverantwortung für Personal (z.B. wissenschaftliche/r Mitarbeiter/-in, Prokurist/-in, Abteilungsleiter/-in bzw. Meister/-in im Angestelltenverhältnis)"
+scp,w3,36,4,"Employee with comprehensive management responsibilities and decision-making powers (e.g. director, managing director, board member)","Angestellte/r mit umfassenden Führungsaufgaben und Entscheidungsbefugnissen (z.B. Direktor/-in, Geschäftsführer/-in, Mitglied des Vorstandes)"
+scp,w3,37,1,Unskilled worker,Ungelernte/r Arbeiter/-in
+scp,w3,37,2,Semi-skilled worker,Angelernte/r Arbeiter/-in
+scp,w3,37,3,Skilled/specialist worker,Gelernte/r und Facharbeiter/-in
+scp,w3,37,4,"Foreman, group leader","Vorarbeiter/-in, Kolonnenführer/-in"
+scp,w3,37,5,Master craftsperson (Meister/Polier),"Meister/-in, Polier/-in"
+scp,w3,38,1,Permanent contract,Unbefristeten Arbeitsvertrag
+scp,w3,38,2,Fixed-term contract,Befristetes Arbeitsverhältnis
+scp,w3,38,3,Not applicable/do not have an employment contract,Trifft nicht zu/habe keinen Arbeitsvertrag
+scp,w3,39,1,fewer than 5 employees,Unter 5 Beschäftigte
+scp,w3,39,2,5 to 10 employees,5 bis 10 Beschäftigte
+scp,w3,39,3,11-19 employees,11 bis unter 20 Beschäftigte
+scp,w3,39,4,20-99 employees,20 bis unter 100 Beschäftigte
+scp,w3,39,5,100-199 employees,100 bis unter 200 Beschäftigte
+scp,w3,39,6,200-1.999 employees,200 bis unter 2.000 Beschäftigte
+scp,w3,39,7,2.000 or more employees,2.000 und mehr Beschäftigte
+scp,w3,40,1,In this household,Im Haushalt
+scp,w3,40,2,In the neighbourhood,In der Nachbarschaft
+scp,w3,40,3,In the same municipality,Im gleichen Ort
+scp,w3,40,4,In another municipality up to 1 hour away,In anderem Ort bis 1 Stunde entfernt
+scp,w3,40,5,Further away in Germany,Weiter entfernt in Deutschland
+scp,w3,40,6,Abroad,Im Ausland
+scp,w3,40,7,Is deceased,Ist verstorben
+scp,w3,41,1,My spouse,Mein/e Ehepartner/in
+scp,w3,41,2,My partner,Mein/e Partner/in
+scp,w3,41,3,My child,Mein Kind
+scp,w3,41,4,My mother/father,Meine Mutter/mein Vater
+scp,w3,41,5,My brother/my sister,Mein Bruder/meine Schwester
+scp,w3,41,6,Another relative,Eine andere verwandte Person
+scp,w3,41,7,An unrelated person,Eine nicht verwandte Person
+scp,w3,42,1,Degree of care 1,Pflegegrad 1
+scp,w3,42,2,Degree of care 2,Pflegegrad 2
+scp,w3,42,3,Degree of care 3,Pflegegrad 3
+scp,w3,42,4,Degree of care 4,Pflegegrad 4
+scp,w3,42,5,Degree of care 5,Pflegegrad 5
+scp,w3,43,1,Farm house,Landwirtschaftliches Wohngebäude
+scp,w3,43,2,Detached house containing 1 or 2 dwellings (one above the other),Freistehendes Ein-/Zweifamilienhaus
+scp,w3,43,3,Row house or duplex (with one dwelling next to the other),Ein-/Zweifamilienhaus als Reihenhaus oder Doppelhaus
+scp,w3,43,4,Residential building containing 3 or 4 dwellings,Wohnhaus mit 3 bis 4 Wohnungen
+scp,w3,43,5,Residential building containing 5 to 8 dwellings,Wohnhaus mit 5 bis 8 Wohnungen
+scp,w3,43,6,Residential building containing 9 or more dwellings (up to 8 stories),"Wohnhaus mit 9 und mehr Wohnungen, aber höchstens 8 Stockwerken, also kein Hochhaus "
+scp,w3,43,7,High-rise building (9 or more stories),Hochhaus mit 9 und mehr Stockwerken
+scp,w3,44,1,"Dorm for young adults, secondary school students or university students",Schüler-/Jugendlichen-/Studentenwohnheim
+scp,w3,44,2,Boarding house for workers,Wohnheim für Berufstätige
+scp,w3,44,3,Nursing/retirement home,Altenheim/Pflegeheim/Seniorenresidenz
+scp,w3,44,4,Other type of group housing or shelter,Sonstiges Heim/Unterkunft
+scp,w3,45,1,Main tenant,Hauptmieter
+scp,w3,45,2,Subletter,Untermieter
+scp,w3,45,3,Owner,Eigentümer
+scp,w3,46,2,Do not pay rent but do pay utilities,Zahle keine Miete aber Nebenkosten
+scp,w3,46,3,Do not pay either rent or utilities,Zahle weder Miete noch Nebenkosten
+scp,w3,47,1,Less than 250 euros,Unter 250 Euro
+scp,w3,47,2,"From 250 to less than 1,000 euros",250 bis unter 1.000 Euro
+scp,w3,47,3,"From 1,000 to less than 2,500 euros",1.000 bis unter 2.500 Euro
+scp,w3,47,4,"From 2,500 to less than 5,000 euros",2.500 bis unter 5.000 Euro
+scp,w3,47,5,"5,000 to less than 10,000 euros",5.000 Euro bis unter 10.000 Euro
+scp,w3,47,6,"10,000 euros and more",10.000 Euro und mehr
+scp,w3,48,1,"Less than 5,000 euros",Unter 5.000 Euro
+scp,w3,48,2,"5,000 to less than 20,000 euros",5.000 Euro bis unter 20.000 Euro
+scp,w3,48,3,"20,000 to less than 50,000 euros",20.000 bis unter 50.000 Euro
+scp,w3,48,4,"50,000 to less than 100,000 euros",50.000 bis unter 100.000 Euro
+scp,w3,48,5,"100,000 to less than 200,000 euros",100.000 bis unter 200.000 Euro
+scp,w3,48,6,"200,000 to less than 500,000 euros",200.000 bis unter 500.000 Euro
+scp,w3,48,7,"500,000 to less than 1,000,000 euros",500.000 bis unter 1.000.000 Euro
+scp,w3,48,8,"1,000,000 euros and more",1.000.000 Euro und mehr
+scp,w3,48,9,No assets,Keinerlei Vermögen
+scp,w3,49,1,Full-time employed,Vollzeit erwerbstätig
+scp,w3,49,2,Part-time employed,Teilzeit erwerbstätig
+scp,w3,49,3,Marginal employment,Geringfügig beschäftigt
+scp,w3,49,4,In first-time in-service training (betriebliche Erstausbildung)/apprenticeship (Lehre),In betrieblicher Erstausbildung/Lehre
+scp,w3,49,5,"In partial retirement, phase with zero working hours",In Altersteilzeit mit Arbeitszeit Null
+scp,w3,49,6,"In further education, retraining, further vocational training/rehabilitation","In Fortbildung, Umschulung, beruflicher Weiterbildung/Rehabilitation "
+scp,w3,49,7,On parental leave,In Elternzeit
+scp,w3,49,8,Registered unemployed,Arbeitslos gemeldet
+scp,w3,49,9,In retirement/early retirement (Vorruhestand),In Rente/Pension oder Vorruhestand
+scp,w3,49,10,Attending school/(vocational) college/university,In Schule/(Berufs-) Fachschule/Hochschule/Universität
+scp,w3,49,11,Fulfilling my voluntary year/federal voluntary service/voluntary military service,Im Freiwilligen Jahr/Bundesfreiwilligendienst/freiwilligen Wehrdienst
+scp,w3,49,12,Homemaker,Hausfrau/Hausmann
+scp,w3,49,13,None of the above,Nichts davon
+scp,w3,50,1,Anchor person (AP),Ankerperson (AP)
+scp,w3,50,2,Household member (HM),Haushaltsmitglied (HM)
+scp,w3,50,3,New household member (NHM),Neues Haushaltsmitglied (NHM)
+scp,w3,77,1,In Germany,In Deutschland
+scp,w3,77,2,In another country,In einem anderen Land
+scp,w3,79,1,Yes,Ja
+scp,w3,79,2,No,Nein
+scp,w3,79,3,Don't know,Weiß nicht
+scp,w3,56,1,Yes,Ja
+scp,w3,56,2,No,Nein
+scp,w3,56,3,Father is unknown,Vater unbekannt
+scp,w3,56a,1,Yes,Ja
+scp,w3,56a,2,No,Nein
+scp,w3,56a,3,Mother is unknown,Mutter unbekannt
+scp,w3,58,1,"Worker, including in agricultural sector",Arbeiter (auch in der Landwirtschaft)
+scp,w3,58,2,Employee,Angestellter
+scp,w3,58,3,Civil servant or public administration employee (including judges and professional soldiers),Beamter/Staatsverwaltung (einschließlich Richter und Berufssoldaten)
+scp,w3,58,4,Self-employed,Selbständig
+scp,w3,58,5,My father was not employed when I was 15 years of age,"Mein Vater war nicht erwerbstätig, als ich 15 Jahre alt war"
+scp,w3,58,6,My father had already passed away when I was 15 years of age,"Mein Vater war bereits verstorben, als ich 15 Jahre alt war "
+scp,w3,58a,1,"Worker, including in agricultural sector",Arbeiterin (auch in der Landwirtschaft)
+scp,w3,58a,2,Employee,Angestellte
+scp,w3,58a,3,Civil servant or public administration employee (including judges and professional soldiers),Beamtin/Staatsverwaltung (einschließlich Richterin und Berufssoldatin)
+scp,w3,58a,4,Self-employed,Selbständig
+scp,w3,58a,5,My mother was not employed when I was 15 years of age,"Meine Mutter war nicht erwerbstätig, als ich 15 Jahre alt war"
+scp,w3,58a,6,My mother had already passed away when I was 15 years of age,"Meine Mutter war bereits verstorben, als ich 15 Jahre alt war "
+scp,w3,93,1,No school-leaving certificate,Keinen Schulabschluss
+scp,w3,93,2,Lower secondary school,Volks-/Hauptschulabschluss (DDR: 8. Klasse POS)
+scp,w3,93,3,Intermediate track (Mittlere Reife / Realschule / 10th grade GDR),"Mittlere Reife, Realschulabschluss (DDR: 10. Klasse POS)"
+scp,w3,93,4,"High school, A-level, general or subject-linked higher education entrance qualification",Abitur/Hochschulreife (DDR: EOS)
+scp,w3,93,5,Other type of school,Anderen Schulabschluss
+scp,w3,94,1,"Yes, vocational training","Ja, berufliche Ausbildung"
+scp,w3,94,2,"Yes, university degree","Ja, Hochschulstudium"
+scp,w3,94,3,"No, no completed training","Nein, keine abgeschlossene Ausbildung"
+scp,w3,95,1,Unskilled worker,Ungelernter Arbeiter
+scp,w3,95,2,Semi-skilled worker,Angelernter Arbeiter
+scp,w3,95,3,Skilled/specialist worker,Gelernter und Facharbeiter
+scp,w3,95,4,"Foreman, group leader","Vorarbeiter, Kolonnenführer"
+scp,w3,95,5,Master craftsperson (Meister/Polier),"Meister, Polier"
+scp,w3,95a,1,Unskilled worker,Ungelernte Arbeiterin
+scp,w3,95a,2,Semi-skilled worker,Angelernte Arbeiterin
+scp,w3,95a,3,Skilled/specialist worker,Gelernte und Facharbeiterin
+scp,w3,95a,4,"Forewoman, group leader","Vorarbeiterin, Kolonnenführerin"
+scp,w3,95a,5,Master craftsperson (Meister/Polier),"Meisterin, Polierin"
+scp,w3,96,1,"Employee that follows general instructions (e.g. salesperson, data typist, secretarial assistant, care assistant)","Angestellter mit ausführender Tätigkeit nach allgemeiner Anweisung (z.B. Verkäufer, Datentypist, Sekretariatsassistent, Pflegehelfer)"
+scp,w3,96,2,"Employee working as professional who follows instructions (e.g. clerk, accountant, technical draftsperson)","Angestellter mit einer qualifizierten Tätigkeit, die nach Anweisung erledigt wird (z.B. Sachbearbeiter, Buchhalter, technischer Zeichner) "
+scp,w3,96,3,"Employee who works independently and is responsible for personnel (e.g. research assistant, authorised signatory, head of a department, master craftsman in an employment relationship)","Angestellter mit eigenständiger Leistung in verantwortlicher Tätigkeit bzw. mit Fachverantwortung für Personal (z.B. wissenschaftlicher Mitarbeiter, Prokurist, Abteilungsleiter bzw. Meister im Angestelltenverhältnis) "
+scp,w3,96,4,"Employee with comprehensive management responsibilities and decision-making powers (e.g. director, managing director, board member)","Angestellter mit umfassenden Führungsaufgaben und Entscheidungsbefugnissen (z.B. Direktor, Geschäftsführer, Mitglied des Vorstandes)"
+scp,w3,96a,1,"Employee that follows general instructions (e.g. salesperson, data typist, secretarial assistant, care assistant)","Angestellte mit ausführender Tätigkeit nach allgemeiner Anweisung (z.B. Verkäuferin, Datentypistin, Sekretariatsassistentin, Pflegehelferin)"
+scp,w3,96a,2,"Employee working as professional who follows instructions (e.g. clerk, accountant, technical draftsperson)","Angestellte mit einer qualifizierten Tätigkeit, die nach Anweisung erledigt wird (z.B. Sachbearbeiterin, Buchhalterin, technische Zeichnerin) "
+scp,w3,96a,3,"Employee who works independently and is responsible for personnel (e.g. research assistant, authorised signatory, head of a department, master craftsman in an employment relationship)","Angestellte mit eigenständiger Leistung in verantwortlicher Tätigkeit bzw. mit Fachverantwortung für Personal (z.B. wissenschaftliche Mitarbeiterin, Prokuristin, Abteilungsleiterin bzw. Meisterin im Angestelltenverhältnis) "
+scp,w3,96a,4,"Employee with comprehensive management responsibilities and decision-making powers (e.g. director, managing director, board member)","Angestellte mit umfassenden Führungsaufgaben und Entscheidungsbefugnissen (z.B. Direktorin, Geschäftsführerin, Mitglied des Vorstandes)"
+scp,w3,97,1,Self-employed or cooperative farmer,Selbständiger Landwirt bzw. Genossenschaftsbauer
+scp,w3,97,2,"Academics in a freelance profession (doctor, lawyer, tax consultant, etc.) with no employees","Akademiker in freiem Beruf (Arzt, Rechtsanwalt, Steuerberater u.Ä.) mit keinen weiteren Mitarbeitenden"
+scp,w3,97,3,"Academics in a freelance profession (doctor, lawyer, tax consultant, etc.) with 1 employee","Akademiker in freiem Beruf (Arzt, Rechtsanwalt, Steuerberater u.Ä.) mit 1 Mitarbeitenden"
+scp,w3,97,4,"Academics in a freelance profession (doctor, lawyer, tax consultant, etc.) with 2 to 4 employees","Akademiker in freiem Beruf (Arzt, Rechtsanwalt, Steuerberater u.Ä.) mit 2 bis 4 Mitarbeitenden"
+scp,w3,97,5,"Academics in a freelance profession (doctor, lawyer, tax consultant, etc.) with 5 to 9 employees","Akademiker in freiem Beruf (Arzt, Rechtsanwalt, Steuerberater u.Ä.) mit 5 bis 9 Mitarbeitenden"
+scp,w3,97,6,"Academics in a freelance profession (doctor, lawyer, tax consultant, etc.) with 10 or more employees","Akademiker in freiem Beruf (Arzt, Rechtsanwalt, Steuerberater u.Ä.) mit 10 und mehr Mitarbeitenden"
+scp,w3,97,7,"Self-employed in trade, hospitality in the craft, in industry, the service, also Ich-AG or PGH member with no employees","Selbständiger im Handel, Gastgewerbe im Handwerk, in der Industrie, der Dienstleistung, auch Ich-AG oder PGH-Mitglied mit keinen weiteren Mitarbeitenden"
+scp,w3,97,8,"Self-employed in trade, hospitality in the craft, in industry, the service, also Ich-AG or PGH member with 1 employee","Selbständiger im Handel, Gastgewerbe im Handwerk, in der Industrie, der Dienstleistung, auch Ich-AG oder PGH-Mitglied mit 1 Mitarbeitenden"
+scp,w3,97,9,"Self-employed in trade, hospitality in the craft, in industry, the service, also Ich-AG or PGH member with 2 to 4 employees","Selbständiger im Handel, Gastgewerbe im Handwerk, in der Industrie, der Dienstleistung, auch Ich-AG oder PGH-Mitglied mit 2 bis 4 Mitarbeitenden"
+scp,w3,97,10,"Self-employed in trade, hospitality in the craft, in industry, the service, also Ich-AG or PGH member with 5 to 9 employees","Selbständiger im Handel, Gastgewerbe im Handwerk, in der Industrie, der Dienstleistung, auch Ich-AG oder PGH-Mitglied mit 5 bis 9 Mitarbeitenden"
+scp,w3,97,11,"Self-employed in trade, hospitality in the craft, in industry, the service, also Ich-AG or PGH member with 10 or more employees","Selbständiger im Handel, Gastgewerbe im Handwerk, in der Industrie, der Dienstleistung, auch Ich-AG oder PGH-Mitglied mit 10 und mehr Mitarbeitenden"
+scp,w3,97a,1,Self-employed or cooperative farmer,Selbständige Landwirtin bzw. Genossenschaftsbäuerin
+scp,w3,97a,2,"Academics in a freelance profession (doctor, lawyer, tax consultant, etc.) with no employees","Akademikerin in freiem Beruf (Ärztin, Rechtsanwältin, Steuerberaterin u.Ä.) mit keinen weiteren Mitarbeitenden"
+scp,w3,97a,3,"Academics in a freelance profession (doctor, lawyer, tax consultant, etc.) with 1 employee","Akademikerin in freiem Beruf (Ärztin, Rechtsanwältin, Steuerberaterin u.Ä.) mit 1 Mitarbeitenden"
+scp,w3,97a,4,"Academics in a freelance profession (doctor, lawyer, tax consultant, etc.) with 2 to 4 employees","Akademikerin in freiem Beruf (Ärztin, Rechtsanwältin, Steuerberaterin u.Ä.) mit 2 bis 4 Mitarbeitenden"
+scp,w3,97a,5,"Academics in a freelance profession (doctor, lawyer, tax consultant, etc.) with 5 to 9 employees","Akademikerin in freiem Beruf (Ärztin, Rechtsanwältin, Steuerberaterin u.Ä.) mit 5 bis 9 Mitarbeitenden"
+scp,w3,97a,6,"Academics in a freelance profession (doctor, lawyer, tax consultant, etc.) with 10 or more employees","Akademikerin in freiem Beruf (Ärztin, Rechtsanwältin, Steuerberaterin u.Ä.) mit 10 und mehr Mitarbeitenden"
+scp,w3,97a,7,"Self-employed in trade, hospitality in the craft, in industry, the service, also Ich-AG or PGH member with no employees","Selbständige im Handel, Gastgewerbe im Handwerk, in der Industrie, der Dienstleistung, auch Ich-AG oder PGH-Mitglied mit keinen weiteren Mitarbeitenden"
+scp,w3,97a,8,"Self-employed in trade, hospitality in the craft, in industry, the service, also Ich-AG or PGH member with 1 employee","Selbständige im Handel, Gastgewerbe im Handwerk, in der Industrie, der Dienstleistung, auch Ich-AG oder PGH-Mitglied mit 1 Mitarbeitenden"
+scp,w3,97a,9,"Self-employed in trade, hospitality in the craft, in industry, the service, also Ich-AG or PGH member with 2 to 4 employees","Selbständige im Handel, Gastgewerbe im Handwerk, in der Industrie, der Dienstleistung, auch Ich-AG oder PGH-Mitglied mit 2 bis 4 Mitarbeitenden"
+scp,w3,97a,10,"Self-employed in trade, hospitality in the craft, in industry, the service, also Ich-AG or PGH member with 5 to 9 employees","Selbständige im Handel, Gastgewerbe im Handwerk, in der Industrie, der Dienstleistung, auch Ich-AG oder PGH-Mitglied mit 5 bis 9 Mitarbeitenden"
+scp,w3,97a,11,"Self-employed in trade, hospitality in the craft, in industry, the service, also Ich-AG or PGH member with 10 or more employees","Selbständige im Handel, Gastgewerbe im Handwerk, in der Industrie, der Dienstleistung, auch Ich-AG oder PGH-Mitglied mit 10 und mehr Mitarbeitenden"
+scp,w3,98,1,Not important at all,Überhaupt nicht wichtig
+scp,w3,98,2,Unimportant,Eher nicht wichtig
+scp,w3,98,3,Neither-nor,Teils-teils
+scp,w3,98,4,Somewhat important,Eher wichtig
+scp,w3,98,5,Very important,Sehr wichtig
+scp,w3,98a,1,Not important at all,Überhaupt nicht wichtig
+scp,w3,98a,2,Unimportant,Eher nicht wichtig
+scp,w3,98a,3,Neither-nor,Teils-teils
+scp,w3,98a,4,Somewhat important,Eher wichtig
+scp,w3,98a,5,Very important,Sehr wichtig
+scp,w3,98a,6,I grew up without parents,Bin ohne Eltern aufgewachsen
+scp,w3,99,1,Never,Nie
+scp,w3,99,2,Seldom,Selten
+scp,w3,99,3,Sometimes,Manchmal
+scp,w3,99,4,Often,Oft
+scp,w3,99,5,Very often,Sehr oft
+scp,w3,99a,1,Never,Nie
+scp,w3,99a,2,Seldom,Selten
+scp,w3,99a,3,Sometimes,Manchmal
+scp,w3,99a,4,Often,Oft
+scp,w3,99a,5,Very often,Sehr oft
+scp,w3,99a,6,I grew up without a father,Bin ohne Vater aufgewachsen
+scp,w3,99b,1,Never,Nie
+scp,w3,99b,2,Seldom,Selten
+scp,w3,99b,3,Sometimes,Manchmal
+scp,w3,99b,4,Often,Oft
+scp,w3,99b,5,Very often,Sehr oft
+scp,w3,99b,6,I grew up without a mother.,Bin ohne Mutter aufgewachsen
+scp,w3,100,1,Roman Catholic,Römisch-Katholisch
+scp,w3,100,2,"Evangelical/Protestant (Evangelical Church in Germany, without free churches)","Evangelisch/Protestantisch (EKD, ohne Freikirchen)"
+scp,w3,100,3,Evangelical free church,Eine evangelische Freikirche
+scp,w3,100,4,Eastern Orthodox,Östlich-orthodox
+scp,w3,100,5,Jewish,Jüdisch
+scp,w3,100,6,Muslim/Islam,Muslimisch/Islam
+scp,w3,100,7,"Far Eastern religious communities like Buddhism, Hinduism, Sikh, Shinto, Tao","Fernöstliche Religionsgemeinschaft wie Buddhismus, Hinduismus, Sikh, Shinto, Tao"
+scp,w3,100,8,Another religion or confession,Einer anderen Religion oder Konfession
+scp,w3,100,9,"No, I don't have any religion or confession","Nein, ich fühle mich keiner Religion oder Konfession zugehörig"
+scp,w3,101,1,"Yes, there are more children","Ja, es gibt noch weitere Kinder"
+scp,w3,101,2,"No, all my children are listed","Nein, das sind alle meine Kinder"
+scp,w3,101,3,"There is at least one more child, but I do not want to enter their details.","Es gibt noch mindestens ein anderes Kind, das ich aber nicht eintragen möchte"
+scp,w3,102,1,January,Januar
+scp,w3,102,2,February,Februar
+scp,w3,102,3,March,März
+scp,w3,102,4,April,April
+scp,w3,102,5,May,Mai
+scp,w3,102,6,June,Juni
+scp,w3,102,7,July,Juli
+scp,w3,102,8,August,August
+scp,w3,102,9,September,September
+scp,w3,102,10,October,Oktober
+scp,w3,102,11,November,November
+scp,w3,102,12,December,Dezember
+scp,w3,103,2022,2022,2022
+scp,w3,103,2023,2023,2023
+scp,w3,90a,1,"Yes, one other person lives in the household","Ja, es lebt noch eine weitere Person im Haushalt"
+scp,w3,90a,2,"No, I have listed all the people in the household apart from me","Nein, das sind alle Personen im Haushalt außer mir"
+scp,w3,90a,3,"There is at least one other person living in my household, but I do not want to enter their details","Es lebt noch mindestens eine andere Person im Haushalt, die ich aber nicht eintragen möchte"
+scp,w3,104,1,Enter person(s) aged 18 and over in the household,Person(en) ab 18 Jahren im Haushalt eintragen
+scp,w3,104,2,There is/are no person(s) aged 18 and over in the household who has/have not yet received a questionnaire,"Es gibt keine Person(en) ab 18 Jahren im Haushalt, die noch keinen Fragebogen erhalten haben"
+scp,w3,104,3,"There are other persons aged 18 and over in my household, but I do not want to enter their details","Es gibt noch weitere Personen ab 18 Jahren im Haushalt, die ich aber nicht eintragen möchte"
+scp,w3,106,1,"Yes, enter another person aged 18 and over","Ja, weitere Person ab 18 Jahren eintragen"
+scp,w3,106,2,"No, these are all persons aged 18 and over who have not yet received a questionnaire","Nein, das sind alle Personen ab 18 Jahren, die noch keinen Fragebogen erhalten haben"
+scp,w3,106,3,"There are other persons, but I do not want to enter their details","Es gibt noch weitere Personen, die ich aber nicht eintragen möchte"
+scp,w3,107,1,"Yes, I agree to the storage of my address","Ja, mit Adressspeicherung einverstanden"
+scp,w3,107,2,"No, I disagree","Nein, nicht einverstanden"
+scp,w3,40a,2,In the neighbourhood,In der Nachbarschaft
+scp,w3,40a,3,In the same municipality,Im gleichen Ort
+scp,w3,40a,4,In another municipality up to 1 hour away,In anderem Ort bis 1 Stunde entfernt
+scp,w3,40a,5,Further away in Germany,Weiter entfernt in Deutschland
+scp,w3,40a,6,Abroad,Im Ausland
+scp,w3,40a,7,Is deceased,Ist verstorben
+scp,w3,pgmode,210,"Paper questionnaire, postal (PAPI)","Papierfragebogen, postalisch (PAPI)"
+scp,w3,pgmode,300,Online questionnaire (CAWI),Online-Fragebogen (CAWI)
+scp,w3,ankerwechsel,0,Initial AP,Ursprüngliche AP
+scp,w3,ankerwechsel,1,New AP,Wechsel-AP
+scp,w3,ankerwechsel,2,Other person in HH,Weitere Person im HH
+scp,w3,interviewsprache,1,German,Deutsch
+scp,w3,interviewsprache,5,English,Englisch
+scp,w3,intvollst,1,Completed,Vollständig
+scp,w3,intvollst,2,"Break-off, compl. criteria achieved","Abgebrochen, Vollst.-Kriterium erreicht"
+scp,w3,intvollst,3,"Break-off, compl. criteria not achieved","Abgebrochen, Vollst.-Kriterium nicht erreicht"
+scp,w3,108,9998,No set hours,Keine festgelegte Arbeitszeit
+scp,w3,108,9999,Self-employed,Selbständig
+scp,w3,108a,9998,No set hours,Keine festgelegte Arbeitszeit
+scp,w3,109,-1,Don't know,Weiß nicht
+scp,w3,110,0,No heating costs,Keine Heizkosten
+scp,w3,111,0,No electricity costs,Keine Stromkosten
+scp,w3,112,0,No electricity costs,keine Stromkosten
 scp,w2,10,1,Disagree completely,Stimme überhaupt nicht zu
 scp,w2,10,2,Disagree,Stimme eher nicht zu
 scp,w2,10,3,Neither agree nor disagree,Teils-teils
@@ -741,6 +1201,12 @@ scp,w1_2,24b,3,somewhat like me,etwas ähnlich
 scp,w1_2,24b,4,a little like me,nur ein kleines bisschen ähnlich
 scp,w1_2,24b,5,not like me,nicht ähnlich
 scp,w1_2,24b,6,not like me at all,überhaupt nicht ähnlich
+scp,w1_2,24c,1,very much like me,sehr ähnlich
+scp,w1_2,24c,2,like me,ähnlich
+scp,w1_2,24c,3,somewhat like me,etwas ähnlich
+scp,w1_2,24c,4,a little like me,nur ein kleines bisschen ähnlich
+scp,w1_2,24c,5,not like me,nicht ähnlich
+scp,w1_2,24c,6,not like me at all,überhaupt nicht ähnlich
 scp,w1_2,25,0,0 bad,0 Schlecht
 scp,w1_2,25,1,1,1
 scp,w1_2,25,2,2,2
@@ -807,7 +1273,7 @@ scp,w1_2,30a,3,Sometimes,Manchmal
 scp,w1_2,30a,4,Often,Oft
 scp,w1_2,30a,5,Very often,Sehr oft
 scp,w1_2,30a,6,I grew up without a father,Bin ohne Vater aufgewachsen
-scp,w1_2,30b,1,Often,Nie
+scp,w1_2,30b,1,Never,Nie
 scp,w1_2,30b,2,Seldom,Selten
 scp,w1_2,30b,3,Sometimes,Manchmal
 scp,w1_2,30b,4,Often,Oft
@@ -995,7 +1461,7 @@ scp,w1_2,63a,2,No,Nein
 scp,w1_2,63a,3,Mother is unknown,Mutter unbekannt
 scp,w1_2,64,1,"Yes, vocational training","Ja, berufliche Ausbildung"
 scp,w1_2,64,2,"Yes, university degree","Ja, Hochschulstudium"
-scp,w1_2,64,3,"No, he did not complete training or a university degree","Nein, keine abgeschlossene Ausbildung"
+scp,w1_2,64,3,"No, she did not complete training or a university degree","Nein, keine abgeschlossene Ausbildung"
 scp,w1_2,65,1,"Worker, including in agricultural sector",Arbeiter (auch in der Landwirtschaft)
 scp,w1_2,65,2,White-collar worker,Angestellter
 scp,w1_2,65,3,Civil servant or public administration employee (including judges and professional soldiers),Beamter/Staatsverwaltung (einschließlich Richter und Berufssoldaten)
@@ -1037,7 +1503,7 @@ scp,w1_2,pgmode,210,"Paper questionnaire, postal (PAPI)","Papierfragebogen, post
 scp,w1_2,pgmode,300,Online questionnaire (CAWI),Online-Fragebogen (CAWI)
 scp,w1_2,ankerwechsel,0,Initial AP,Ursprüngliche AP
 scp,w1_2,ankerwechsel,1,New AP,Wechsel-AP
-scp,w1_2,ankerwechsel,2,Other HM,Weitere Person im HH
+scp,w1_2,ankerwechsel,2,Other person in HH,Weitere Person im HH
 scp,w1_2,interviewsprache,1,German,Deutsch
 scp,w1_2,interviewsprache,5,English,Englisch
 scp,w1_2,intvollst,1,Completed,Vollständig

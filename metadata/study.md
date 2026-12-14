@@ -2,7 +2,7 @@
 ---
 name: scp
 label: German Social Cohesion Panel (SCP)
-doi: 10.60532/scp.2021-22.w1-2.v1
+doi: 10.60532/scp.2021-23.w1-3.v1
 config:
     variables:
         label_table: False
@@ -13,10 +13,10 @@ config:
 ## Citation
 
 * **Title:** German Social Cohesion Panel (SCP)
-* **Authors:** Olaf Groh-Samberg, Julian B. Axenfeld, Jean-Yves Gerlitz, Carina Cornesse, Martin Kroh, Holger Lengfeld, Stefan Liebig, Lara Minkus, Jost Reinecke, Nils Teichler, Richard Traunmüller, Sabine Zinn
-* Publications using these data should cite the DOI (doi:10.60532/scp.2021-22.w1-2.v1) and include the following reference:
-Groh-Samberg, O., Axenfeld, J. B., Gerlitz, J.-Y., Cornesse, C., Kroh, M., Lengfeld, H., Liebig, S., Minkus, L., Reinecke, J., Teichler, N., Traunmüller, R., & Zinn, S. (2026). German Social Cohesion Panel 2021-2022 – Wave 1-2. Dataset and Documentation.
-doi:10.60532/scp.2021-22.w1-2.v1
+* **Authors:** Olaf Groh-Samberg, Julian B. Axenfeld, Jean-Yves Gerlitz, Carina Cornesse, Martin Kroh, Holger Lengfeld, Jost Reinecke, Nils Teichler, Richard Traunmüller, Sabine Zinn
+* Publications using these data should cite the DOI (doi:10.60532/scp.2021-23.w1-3.v1) and include the following reference:
+Groh-Samberg, O., Axenfeld, J. B., Gerlitz, J.-Y., Cornesse, C., Kroh, M., Lengfeld, H., Reinecke, J., Teichler, N., Traunmüller, R., & Zinn, S. (2026). German Social Cohesion Panel 2021-2023 – Wave 1-3. Dataset and Documentation.
+doi:10.60532/scp.2021-23.w1-3.v1
 
 ## Study Info
 
@@ -39,4 +39,4 @@ The data can be ordered by all postdoctoral researchers affiliated with a scient
 
 ## Other material and Notes
 
-More detailed documentation is [available online](https://doi.org/10.60532/scp.2021-22.w1-2.v1).
+More detailed documentation is [available online](https://doi.org/10.60532/scp.2021-23.w1-3.v1).

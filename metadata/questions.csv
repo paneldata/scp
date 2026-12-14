@@ -431,6 +431,879 @@ scp,w1_1,Q56a,pdevice03,Tablet,Tablet,,,,,,,,,bin
 scp,w1_1,Q56a,pdevice04,Smartphone,Smartphone,,,,,,,,,bin
 scp,w1_1,Q56a,pdevice05,Other device types,Anderer Gerätetyp,,,,,,,,,bin
 scp,w1_1,Q56b,pothdevice,What other type of device did you use for input?,Welchen anderen Gerätetyp haben Sie zur Eingabe verwendet?,,Other device type:,Anderer Gerätetyp:,,,Q56a: pdevice05=1,,,chr
+scp,w3,M1,1000,Basic information and controls,Grundinformationen und Steuerungen,,,,,,,,,txt
+scp,w3,pgmode,pgmode,Survey Mode,Erhebungsmodus,pgmode,,,,,,,,cat
+scp,w3,Q0,restype,Type of respondent,Befragtentyp,50,,,,,,,,cat
+scp,w3,ankerwechsel,ankerwechsel,HH survey respondent,Wechsel-AP,ankerwechsel,,,,,,,,cat
+scp,w3,interviewdatum,interviewdatum,Interview: date,Interview: Datum,,,,,,,,,chr
+scp,w3,interviewdauer,interviewdauer,Interview: length,Interview: Dauer,,,,,,,,,chr
+scp,w3,interviewsprache,interviewsprache,Interview: language,Interview: Sprache,interviewsprache,,,,,,,,cat
+scp,w3,intvollst,intvollst,Interview: compl.,Interview: Vollst.,intvollst,,,,,,,,cat
+scp,w3,M2,1001,Individual questionnaire,Personenfragebogen,,,,,,,,,txt
+scp,w3,M2.1,1002,"Main section (AP, HM, NHM)","Hauptteil (AP, HM, NHM)",,,,,,,,,txt
+scp,w3,Q1,1,One can have different views on how people should live together in a society. To what extent do the following statements correspond to your beliefs?,"Man kann unterschiedliche Auffassungen darüber haben, wie das Zusammenleben der Menschen in einer Gesellschaft aussehen sollte. Wie sehr entsprechen die folgenden Aussagen Ihren persönlichen Vorstellungen?",,,,,,,,,txt
+scp,w3,Q1,2,"For me, living well together in a society means that …","Ein gutes Zusammenleben in einer Gesellschaft bedeutet für mich, dass …",,,,,,,,,txt
+scp,w3,Q1,pcohes01,... everyone has their own place in society.,… jeder seinen festen Platz in der Gesellschaft hat.,5,,,,,,,,cat
+scp,w3,Q1,pcohes02,... everyone can develop freely according to their abilities and inclinations.,… sich jeder seinen Fähigkeiten und Neigungen entsprechend frei entfalten kann.,5,,,,,,,,cat
+scp,w3,Q1,pcohes03,"... all share the same values, customs, and traditions.","… alle die gleichen Werte, Sitten und Gebräuche teilen.",5,,,,,,,,cat
+scp,w3,Q1,pcohes04,... people from different cultural backgrounds live together.,… Menschen aus unterschiedlichen Kulturkreisen miteinander leben.,5,,,,,,,,cat
+scp,w3,Q1,pcohes05,... everyone abides by law and order.,… sich alle an Recht und Ordnung halten.,5,,,,,,,,cat
+scp,w3,Q1,pcohes06,... everyone can live the way they want to.,"… jeder so leben kann, wie er es möchte.",5,,,,,,,,cat
+scp,w3,Q1,pcohes07,... differences of opinion are discussed and compromises are worked out.,… Meinungsunterschiede ausdiskutiert und Kompromisse erarbeitet werden.,5,,,,,,,,cat
+scp,w3,Q1,pcohes08,... someone is there who tells what to do.,"… jemand da ist, der sagt, wo es lang geht.",5,,,,,,,,cat
+scp,w3,Q1,pcohes09,… the cohesion in the families and in the neighborhood is close.,… der Zusammenhalt in den Familien und in der Nachbarschaft eng ist.,5,,,,,,,,cat
+scp,w3,Q1,pcohes10,… one can live unattached and is not dependent on others.,… man ungebunden leben kann und nicht auf andere angewiesen ist.,5,,,,,,,,cat
+scp,w3,Q1,pcohes11,... everyone has an equal chance to influence political decisions.,"… jeder die gleiche Chance hat, politische Entscheidungen zu beeinflussen.",5,,,,,,,,cat
+scp,w3,Q1,pcohes12,... everyone is prepared to self-restrict for the good of society.,"… jeder bereit ist, eigene Einschränkungen zum Wohl der Gesellschaft auf sich zu nehmen.",5,,,,,,,,cat
+scp,w3,Q2,3,"And what about the actual way people live together in Germany today? How much do you think the following statements are true?
+
+In Germany…","Und wie sieht es mit dem Zusammenleben der Menschen in Deutschland heute aus? Wie sehr halten Sie die folgenden Aussagen für zutreffend?
+
+In Deutschland…",,,,,,,,,txt
+scp,w3,Q2,pcohreal01,… everyone has their own place in society.,… hat jeder seinen festen Platz in der Gesellschaft.,24,,,,,,,,cat
+scp,w3,Q2,pcohreal02,… everyone can develop freely according to their abilities and inclinations.,… kann sich jeder seinen Fähigkeiten und Neigungen entsprechend frei entfalten.,24,,,,,,,,cat
+scp,w3,Q2,pcohreal03,"... all share the same values, customs, and traditions.","… teilen alle die gleichen Werte, Sitten und Gebräuche.",24,,,,,,,,cat
+scp,w3,Q2,pcohreal04,… people from different cultural backgrounds live together peacefully.,… leben Menschen aus unterschiedlichen Kulturkreisen friedlich miteinander.,24,,,,,,,,cat
+scp,w3,Q2,pcohreal05,… everyone abides by law and order.,… halten sich alle an Recht und Ordnung.,24,,,,,,,,cat
+scp,w3,Q2,pcohreal06,... everyone can live the way they want to.,"… kann jeder so leben, wie er es möchte.",24,,,,,,,,cat
+scp,w3,Q2,pcohreal07,… differences of opinion are discussed and compromises are worked out.,… werden Meinungsunterschiede ausdiskutiert und Kompromisse erarbeitet.,24,,,,,,,,cat
+scp,w3,Q2,pcohreal08,… there is someone who tells what to do.,"… ist jemand da, der sagt, wo es lang geht.",24,,,,,,,,cat
+scp,w3,Q2,pcohreal09,… the cohesion in the families and in the neighborhood is close.,… ist der Zusammenhalt in den Familien und in der Nachbarschaft eng.,24,,,,,,,,cat
+scp,w3,Q2,pcohreal10,… one can live unattached and is not dependent on others.,… kann man ungebunden leben und ist nicht auf andere angewiesen.,24,,,,,,,,cat
+scp,w3,Q2,pcohreal11,... everyone has an equal chance to influence political decisions,"… hat jeder die gleiche Chance, politische Entscheidungen zu beeinflussen.",24,,,,,,,,cat
+scp,w3,Q2,pcohreal12,... everyone is prepared to self-restrict for the good of society.,"… ist jeder bereit, eigene Einschränkungen zum Wohl der Gesellschaft auf sich zu nehmen.",24,,,,,,,,cat
+scp,w3,Q3,5,To what extent do you agree with the following statements?,Inwiefern stimmen Sie den folgenden Aussagen zu?,,,,,,,,,txt
+scp,w3,Q3,psoccoh01,Society is falling apart more and more.,Die Gesellschaft fällt immer mehr auseinander.,6,,,,,,,,cat
+scp,w3,Q3,psoccoh02,Social cohesion in Germany is at risk.,Der gesellschaftliche Zusammenhalt in Deutschland ist gefährdet.,6,,,,,,,,cat
+scp,w3,Q3,psoccoh03,Too many cultural differences damage the cohesion of Germans.,Zu viele kulturelle Unterschiede schaden dem Zusammenhalt der Deutschen.,6,,,,,,,,cat
+scp,w3,Q3,psoccoh04,The social inequalities in Germany are so great that they endanger cohesion.,"Die sozialen Ungleichheiten in Deutschland sind so groß, dass sie den Zusammenhalt gefährden.",6,,,,,,,,cat
+scp,w3,Q4,plifesat,"Now we would like to ask you about your satisfaction with your life in general. How satisfied are you with your life, all things considered?","Nun möchten wir Sie nach Ihrer Zufriedenheit mit Ihrem Leben insgesamt fragen. Wie zufrieden sind Sie gegenwärtig, alles in allem, mit Ihrem Leben?",14,"Please rate on a scale from 0 to 10, where 0 means 'Completely dissatisfied' and 10 means 'Completely satisfied'. You can use the values in between to make your estimate.","Bitte antworten Sie mit den Werten von 0 „Ganz und gar unzufrieden"" bis 10 „Ganz und gar zufrieden”. Mit den Werten dazwischen können Sie Ihre Zufriedenheit abstufen.",,,,,,cat
+scp,w3,Q5,6,How satisfied are you today with the following areas of your life?,Wie zufrieden sind Sie gegenwärtig mit den folgenden Bereichen Ihres Lebens?,,"Please rate on a scale from 0 to 10, where 0 means 'Completely dissatisfied' and 10 means 'Completely satisfied'. You can use the values in between to make your estimate.",Bitte antworten Sie mit den Werten von 0 „Ganz und gar unzufrieden” bis 10 „Ganz und gar zufrieden”. Mit den Werten dazwischen können Sie Ihre Zufriedenheit abstufen.,,,,,,txt
+scp,w3,Q5,7,How satisfied are you …,Wie zufrieden sind Sie …,,,,,,,,,txt
+scp,w3,Q5,plifesat01,... with your health?,… mit Ihrer Gesundheit?,14,,,,,,,,cat
+scp,w3,Q5,plifesat02,... with your sleep?,… mit Ihrem Schlaf?,14,,,,,,,,cat
+scp,w3,Q5,plifesat03,... (if employed) with your job?,… (falls Sie erwerbstätig sind) mit Ihrer Arbeit?,14,,,,,,,,cat
+scp,w3,Q5,plifesat04,... (if you are a homemaker) with your work at home?,… (falls Sie im Haushalt tätig sind) mit Ihrer Tätigkeit im Haushalt?,14,,,,,,,,cat
+scp,w3,Q5,plifesat05,... with your household income?,… mit dem Einkommen Ihres Haushalts?,14,,,,,,,,cat
+scp,w3,Q5,plifesat06,... with your personal income?,… mit Ihrem persönlichen Einkommen?,14,,,,,,,,cat
+scp,w3,Q5,plifesat07,... with your dwelling?,… mit Ihrer Wohnung?,14,,,,,,,,cat
+scp,w3,Q5,plifesat08,… with your home environment?,… mit Ihrem Wohnumfeld?,14,,,,,,,,cat
+scp,w3,Q5,plifesat09,... with your leisure time?,… mit Ihrer Freizeit?,14,,,,,,,,cat
+scp,w3,Q5,plifesat10,... (if you have small children) with the childcare available?,… (falls Sie Kinder im Vorschulalter haben) mit den vorhandenen Möglichkeiten der Kinderbetreuung?,14,,,,,,,,cat
+scp,w3,Q5,plifesat11,... with your family life?,… mit Ihrem Familienleben?,14,,,,,,,,cat
+scp,w3,Q5,plifesat12,… with your schooling and vocational training?,… mit Ihrer Schul- und Berufsausbildung?,14,,,,,,,,cat
+scp,w3,Q6,plifeuse,Do you have the feeling that what you are doing in your life is valuable and useful?,"Haben Sie das Gefühl, dass das, was Sie in Ihrem Leben machen, wertvoll und nützlich ist? ",9,"Please rate on a scale from 0 to 10, where 0 means 'not at all valuable or useful' and 10 means 'completely valuable and useful'. You can use the values in between to make your estimate.",Bitte antworten Sie mit den Werten von 0 „Überhaupt nicht wertvoll und nützlich“ bis 10 „Vollkommen wertvoll und nützlich“. Mit den Werten dazwischen können Sie Ihre Meinung abstufen.,,,,,,cat
+scp,w3,Q7,8,Please state how often you experienced the following feelings in the last four weeks.,Wie häufig haben Sie die folgenden Gefühle in den letzten vier Wochen erlebt?,,,,,,,,,txt
+scp,w3,Q7,9,How often have you felt …,Wie häufig haben Sie sich …,,,,,,,,,txt
+scp,w3,Q7,pfeelnow01,… angry?,… ärgerlich gefühlt?,7,,,,,,,,cat
+scp,w3,Q7,pfeelnow02,… worried?,… ängstlich gefühlt?,7,,,,,,,,cat
+scp,w3,Q7,pfeelnow03,… happy?,… glücklich gefühlt?,7,,,,,,,,cat
+scp,w3,Q7,pfeelnow04,… sad?,… traurig gefühlt?,7,,,,,,,,cat
+scp,w3,Q7,pfeelnow05,… lonely?,… einsam gefühlt?,7,,,,,,,,cat
+scp,w3,Q8,pclimsor,How worried are you about climate change?,Wie besorgt sind Sie über den Klimawandel?,10,,,,,,,,cat
+scp,w3,Q9,pclimcon,How convinced are you that taking action now can still stop climate change?,"Wie sehr sind Sie davon überzeugt, dass man durch Maßnahmen den Klimawandel noch aufhalten kann? ",11,,,,,,,,cat
+scp,w3,Q10,10,To what extent do you feel affected by the following extreme weather events in your place of residence?,Inwiefern fühlen Sie sich von folgenden Extremwetterereignissen an Ihrem Wohnort betroffen?,,Please respond with values ranging from 0 “Not at all affected” to 10 “Very affected”. You can use the values in between to rate the extent to which you feel affected.,"Bitte antworten Sie mit den Werten von 0 „Überhaupt nicht betroffen“ bis 10 „Sehr betroffen“. Mit den Werten dazwischen können Sie das Ausmaß abstufen, in dem Sie sich betroffen fühlen.",,,,,,txt
+scp,w3,Q10,pweathev01,Heat waves/droughts,Hitzewellen/Dürre,12,,,,,,,,cat
+scp,w3,Q10,pweathev02,Heavy rain/floods,"Starkregen/
+
+Überschwemmungen",12,,,,,,,,cat
+scp,w3,Q10,pweathev03,Storms,Stürme,12,,,,,,,,cat
+scp,w3,Q11,11,To what extent do you agree with the following statements?,Inwiefern stimmen Sie den folgenden Aussagen zu?,,,,,,,,,txt
+scp,w3,Q11,pgender01,A mother who works full-time can develop an equally warm and secure relationship with her children as a mother who does not work.,"Eine Mutter, die Vollzeit berufstätig ist, kann eine genauso warme und sichere Beziehung zu ihren Kindern aufbauen wie eine Mutter, die nicht berufstätig ist.",6,,,,,,,,cat
+scp,w3,Q11,pgender02,"In a good relationship, the man ensures that his partner never has to worry about financial matters.","In einer guten Beziehung sorgt der Mann dafür, dass sich seine Partnerin niemals um finanzielle Dinge sorgen muss.",6,,,,,,,,cat
+scp,w3,Q11,pgender03,"In general, fathers can look after children as well as mothers.","Im Allgemeinen sind Väter genauso geeignet, sich um die Kinder zu kümmern wie Mütter.",6,,,,,,,,cat
+scp,w3,Q11,pgender04,"If both partners work, they should share household and child care duties equally.","Falls beide Partner arbeiten, sollten sie sich Haushalt und Kinderpflege gleichermaßen teilen.",6,,,,,,,,cat
+scp,w3,Q11,pgender05,Children between 1 and 3 years of age suffer if they are looked after primarily in a daycare centre.,"Kinder zwischen 1 und 3 Jahren leiden, wenn sie überwiegend in einer Kita betreut werden.",6,,,,,,,,cat
+scp,w3,Q12,12,To what extent do you agree with the following statements?,Inwieweit stimmen Sie den folgenden Aussagen zu?,,,,,,,,,txt
+scp,w3,Q12,punivtrad01,Maintaining Germany’s traditions is important to me.,Die Tradition Deutschlands zu pflegen ist mir wichtig.,6,,,,,,,,cat
+scp,w3,Q12,punivtrad02,I try to stick to the customs and traditions handed down to me by my religion or family.,"Ich versuche, mich an die Sitten und Gebräuche zu halten, die mir von meiner Religion oder meiner Familie überliefert wurden.",6,,,,,,,,cat
+scp,w3,Q12,punivtrad03,"Germany has its own culture and values, which it must protect at all costs.","Deutschland hat seine eigene Kultur und Werte, die es unbedingt schützen muss.",6,,,,,,,,cat
+scp,w3,Q12,punivtrad04,"I value the diversity of lifestyles, cultures, and religions in Germany.","Ich schätze die Vielfalt von Lebensstilen, Kulturen und Religionen in Deutschland.",6,,,,,,,,cat
+scp,w3,Q12,punivtrad05,It is to the benefit of Germany to have a diversity of different cultures.,"Es ist besser für Deutschland, wenn es eine Vielfalt unterschiedlicher Kulturen gibt.",6,,,,,,,,cat
+scp,w3,Q12,punivtrad06,"I believe that everyone should have the right to live in any country of their choice, wherever that is.","Ich glaube, dass jeder Mensch das Recht haben sollte, in jedem Land der Welt zu leben, wo immer das auch ist.",6,,,,,,,,cat
+scp,w3,Q13,13,"Considering the effort that you have put into your standard of living so far:
+
+To what extend do the following statements apply to you personally?","Bitte denken Sie an den Aufwand, den Sie bisher für Ihren Lebensstandard erbracht haben:
+
+Wie sehr treffen die folgenden Aussagen auf Sie zu?",,,,,,,,,txt
+scp,w3,Q13,psoleval01,I have worked hard for my standard of living.,Ich habe hart für meinen Lebensstandard gearbeitet.,24,,,,,,,,cat
+scp,w3,Q13,psoleval02,I have done a lot to realize my aspirations.,"Ich habe viel dafür getan, um meine Ansprüche zu verwirklichen.",24,,,,,,,,cat
+scp,w3,Q13,psoleval03,Maintaining my standard of living takes a lot out of me.,Die Aufrechterhaltung meines Lebensstandards verlangt mir Einiges ab.,24,,,,,,,,cat
+scp,w3,Q13,psoleval04,My efforts pay off in the end.,Meine Bemühungen zahlen sich am Ende aus.,24,,,,,,,,cat
+scp,w3,Q13,psoleval05,"Given my efforts, I would have hoped for more.",Für meine Bemühungen hätte ich mir mehr erhofft.,24,,,,,,,,cat
+scp,w3,Q13,psoleval06,My current standard of living is way better than I had hoped for.,Mein Lebensstandard ist heute sehr viel besser als ich mir erhofft hatte.,24,,,,,,,,cat
+scp,w3,Q13,psoleval07,"In terms of my current standard of living, I have been very fortunate in life.","Was meinen Lebensstandard betrifft, hatte ich im Leben viel Glück.",24,,,,,,,,cat
+scp,w3,Q14,pladder01,"Imagine a ladder representing the different social strata in Germany.
+
+At the top of the ladder, on the tenth rung, are the people who are doing best: They have the most money, the best education, and a highly prestigious job. At the bottom of the ladder, on the first rung, are the people who are doing the worst: They have the least money, the lowest level of education, and are unemployed or have a job that no one wants or respects.
+
+Please think about where you currently stand on the ladder. On a scale of 1 (bottom) to 10 (top), please indicate which rung of the ladder corresponds to _your current position_ in society.","Stellen Sie sich vor, dass eine Leiter die verschiedenen Schichten der Gesellschaft in der Bundesrepublik darstellt.
+
+Oben auf der Leiter - auf Sprosse 10 - stehen die Leute, denen es am besten geht: Sie haben das meiste Geld, die beste Bildung und einen Beruf mit hohem Ansehen. Unten auf der Leiter - auf Sprosse 1 - stehen die Leute, denen es am schlechtesten geht: Sie haben am wenigsten Geld, die geringste Bildung und keine Arbeit oder einen Job, den niemand will oder achtet.
+
+Geben Sie bitte an, welche Sprosse der Leiter _Ihrer gegenwärtigen Position_ in der Gesellschaft entspricht.",198_2,,,,,,,,cat
+scp,w3,Q15,preldepriv,"Compared with how others live in Germany: Do you think you get your fair share, or do you get more or less than your fair share?","Im Vergleich dazu, wie andere Menschen hier in Deutschland leben: Glauben Sie, dass Sie persönlich Ihren gerechten Anteil erhalten, oder erhalten Sie persönlich mehr oder weniger als Ihren gerechten Anteil?",15,,,,,,,,cat
+scp,w3,Q16,pfreespeech,"Next, we are looking at freedom of expression. Do you feel able to say what you really think?","Nun geht es um Meinungsfreiheit. Fühlen Sie sich frei zu sagen, was Sie wirklich denken?",1+99,,,,,,,,cat
+scp,w3,Q17,15,"If you freely say what you really think:
+
+How likely is it that …","Wenn Sie frei sagen, was Sie wirklich denken:
+
+Wie wahrscheinlich ist es, dass …",,,,,,,,,txt
+scp,w3,Q17,pfrspcons01,... others contradict you?,… andere Ihnen widersprechen?,16,,,,,,,,cat
+scp,w3,Q17,pfrspcons02,... others feel offended?,… andere sich beleidigt fühlen?,16,,,,,,,,cat
+scp,w3,Q17,pfrspcons03,... you are called extreme or radical?,… man Sie als extrem oder radikal bezeichnet?,16,,,,,,,,cat
+scp,w3,Q17,pfrspcons04,"... you will be attacked personally on social media (e.g. Facebook, Twitter, et cetera.)?","… man Sie persönlich in den sozialen Medien (z.B. Facebook, Twitter usw.) attackiert?",16,,,,,,,,cat
+scp,w3,Q17,pfrspcons05,... your friends and acquaintances will turn away from you?,… sich Ihre Freunde und Bekannten von Ihnen abwenden?,16,,,,,,,,cat
+scp,w3,Q17,pfrspcons06,... it will harm you professionally?,… es Ihnen beruflich schadet?,16,,,,,,,,cat
+scp,w3,Q17,pfrspcons07,... there will be legal problems?,… es rechtliche Probleme gibt?,16,,,,,,,,cat
+scp,w3,Q18,16,"Next, we are looking at the political situation in Germany. To what extent do you agree with the following statements? ",Nun geht es um die politische Situation in Deutschland. Inwieweit stimmen Sie den folgenden Aussagen zu?,,,,,,,,,txt
+scp,w3,Q18,ppopul01,Politicians in Parliament very quickly lose touch with ordinary people.,Die Abgeordneten im Parlament verlieren ziemlich schnell den Kontakt mit dem Volk.,6,,,,,,,,cat
+scp,w3,Q18,ppopul02,People like me have no influence on what the government does.,"Leute wie ich haben keinen Einfluss darauf, was die Regierung macht.",6,,,,,,,,cat
+scp,w3,Q18,ppopul03,Politicians talk too much and take too little action.,Politiker reden zu viel und handeln zu wenig.,6,,,,,,,,cat
+scp,w3,Q18,ppopul04,The people should have the final say on the most important political issues by voting on them directly in referendums.,Das Volk sollte bei den wichtigsten politischen Sachfragen mittels Volksabstimmungen das letzte Wort haben.,6,,,,,,,,cat
+scp,w3,Q18,ppopul05,The people should be asked whenever important decisions are taken.,Das Volk sollte bei allen wichtigen Entscheidungen gefragt werden.,6,,,,,,,,cat
+scp,w3,Q18,ppopul06,"The people, not the politicians, should make our most important policy decisions.",Das Volk und nicht die Politiker sollten die wichtigsten politischen Entscheidungen treffen.,6,,,,,,,,cat
+scp,w3,Q18,ppopul07,Ordinary people all pull together.,Die einfachen Leute ziehen alle an einem Strang.,6,,,,,,,,cat
+scp,w3,Q18,ppopul08,Ordinary people are of good and honest character.,Einfache Leute verbindet ein guter und ehrlicher Charakter.,6,,,,,,,,cat
+scp,w3,Q18,ppopul09,Ordinary people share the same values and interests.,Die einfachen Leute teilen gemeinsame Werte und Interessen.,6,,,,,,,,cat
+scp,w3,Q19,pdemocfit,"To what extent do you agree with the following statement?
+
+Democracy is the political system that suits our society best.","Inwiefern stimmen Sie der folgenden Aussage zu?
+
+Die Demokratie ist das politische System, das am besten zu unserer Gesellschaft passt.",6,,,,,,,,cat
+scp,w3,Q20,pdemocsat,How satisfied are you with the way democracy works in Germany?,"Wie zufrieden sind Sie alles in allem mit der Art und Weise, wie die Demokratie in Deutschland funktioniert?",14,Please rate on a scale from 0 to 10.,Bitte antworten Sie mit den Werten von 0 bis 10.,,,,,,cat
+scp,w3,Q21,17,"How much do you personally trust each of the organizations or institutions.
+
+How about …","Wie sehr vertrauen Sie persönlich den folgenden öffentlichen Einrichtungen oder Organisationen?
+
+Wie ist das mit …",,,,,,,,,txt
+scp,w3,Q21,pinsttrust01,... the Federal Government?,… der Bundesregierung?,17,,,,,,,,cat
+scp,w3,Q21,pinsttrust02,… Germany’s parliament ?,… dem Bundestag?,17,,,,,,,,cat
+scp,w3,Q21,pinsttrust03,… the legal system?,… der Justiz?,17,,,,,,,,cat
+scp,w3,Q21,pinsttrust04,... authorities and public administration?,… Behörden und öffentlicher Verwaltung?,17,,,,,,,,cat
+scp,w3,Q21,pinsttrust05,... public broadcasting?,… dem öffentlich-rechtlichen Rundfunk?,17,,,,,,,,cat
+scp,w3,Q21,pinsttrust06,"... large internet companies (e.g. Google, Facebook, Twitter)?","… großen Internetunternehmen (z.B. Google, Facebook, Twitter)?",17,,,,,,,,cat
+scp,w3,Q21,pinsttrust07,… the police?,… der Polizei?,17,,,,,,,,cat
+scp,w3,Q21,pinsttrust08,… the political parties?,… den Parteien?,17,,,,,,,,cat
+scp,w3,Q21,pinsttrust09,… the European Union?,… der Europäischen Union?,17,,,,,,,,cat
+scp,w3,Q21,pinsttrust10,... the sciences?,… der Wissenschaft?,17,,,,,,,,cat
+scp,w3,Q21,pinsttrust11,"... civil society organisations (e.g. environmental associations, human rights groups, citizens’ initiatives)?","… zivilgesellschaftlichen Organisationen (z.B. Umweltverbände, Menschenrechtsgruppen, Bürgerinitiativen)?",17,,,,,,,,cat
+scp,w3,Q22,psundvote,Which party would you vote for if there were a parliamentary election next Sunday?,"Welche Partei würden Sie wählen, wenn am kommenden Sonntag Bundestagswahl wäre?",18,,,,,,,,cat
+scp,w3,Q22,psunpartoth,Which other party?,Welche andere Partei?,,Please enter,Bitte eintragen,,,,,,chr
+scp,w3,Q23,18,What feelings do you have towards people who …,"Welche Gefühle haben Sie gegenüber Personen, die …",,,,,,,,,txt
+scp,w3,Q23,pgrpsymp01,... live in a big city?,… in einer Großstadt leben?,19,,,,,,,,cat
+scp,w3,Q23,pgrpsymp02,... live in the countryside?,... auf dem Land leben?,19,,,,,,,,cat
+scp,w3,Q23,pgrpsymp03,... come from East Germany?,... aus Ostdeutschland kommen?,19,,,,,,,,cat
+scp,w3,Q23,pgrpsymp04,... come from West Germany?,... aus Westdeutschland kommen?,19,,,,,,,,cat
+scp,w3,Q23,pgrpsymp19,... have a migration background?,... einen Migrationshintergrund haben?,19,,,,,,,,cat
+scp,w3,Q23,pgrpsymp20,... do not have a migration background?,... keinen Migrationshintergrund haben?,19,,,,,,,,cat
+scp,w3,Q23,pgrpsymp18,... are Jews?,... Juden sind?,19,,,,,,,,cat
+scp,w3,Q23,pgrpsymp07,... are devout Muslims?,... gläubige Muslime sind?,19,,,,,,,,cat
+scp,w3,Q23,pgrpsymp08,... are devout Christians?,... gläubige Christen sind?,19,,,,,,,,cat
+scp,w3,Q23,pgrpsymp09,... have a university degree?,... einen Universitätsabschluss haben?,19,,,,,,,,cat
+scp,w3,Q23,pgrpsymp10,... do not have an educational qualification?,... keinen Ausbildungsabschluss haben?,19,,,,,,,,cat
+scp,w3,Q23,pgrpsymp11,"... have very little money (e.g. live on Bürgergeld/basic benefits, work at minimum wage)?","... sehr wenig Geld haben (z.B. leben von Bürgergeld/Grundsicherung, arbeiten zum Mindestlohn)?",19,,,,,,,,cat
+scp,w3,Q23,pgrpsymp12,"... have a plenty of money (e.g. are millionaires, own several houses)?","... sehr viel Geld haben (z.B. sind Millionäre, besitzen mehrere Häuser)?",19,,,,,,,,cat
+scp,w3,Q23,pgrpsymp13,... are politically left-wing?,... politisch links eingestellt sind?,19,,,,,,,,cat
+scp,w3,Q23,pgrpsymp14,... are politically right-wing?,... politisch rechts eingestellt sind?,19,,,,,,,,cat
+scp,w3,Q23,pgrpsymp15,... sympathise with Die Grünen?,... mit der Partei Die Grünen sympathisieren?,19,,,,,,,,cat
+scp,w3,Q23,pgrpsymp16,... sympathise with Alternative für Deutschland (AfD)?,... mit der Partei Alternative für Deutschland (AfD) sympathisieren?,19,,,,,,,,cat
+scp,w3,Q23,pgrpsymp17,... are homosexual?,... homosexuell sind?,19,,,,,,,,cat
+scp,w3,Q24,19,"Next, your circle of acquaintances. By acquaintances we mean people whose names you know and with whom you would have a brief conversation if you met them on the street or while shopping.
+
+How many of your acquaintances …","Jetzt geht es um Ihren Bekanntenkreis. Damit meinen wir Personen, deren Namen Sie kennen und mit denen Sie sich kurz unterhalten würden, wenn Sie sie auf der Straße oder beim Einkaufen treffen.
+
+Wie viele von Ihren Bekannten …",,,,,,,,,txt
+scp,w3,Q24,pgrpknow01,... live in a big city?,... leben in einer Großstadt?,20,,,,,,,,cat
+scp,w3,Q24,pgrpknow02,... live in the countryside?,... leben auf dem Land?,20,,,,,,,,cat
+scp,w3,Q24,pgrpknow03,... come from East Germany?,... kommen aus Ostdeutschland?,20,,,,,,,,cat
+scp,w3,Q24,pgrpknow04,... come from West Germany?,... kommen aus Westdeutschland?,20,,,,,,,,cat
+scp,w3,Q24,pgrpknow19,... have a migration background?,… haben einen Migrationshintergrund?,20,,,,,,,,cat
+scp,w3,Q24,pgrpknow20,... do not have a migration background?,... haben keinen Migrationshintergrund?,20,,,,,,,,cat
+scp,w3,Q24,pgrpknow18,... are Jews?,... sind Juden?,20,,,,,,,,cat
+scp,w3,Q24,pgrpknow07,... are devout Muslims?,... sind gläubige Muslime?,20,,,,,,,,cat
+scp,w3,Q24,pgrpknow08,... are devout Christians?,... sind gläubige Christen?,20,,,,,,,,cat
+scp,w3,Q24,pgrpknow09,… have a university degree?,... haben einen Universitätsabschluss?,20,,,,,,,,cat
+scp,w3,Q24,pgrpknow10,... do not have an educational qualification?,... haben keinen Ausbildungsabschluss?,20,,,,,,,,cat
+scp,w3,Q24,pgrpknow11,"... have very little money (e.g. live on Bürgergeld/basic benefits, work at minimum wage)?","... haben sehr wenig Geld (z.B. leben von Bürgergeld/Grundsicherung, arbeiten zum Mindestlohn)?",20,,,,,,,,cat
+scp,w3,Q24,pgrpknow12,"... have a plenty of money (e.g. are millionaires, own several houses)?","... haben sehr viel Geld (z.B. sind Millionäre, besitzen mehrere Häuser)?",20,,,,,,,,cat
+scp,w3,Q24,pgrpknow13,... are politically left-wing?,... sind politisch links eingestellt?,20,,,,,,,,cat
+scp,w3,Q24,pgrpknow14,... are politically right-wing?,... sind politisch rechts eingestellt?,20,,,,,,,,cat
+scp,w3,Q24,pgrpknow15,... sympathise with Die Grünen?,... sympathisieren mit der Partei Die Grünen?,20,,,,,,,,cat
+scp,w3,Q24,pgrpknow16,... sympathise with Alternative für Deutschland (AfD)?,... sympathisieren mit der Partei Alternative für Deutschland (AfD)?,20,,,,,,,,cat
+scp,w3,Q24,pgrpknow17,... are homosexual?,... sind homosexuell?,20,,,,,,,,cat
+scp,w3,Q25,21,To what extent do the following statements apply to you personally?,In welchem Maße treffen die folgenden Aussagen auf Sie persönlich zu?,,,,,,,,,txt
+scp,w3,Q25,preciproc01,"If someone does me a favor, I am prepared to return it.","Wenn mir jemand einen Gefallen tut, bin ich bereit, dies zu erwidern.",24,,,,,,,,cat
+scp,w3,Q25,preciproc02,"If I suffer a serious wrong, I will take revenge as soon as possible, no matter what the cost.","Wenn mir schweres Unrecht zuteilwird, werde ich mich um jeden Preis bei der nächsten Gelegenheit dafür rächen.",24,,,,,,,,cat
+scp,w3,Q25,preciproc03,"If somebody puts me in a difficult position, I will do the same to him/her.","Wenn mich jemand in eine schwierige Lage bringt, werde ich das Gleiche mit ihm machen.",24,,,,,,,,cat
+scp,w3,Q25,preciproc04,I go out of my way to help somebody who has been kind to me before.,"Ich strenge mich besonders an, um jemandem zu helfen, der mir mal geholfen hat.",24,,,,,,,,cat
+scp,w3,Q25,preciproc05,"If somebody offends me, I will offend him/her back.","Wenn mich jemand beleidigt, werde ich mich ihm gegenüber auch beleidigend verhalten.",24,,,,,,,,cat
+scp,w3,Q25,preciproc06,I am ready to undergo personal costs to help somebody who helped me before.,"Ich bin bereit, Kosten auf mich zu nehmen, um jemandem zu helfen, der mir früher einmal geholfen hat.",24,,,,,,,,cat
+scp,w3,Q26,pgentrust,"Generally speaking: would you say that most people can be trusted, or that you can’t be too careful in dealing with people?","Ganz allgemein gesprochen: Glauben Sie, dass man den meisten Menschen vertrauen kann, oder dass man im Umgang mit anderen Menschen nicht vorsichtig genug sein kann?",22,Please rate on a scale from 0 to 10.,Bitte antworten Sie mit den Werten von 0 bis 10.,,,,,,cat
+scp,w3,Q27,22,How often do you experience the following _in your family_?,Wie häufig machen Sie _in Ihrer Familie_ die folgenden Erfahrungen?,,,,,,,,,txt
+scp,w3,Q27,pfamexp01,There are disagreements or tensions that can be resolved.,"Es gibt Meinungsverschiedenheiten oder Spannungen, für die Lösungen gefunden werden.",23,,,,,,,,cat
+scp,w3,Q27,pfamexp02,There are disagreements or tensions that _cannot_ be resolved.,"Es gibt Meinungsverschiedenheiten oder Spannungen, für die _keine_ Lösungen gefunden werden.",23,,,,,,,,cat
+scp,w3,Q27,pfamexp03,I feel valued as a person.,Ich werde als Person wertgeschätzt.,23,,,,,,,,cat
+scp,w3,Q27,pfamexp04,I have the feeling that others look down on me.,"Ich habe das Gefühl, dass andere auf mich herabsehen.",23,,,,,,,,cat
+scp,w3,Q27,pfamexp05,There is a sense of togetherness.,Es herrscht ein Gefühl der Zusammengehörigkeit.,23,,,,,,,,cat
+scp,w3,Q27,pfamexp06,"When I need help and support, I get it.","Wenn ich Hilfe und Unterstützung brauche, erhalte ich diese auch.",23,,,,,,,,cat
+scp,w3,Q28,23,How often do you experience the following _at your workplace/work_?,Wie häufig machen Sie _an Ihrem Arbeitsplatz/bei Ihrer Arbeit_ die folgenden Erfahrungen?,,,,,,,,,txt
+scp,w3,Q28,pworkexp01,There are disagreements or tensions that can be resolved.,"Es gibt Meinungsverschiedenheiten oder Spannungen, für die Lösungen gefunden werden.",23a,,,,,,,,cat
+scp,w3,Q28,pworkexp02,There are disagreements or tensions that _cannot_ be resolved.,"Es gibt Meinungsverschiedenheiten oder Spannungen, für die _keine_ Lösungen gefunden werden.",23,,,,,Q28: pworkexp01 !=-2,,,cat
+scp,w3,Q28,pworkexp03,I feel valued as a person.,Ich werde als Person wertgeschätzt.,23,,,,,Q28: pworkexp01 !=-2,,,cat
+scp,w3,Q28,pworkexp04,I have the feeling that others look down on me.,"Ich habe das Gefühl, dass andere auf mich herabsehen.",23,,,,,Q28: pworkexp01 !=-2,,,cat
+scp,w3,Q28,pworkexp05,There is a sense of togetherness.,Es herrscht ein Gefühl der Zusammengehörigkeit.,23,,,,,Q28: pworkexp01 !=-2,,,cat
+scp,w3,Q28,pworkexp06,"When I need help and support, I get it.","Wenn ich Hilfe und Unterstützung brauche, erhalte ich diese auch.",23,,,,,Q28: pworkexp01 !=-2,,,cat
+scp,w3,Q29,24,How often do you experience the following _in your neighbourhood_?,Wie häufig machen Sie _in Ihrer Nachbarschaft_ die folgenden Erfahrungen?,,,,,,,,,txt
+scp,w3,Q29,pneighexp01,There are disagreements or tensions that can be resolved.,"Es gibt Meinungsverschiedenheiten oder Spannungen, für die Lösungen gefunden werden.",23,,,,,,,,cat
+scp,w3,Q29,pneighexp02,There are disagreements or tensions that _cannot_ be resolved.,"Es gibt Meinungsverschiedenheiten oder Spannungen, für die _keine_ Lösungen gefunden werden.",23,,,,,,,,cat
+scp,w3,Q29,pneighexp03,I feel valued as a person.,Ich werde als Person wertgeschätzt.,23,,,,,,,,cat
+scp,w3,Q29,pneighexp04,I have the feeling that others look down on me.,"Ich habe das Gefühl, dass andere auf mich herabsehen.",23,,,,,,,,cat
+scp,w3,Q29,pneighexp05,There is a sense of togetherness.,Es herrscht ein Gefühl der Zusammengehörigkeit.,23,,,,,,,,cat
+scp,w3,Q29,pneighexp06,"When I need help and support, I get it.","Wenn ich Hilfe und Unterstützung brauche, erhalte ich diese auch.",23,,,,,,,,cat
+scp,w3,Q30,25,Now some questions about your leisure time. Please indicate how often you take part in each activity:,"Nun einige Fragen zu Ihrer Freizeit. Geben Sie bitte zu jeder Tätigkeit an, wie oft Sie das machen: ",,,,,,,,,txt
+scp,w3,Q30,pactivity01,"Going out for dinner or drinks (café, pub, restaurant)","Essen oder trinken gehen (Café, Kneipe, Restaurant)",25,,,,,,,,cat
+scp,w3,Q30,pactivity02,"Visiting or being visited by neighbors, friends, or acquaintances","Gegenseitige Besuche von Nachbarn, Freunden oder Bekannten",25,,,,,,,,cat
+scp,w3,Q30,pactivity03,Visiting or being visited by family members or relatives,Gegenseitige Besuche von Familienangehörigen oder Verwandten,25,,,,,,,,cat
+scp,w3,Q30,pactivity04,"Using online social networks (for instance, Facebook/ Instagram/ Twitter)","Nutzung sozialer Online-Netzwerke (z.B. Facebook, Instagram, Twitter, etc.)",25,,,,,,,,cat
+scp,w3,Q30,pactivity05,"Keeping in touch with friends or relatives abroad (by telehopne, e-mail, Internet phone, etc.)","Kontakt zu Freunden oder Verwandten im Ausland haben (auch per Telefon, E-Mail, Internet-Telefonie)",25,,,,,,,,cat
+scp,w3,Q30,pactivity06,Going on an excursion or short trip,Ausflüge oder kurze Reisen machen,25,,,,,,,,cat
+scp,w3,Q30,pactivity07,"Participating in political parties, municipal politicis, citizens' initiatives","Beteiligung in Parteien, in der Kommunalpolitik, Bürgerinitiativen",25,,,,,,,,cat
+scp,w3,Q30,pactivity08,Volunteer work in clubs or social services,"Ehrenamtliche Tätigkeiten in Vereinen, Verbänden oder sozialen Diensten",25,,,,,,,,cat
+scp,w3,Q30,pactivity09,"Going to church, attending religious events","Kirchgang, Besuch religiöser Veranstaltungen",25,,,,,,,,cat
+scp,w3,Q30,pactivity10,"Watching television/films, series or videos (including media centers/internet live streams/DVDs etc.)","Fernsehen/Filme, Serien oder Videos sehen (auch Mediatheken/Internet-Streams/DVD etc.)",25,,,,,,,,cat
+scp,w3,Q30,pactivity11,Playing games online/on a computer/game console/smartphone,Computer-/Online-/Konsolen- oder Smartphonespiele,25,,,,,,,,cat
+scp,w3,Q30,pactivity12,Reading books (including e-books),Lesen von Büchern (auch eBooks),25,,,,,,,,cat
+scp,w3,Q30,pactivity13,Reading (daily) newspapers,Lesen von Tageszeitungen,25,,,,,,,,cat
+scp,w3,Q30,pactivity14,"Artistic and musical activities (painting, music, photography, theater, dance)","Künstlerische und musische Tätigkeiten (Malerei, Musizieren, Fotografie, Theater, Tanz)",25,,,,,,,,cat
+scp,w3,Q30,pactivity15,Doing repairs around the house/doing car repairs or maintenance/doing yard or garden work,"Reparaturen am Haus, in der Wohnung oder an Fahrzeugen/Gartenarbeit/Fahrzeugpflege",25,,,,,,,,cat
+scp,w3,Q30,pactivity16,Taking part in sports,Aktive sportliche Betätigung,25,,,,,,,,cat
+scp,w3,Q30,pactivity17,Going to sporting events,Besuch von Sportveranstaltungen,25,,,,,,,,cat
+scp,w3,Q30,pactivity18,"Going to the cinema, pop or jazz concerts, dance events, clubs","Kinobesuch, Besuch von Pop- oder Jazzkonzerten, Tanzveranstaltungen/Disco",25,,,,,,,,cat
+scp,w3,Q30,pactivity19,"Going to cultural events such as opera, classical concerts, theater, exhibitions","Besuch von Veranstaltungen wie Oper, klassische Konzerte, Theater, Ausstellungen",25,,,,,,,,cat
+scp,w3,Q30,pactivity20,Doing nothing/taking it easy/daydreaming,Einfach nichts tun/abhängen/träumen,25,,,,,,,,cat
+scp,w3,M2.2,1003,"Demographics (AP, HM)","Demographie (AP, HM)",,,,,,,,,txt
+scp,w3,Q31,pgender,What gender are you?,Welches Geschlecht haben Sie?,27,,,,,Q0: restype=1:2,,,cat
+scp,w3,Q32,350,When were you born?,Wann sind Sie geboren?,,,,,,Q0: restype=1:2,,,txt
+scp,w3,Q32,pbirthmnth,Month […],Monat […],,,,,,,,,int
+scp,w3,Q32,pbirthyear,Year […],Jahr […],,,,,,,,,int
+scp,w3,Q33,pfamstat,What is your marital status?,Wie ist Ihr Familienstand?,28,,,,,Q0: restype=1:2,,,cat
+scp,w3,Q34,pcohab,Are you living with a partner in the household?,Leben Sie mit einem Partner/einer Partnerin zusammen im Haushalt?,1+99,,,,,Q0: restype=1:2,,,cat
+scp,w3,Q34a,356,What year was your partner born?,In welchem Jahr ist Ihr Partner/Ihre Partnerin geboren?,,,,,,Q0 & Q34: restype=1:2 & pcohab=1,,,txt
+scp,w3,Q34a,pcohabgebyear,In: [...],Im Jahr: […],,,,,,,,,int
+scp,w3,Q34b,pcohabgender,What gender is your partner?,Welches Geschlecht hat Ihr Partner/Ihre Partnerin?,27,,,,,Q0 & Q34: restype=1:2 & pcohab=1,,,cat
+scp,w3,Q35,psubjhealth,How would you describe your current health?,Nun wieder zu Ihnen persönlich: Wie würden Sie Ihren gegenwärtigen Gesundheitszustand beschreiben?,26,,,,,Q0: restype=1:2,,,cat
+scp,w3,Q36,pdisability,Have you been officially assessed as being severely disabled (schwerbehindert) or partially incapable of work (erwerbsgemindert) for medical reasons?,Sind Sie nach amtlicher Feststellung erwerbsgemindert oder schwerbehindert?,1+99,,,,,Q0: restype=1:2,,,cat
+scp,w3,Q36a,pdisabdegree,What is the degree of your reduced capability to work (Erwerbsminderung) or disabilty (Schwerbehinderung)?,Bitte geben Sie den Grad der Behinderung bzw. den Grad der Minderung der Erwerbsfähigkeit an:,29,,,,,Q0 & Q36: restype=1:2 & pdisability=1,,,cat
+scp,w3,Q37,36,"How many people live permanently in your household, children, and _yourself included_?","Wie viele Personen leben ständig in Ihrem Haushalt, Kinder und _Sie selbst mit eingeschlossen_?",,,,,,Q0: restype=1:2,,,txt
+scp,w3,Q37,phhsize,Number: […],Anzahl: […],,,,,,,,,int
+scp,w3,Q38,41,"How many persons who live in your household all the time (_including yourself_), …","Wie viele Personen, die ständig in Ihrem Haushalt leben (_Sie selbst mit eingeschlossen_), …",,,,,,Q0 & Q37: restype=1:2 & (phhsize>1 | (phhsize=-1 | phhsize=-9)),,,txt
+scp,w3,Q38,42,... are aged 18 or over?,… sind 18 Jahre oder älter?,,,,,,,,,txt
+scp,w3,Q38,phhage01,Number: [...] people,Anzahl: [...] Personen,,,,,,,,,int
+scp,w3,Q38,43,... are children under the age of 14?,… sind Kinder unter 14 Jahre?,,,,,,,,,txt
+scp,w3,Q38,phhage02,Number: [...] people,Anzahl: [...] Personen,,,,,,,,,int
+scp,w3,Q38,phhage03,There are no children under the age of 14 in my household,Keine Kinder unter 14 Jahren im Haushalt,,,,,,,,,bin
+scp,w3,Q39,confirm_edu01,"Last time you stated that the highest school-leaving certificate you have achieved is _""[pre_pedu01]""_.
+
+Does that still apply?","Das letzte Mal haben Sie bei der Frage nach Ihrem höchsten allgemeinbildenden Schulabschluss _„[pre_pedu01]“_ angegeben.
+
+Ist das noch zutreffend?",1+99,,,,,"Q0 & pgmode & PRELOADS_3: restype=1:2 & pgmode=300 & pre_pedu01=1,2,3,4,5,7,8",,,cat
+scp,w3,Q39a,pedu01,What is the _highest_ school-leaving certificate that you've achieved?,Welchen _höchsten_ allgemeinbildenden Schulabschluss haben Sie?,30,"If you graduated abroad, please state a comparable degree.",Bei Abschluss im Ausland geben Sie bitte einen vergleichbaren Abschluss an.,,,Q0 & pgmode & PRELOADS_3 & Q39: restype=1:2 & (pgmode=210 | pre_pedu01=6 | pre_pedu01=-1 | pre_pedu01=-9 | confirm_edu01 !=1),,,cat
+scp,w3,Q39b,peduoth01,What other _highest_ general school leaving certificate do you have?,Welchen sonstigen _höchsten_ allgemeinbildenden Schulabschluss haben Sie?,,Please enter.,Bitte eintragen.,,,Q0 & Q39a: restype=1:2 & pedu01=6,,,chr
+scp,w3,Q40,confirm_edu02,"Last time you stated your highest educational qualification is _""[pre_pedu02]""_.
+
+Does that still apply?","Das letzte Mal haben Sie bei der Frage nach Ihrem höchsten Ausbildungsabschluss _„[pre_pedu02]“_ angegeben.
+
+Ist das noch zutreffend?",1+99,,,,,"Q0 & pgmode & PRELOADS_4: restype=1:2 & pgmode=300 & pre_pedu02=1,2,3,4,5,6,7,8,9,10,11,13,14,15",,,cat
+scp,w3,Q40a,pedu02,What is the _highest_ educational qualification you've achieved?,Und welchen _höchsten_ Ausbildungsabschluss haben Sie?,31,"If you graduated abroad, please state a comparable degree.",Bei Abschluss im Ausland geben Sie bitte einen vergleichbaren Abschluss an.,,,Q0 & pgmode & PRELOADS_4 & Q40: restype=1:2 & (pgmode=210 | pre_pedu02=12 | pre_pedu02=-1 | pre_pedu02=-9 | confirm_edu02 !=1),,,cat
+scp,w3,Q41,ppaidwork,"Have you done any paid work during the last 7 days, even if it was only for an hour or a few hours?","Haben Sie während der letzten 7 Tage irgendeine bezahlte Arbeit ausgeübt, auch wenn diese nur für eine Stunde oder für wenige Stunden war?",1+99,"Please also respond with “Yes” if you would normally have worked in the last 7 days but have been temporarily absent, for example, due to annual leave, illness, bad weather or other reasons.","Bitte antworten Sie auch mit „Ja“, wenn Sie in den letzten 7 Tagen normalerweise gearbeitet hätten, aber zum Beispiel wegen Urlaub, Krankheit, schlechtem Wetter oder anderen Gründen zeitweise abwesend waren. ",,,Q0: restype=1:2,,,cat
+scp,w3,Q42,50,Which of the following sources of income do you personally receive currently?,Welche der folgenden Einkünfte beziehen Sie persönlich derzeit?,,Please select _everything_ that applies.,"Bitte geben Sie _alles_ an, was zutrifft.",,,Q0: restype=1:2,,,txt
+scp,w3,Q42,pincsource01,Earned income,Erwerbseinkommen,,,,,,,,,bin
+scp,w3,Q42,pincsource02,"Retirement, pension (Widow’s/widower’s/orphan’s pension)","Rente, Pension (auch Witwenrente, Waisenrente)",,,,,,,,,bin
+scp,w3,Q42,pincsource03,Unemployment benefits (“ALG I” – also while attending further education/retraining or while receiving a transitional allowance),Arbeitslosengeld (“ALG I” – auch bei Fortbildung / Umschulung oder Übergangsgeld),,,,,,,,,bin
+scp,w3,Q42,pincsource04,BAföG grant/scholarship/vocational training allowance,"BAföG, Stipendium, Berufsausbildungsbeihilfe",,,,,,,,,bin
+scp,w3,Q42,pincsource05,"Maintenance payments from former spouse or life partner/including child support, advance maintenance payment from child maintenance funds","Unterhalt vom früheren Ehepartner oder Lebenspartner/ einschließlich Kindesunterhalt, Unterhaltszahlung aus Unterhaltsvorschusskassen",,,,,,,,,bin
+scp,w3,Q42,pincsource06,Other support from persons who do not live in the household,"Sonstige Unterstützung von Personen, die nicht im Haushalt leben",,,,,,,,,bin
+scp,w3,Q42,pnoincsource,None of these,Nichts davon,,,,,,,,,bin
+scp,w3,Q43,53,"How much did you earn last month? If possible, please specify both:
+
+– gross earnings, i.e. wages or salaries before deducting taxes and social security
+
+– net earnings, i.e. the amount after deducting taxes and contributions to pension, unemployment and health insurance","Wie hoch war Ihr Arbeitsverdienst im letzten Monat? Bitte geben Sie nach Möglichkeit beides an:
+
+- den Bruttoverdienst, das heißt Lohn oder Gehalt vor Abzug von Steuern und Sozialversicherung
+
+- den Nettoverdienst, das heißt den Betrag nach Abzug von Steuern und Beiträgen zur Rentenversicherung, Arbeitslosen- und Krankenversicherung",,"If you received extra income such as vacation pay or back pay, please do not include this. Please do include overtime pay. If you are self-employed: Please estimate your monthly income before and after taxes.
+
+Please enter income from pensions in the following question.","Wenn Sie im letzten Monat Sonderzahlungen hatten, z.B. Urlaubsgeld oder Nachzahlungen, rechnen Sie diese bitte nicht mit. Entgelt für Überstunden rechnen Sie dagegen mit. Falls Sie selbständig sind: Bitte schätzen Sie Ihren monatlichen Gewinn vor und nach Steuern.
+
+Einkünfte aus Rente oder Pension geben Sie bitte in der Folgefrage an.",,,Q0: restype=1:2,,,txt
+scp,w3,Q43,54,Last month's work earnings were ...,Der Arbeitsverdienst betrug im letzten Monat …,,,,,,,,,txt
+scp,w3,Q43,plabincbrut,gross [...] Euro,brutto [...] Euro,,,,,,,,,int
+scp,w3,Q43,plabincnet,net [...] Euro,netto [...] Euro,,,,,,,,,int
+scp,w3,Q43,pnolabinc,I was not employed last month.,War im letzten Monat nicht erwerbstätig.,,,,,,,,,bin
+scp,w3,Q44,62,Apart from the earnings from your job: What is your other personal income per month?,Außer Ihrem Arbeitsverdienst: Wie hoch sind Ihre weiteren persönlichen Einkünfte im Monat?,,"Please also include income from persions, but leave out Arbeitslosengeld II or Bürgergeld.
+
+If you cannot specify the exact monthly amount, please give an estimate.
+
+Household money, pocket money or gifts of money from household members should not be included.","Geben Sie hier bitte auch Ihre Einkünfte aus Rente oder Pension an. Nicht gemeint sind Arbeitslosengeld II oder Bürgergeld.
+
+Wenn Sie den monatlichen Betrag nicht genau sagen können, geben Sie bitte einen Schätzbetrag an.
+
+Haushaltsgeld, Taschengeld oder Geldgeschenke von Haushaltsmitgliedern sollen nicht mitgerechnet werden.",,,Q0: restype=1:2,,,txt
+scp,w3,Q44,potherinc,In total: [...] Euros per month,Zusammengenommen: [...] Euro im Monat,,,,,,,,,int
+scp,w3,Q45,pempstat,In what employment situation are you _mainly_ at the moment?,In welcher Erwerbssituation sind Sie derzeit _hauptsächlich_?,49,"Retirees or individuals in the federal volunteer service (Bundesfreiwilligendienst) who also work in addition to this, please state your job here.","Rentner oder Personen im Bundesfreiwilligendienst, die zusätzlich eine Erwerbstätigkeit ausüben, geben hier bitte die Erwerbstätigkeit an.",,,Q0: restype=1:2,,,cat
+scp,w3,Q46,pparentalpt,Is this part-time employment under the German Parental Allowances and Parental Leave Act (BEEG)?,"Ist das eine Teilzeitbeschäftigung nach dem Gesetz zur Elternteilzeit (nach Bundeselterngeld- und Elternzeitgesetz, BEEG)?",1+99,,,,,Q0 & Q45: restype=1:2 & pempstat=2,,,cat
+scp,w3,Q47,pminijob,"Is this marginal employment according to the €520 or €1,600 regulation (mini-job or midi-job)?",Ist das eine geringfügige Beschäftigung nach der 520- bzw. 1.600-Euro-Regelung (Mini- bzw. Midi-Job)?,32,,,,,Q0 & Q45: restype=1:2 & pempstat=3,,,cat
+scp,w3,Q48,pminipension,Do you make a voluntary pension contribution for your Mini-Job?,Leisten Sie für Ihren Mini-Job die freiwillige Beitragsaufstockung zur Rentenversicherung?,1+99,,,,,Q0 & Q47: restype=1:2 & pminijob=1,,,cat
+scp,w3,Q49,poccupation,What is your current position/occupation?,Welche berufliche Tätigkeit üben Sie derzeit aus?,,"Please state the exact title (if possible in German). For example, do not write „kaufmännische Angestellte” (clerk), but „Speditionskauffrau” (shipping clerk); not „Arbeiter” (blue-collar worker), but „Maschinenschlosser” (machine metalworker). If you are a civil servant, please give your official title, for example, „Polizeimeister” (police chief) or „Studienrat” (secondary school teacher). If you are an apprentice or in vocational training, please state the occupation for which you were trained.","Bitte geben Sie die genaue Tätigkeitsbezeichnung an, also z.B. nicht „kaufmännische/r Angestellte/r“, sondern: „Speditionskauffrau/mann“, nicht „Arbeiter/in“, sondern: „Maschinenschlosser/in“. Wenn Sie Beamte/r sind, geben Sie bitte Ihre Amtsbezeichnung an, z.B. „Polizeimeister/in“, oder „Studienrat/rätin“. Wenn Sie in Ausbildung sind, geben Sie bitte Ihren Ausbildungsberuf an.",,,Q0 & Q45: restype=1:2 & pempstat=1:4,,,chr
+scp,w3,Q50,psector,What sector of business or industry is your company or institution active in for the most part?,In welchem Wirtschaftszweig/welcher Branche/welchem Dienstleistungsbereich ist das Unternehmen bzw. die Einrichtung überwiegend tätig?,,"Please state the exact sector in German. For example, do not write “Industrie” (industry), but “Elektroindustrie” (electronics industry); not “Handel” (trade), but “Einzelhandel” (retail trade); not “öffentlicher Dienst” (public service), but “Krankenhaus” (hospital).","Bitte geben Sie die genaue Bezeichnung an, z. B. nicht „Industrie“, sondern „Elektroindustrie“; nicht „Handel“, sondern „Einzelhandel“; nicht „öffentlicher Dienst“, sondern „Krankenhaus“.",,,Q0 & Q45: restype=1:2 & pempstat=1:4,,,chr
+scp,w3,Q51_1,confirm_occstat_1,"Last time you stated that your main professional position is _""apprentice or intern""_.
+
+Does that still apply?","Das letzte Mal haben Sie bei der Frage nach Ihrer hauptsächlichen beruflichen Stellung _„Auszubildende und Praktikanten“_ angegeben.
+
+Ist das noch zutreffend?",1+99,,,,,Q0 & pgmode & PRELOADS_5 & Q45: restype=1:2 & pgmode=300 & pre_poccstat=5 & pempstat=1:4,,,cat
+scp,w3,Q51_2,confirm_occstat_2,"Last time you stated that your main professional position is _""civil servant, [pre_pcivil]""_.
+
+Does that still apply?","Das letzte Mal haben Sie bei der Frage nach Ihrer hauptsächlichen beruflichen Stellung _Beamter, [pre_pcivil]_ angegeben.
+
+Ist das noch zutreffend?",1+99,,,,,Q0 & pgmode & PRELOADS_5 & PRELOADS_6 & Q45: restype=1:2 & pgmode=300 & pre_poccstat=2 & pre_pcivil=1:4 & pempstat=1:4,,,cat
+scp,w3,Q51_3,confirm_occstat_3,"Last time you stated that your main professional position is _""[pre_pempl]""_.
+
+Does that still apply?","Das letzte Mal haben Sie bei der Frage nach Ihrer hauptsächlichen beruflichen Stellung _„[pre_pempl]“_ angegeben.
+
+Ist das noch zutreffend?",1+99,,,,,Q0 & pgmode & PRELOADS_5 & PRELOADS_7 & Q45: restype=1:2 & pgmode=300 & pre_poccstat=3 & pre_pempl=1:4 & pempstat=1:4,,,cat
+scp,w3,Q51_4,confirm_occstat_4,"Last time you stated that your main professional position is _""[pre_pworker]""_.
+
+Does that still apply?","Das letzte Mal haben Sie bei der Frage nach Ihrer hauptsächlichen beruflichen Stellung _„[pre_pworker]“_ angegeben.
+
+Ist das noch zutreffend?",1+99,,,,,Q0 & pgmode & PRELOADS_5 & PRELOADS_8 & Q45: restype=1:2 & pgmode=300 & pre_poccstat=4 & pre_pworker=1:5 & pempstat=1:4,,,cat
+scp,w3,Q51,poccstat,In what professional position are you _mainly_ employed at the moment?,In welcher beruflichen Stellung sind Sie derzeit _hauptsächlich_ beschäftigt?,33,,,,,Q0 & pgmode & PRELOADS_5 & PRELOADS_6 & PRELOADS_7 & PRELOADS_8 & Q45 & Q51_1 & Q51_2 & Q51_3 & Q51_4: restype=1:2 & pempstat=1:4 & (pgmode=210 | ((pre_poccstat=1 | pre_poccstat=-1 | pre_poccstat=-9) | ((pre_pcivil=-1 | pre_pcivil=-9) & (pre_pempl=-1 | pre_pempl=-9) & (pre_pworker=-1 | pre_pworker-9)) | (confirm_occstat_1 !=1 & confirm_occstat_2 !=1 & confirm_occstat_3 !=1 & confirm_occstat_4 !=1))),,,cat
+scp,w3,Q52,pselfemp2,What kind of self-employed person are you?,Zu welcher Art von Selbständigen gehören Sie?,34,,,,,Q0 & Q51: restype=1:2 & poccstat=1,,,cat
+scp,w3,Q53,354,How many employees do you currently have?,Wie viele Mitarbeitende haben Sie derzeit?,,,,,,"Q0 & Q52: restype=1:2 & pselfemp2=1,4,5,6,9,10,11",,,txt
+scp,w3,Q53,pnemploy,Employees: […],Mitarbeitende: […],,,,,,,,,int
+scp,w3,Q54,pcivil,What kind of civil servant are you?,Zu welcher Art von Beamten gehören Sie?,35,,,,,Q0 & Q51_2 & Q51: restype=1:2 & poccstat=2 & confirm_occstat_2 !=1,,,cat
+scp,w3,Q55,pempl,What kind of employee are you?,Zu welcher Art von Angestellten gehören Sie?,36,,,,,Q0 & Q51_3 & Q51: restype=1:2 & poccstat=3 & confirm_occstat_3 !=1,,,cat
+scp,w3,Q56,pworker,What kind of worker are you?,Zu welcher Art von Arbeitern gehören Sie?,37,,,,,Q0 & Q51_4 & Q51: restype=1:2 & poccstat=4 & confirm_occstat_4 !=1,,,cat
+scp,w3,Q57,72,"Next, we are looking at your current main occupation.",Nun haben wir weitere Fragen zu Ihrer derzeitigen Haupterwerbstätigkeit.,,,,,,Q0 & Q45 & Q51 & Q51_1: restype=1:2 & pempstat=1:3 & poccstat !=1 & poccstat !=5 & confirm_occstat_1 !=1,,,txt
+scp,w3,Q57,pempcond01,Do you work for a public sector employer?,"Gehört der Betrieb, in dem Sie arbeiten, zum öffentlichen Dienst?",1+99,,,,,,,,cat
+scp,w3,Q57,pempcond02,"In your position at work, do you supervise others? In other words, do people work under your direction?","Sind Sie anderen bei der Arbeit leitend vorgesetzt, d.h. dass Personen nach Ihren Anweisungen arbeiten?",1+99,,,,,,,,cat
+scp,w3,Q57,pempcond03,"Is this work through a temporary employment agency (Zeitarbeit, Leiharbeit)?",Handelt es sich um ein Zeitarbeits- bzw. Leiharbeitsverhältnis?,1+99,,,,,,,,cat
+scp,w3,Q58,pcontract,Do you have a fixed-term or permanent employment contract?,Haben Sie einen unbefristeten Arbeitsvertrag oder ein befristetes Arbeitsverhältnis?,38,,,,,Q0 & Q45 & Q51 & Q51_1: restype=1:2 & pempstat=1:3 & poccstat !=1 & poccstat !=5 & confirm_occstat_1 !=1,,,cat
+scp,w3,Q59,pshorttime,Are you currently employed in short-time work?,Sind Sie aktuell in Kurzarbeit?,1+99,,,,,Q0 & Q45 & Q51 & Q51_1: restype=1:2 & pempstat=1:3 & poccstat !=1 & poccstat !=5 & confirm_occstat_1 !=1,,,cat
+scp,w3,Q60,73,"When did you start working for your current employer?
+
+Since:","Seit wann sind Sie bei Ihrem jetzigen Arbeitgeber beschäftigt?
+
+Seit:",,,,,,Q0 & Q45 & Q51: restype=1:2 & pempstat=1:4 & poccstat!=1,,,txt
+scp,w3,Q60,phiremonth,Month: […],Monat: […],,,,,,,,,int
+scp,w3,Q60,phireyear,Year: […],Jahr: […],,,,,,,,,int
+scp,w3,Q61,pfirmsize,"Approximately how many people does the company employ as a whole?
+
+This does not refer to a local unit of the company, but to the entire company.","Wie viele Beschäftigte hat das Gesamtunternehmen etwa?
+
+Nicht gemeint ist hierbei gegebenenfalls die lokale Betriebsstätte.",39,,,,,Q0 & Q45 & Q51: restype=1:2 & pempstat=1:4 & poccstat!=1,,,cat
+scp,w3,Q62,78,How many hours per week are _stipulated in your contract_ (excluding overtime)?,Wie viele Wochenstunden beträgt Ihre _vereinbarte Arbeitszeit_ ohne Überstunden?,,Rounding fractions to the first decimal place.,Bitte geben Sie maximal eine Stelle nach dem Komma ein.,,,Q0 & Q45 & Q51: restype=1:2 & pempstat=1:4 & poccstat!=1,,,txt
+scp,w3,Q62,pworkhrscontr,[...] hours per week,[...] Stunden pro Woche,,,,,,,,,int
+scp,w3,Q62,pworkhrscontr_NA,,,108a,,,,,,,,bin
+scp,w3,Q63,82,"What is the average of your _actual working hours_ per week including any overtime?
+
+If you are self-employed: What are your average working hours per week?","Und wie viele Stunden beträgt im Durchschnitt Ihre _tatsächliche Arbeitszeit_ pro Woche einschließlich eventueller Überstunden?
+
+Falls Sie selbständig sind: Wie viel beträgt im Durchschnitt Ihre Arbeitszeit pro Woche?",,,,,,Q0 & Q45: restype=1:2 & pempstat=1:4,,,txt
+scp,w3,Q63,pworkhrsact,[…] hours per week,[…] Stunden pro Woche,,,,,,,,,int
+scp,w3,M2.3,1004,Demographics (NHM),Demographie (NHM),,,,,,,,,txt
+scp,w3,Q64,pgender_n,What gender are you?,Welches Geschlecht haben Sie?,27,,,,,Q0: restype=3,,,cat
+scp,w3,Q65,87,When were you born?,Wann sind Sie geboren?,,,,,,Q0: restype=3,,,txt
+scp,w3,Q65,pbirthmnth_n,Month […],Monat […],,,,,,,,,int
+scp,w3,Q65,pbirthyear_n,Year […],Jahr […],,,,,,,,,int
+scp,w3,Q66a,porigin,In what country were you born?,In welchem Land sind Sie geboren?,77,,,,,Q0: restype=3,,,cat
+scp,w3,Q66b,pothcount,In which other country were you born?,In welchem anderen Land sind Sie geboren?,,,,,,Q0 & Q66a: restype=3 & porigin=2,,,chr
+scp,w3,Q66c,94,Since when do you mainly live in Germany?,Seit wann leben Sie hauptsächlich in Deutschland?,,,,,,Q0 & Q66a: restype=3 & porigin=2,,,txt
+scp,w3,Q66c,pgermstay,Since the year […],Seit dem Jahr […],,,,,,,,,int
+scp,w3,Q67a,97,Which citizenship do you have?,Welche Staatsbürgerschaft haben Sie?,,Please select _everything_ that applies.,"Bitte geben Sie _alles_ an, was zutrifft.",,,Q0: restype=3,,,txt
+scp,w3,Q67a,pnation01,German,Die deutsche,,,,,,,,,bin
+scp,w3,Q67a,pnation02,Another,Eine andere,,,,,,,,,bin
+scp,w3,Q67b,pnatoth,What other citizenship do you have?,Welche andere Staatsbürgerschaft haben Sie?,,,,,,Q0 & Q67a: restype=3 & pnation02=1,,,chr
+scp,w3,Q68,pmigback02,"Now, we would like to know more about the origins of your grandparents.
+
+Were all of your grandparents born in Germany?","Nun möchten wir etwas über die Herkunft Ihrer Großeltern erfahren.
+
+Sind Ihre Großeltern alle in Deutschland geboren?",79,,,,,Q0: restype=3,,,cat
+scp,w3,Q69,pfamstat_n,What is your marital status?,Wie ist Ihr Familienstand?,28,,,,,Q0: restype=3,,,cat
+scp,w3,Q70,pcohab_n,Are you living with a partner in the household?,Leben Sie mit einem Partner/einer Partnerin zusammen im Haushalt?,1+99,,,,,Q0: restype=3,,,cat
+scp,w3,Q70a,357,What year was your partner born?,In welchem Jahr ist Ihr Partner/Ihre Partnerin geboren?,,,,,,Q0 & Q70: restype=3 & pcohab_n=1,,,txt
+scp,w3,Q70a,pcohabgebyear_n,In: [...],Im Jahr: […],,,,,,,,,int
+scp,w3,Q70b,pcohabgender_n,What gender is your partner?,Welches Geschlecht hat Ihr Partner/Ihre Partnerin?,27,,,,,Q0 & Q70: restype=3 & pcohab_n=1,,,cat
+scp,w3,Q71a,pedu01_n,What is the _highest_ school-leaving certificate that you've achieved?,Welchen _höchsten_ allgemeinbildenden Schulabschluss haben Sie?,30,"If you graduated abroad, please state a comparable degree.",Bei Abschluss im Ausland geben Sie bitte einen vergleichbaren Abschluss an.,,,Q0: restype=3,,,cat
+scp,w3,Q71b,peduoth01_n,What other _highest_ general school leaving certificate do you have?,Welchen sonstigen _höchsten_ allgemeinbildenden Schulabschluss haben Sie?,,Please enter.,Bitte eintragen.,,,Q0 & Q71a: restype=3 & pedu01_n=6,,,chr
+scp,w3,Q72,pedu02_n,What is the _highest_ educational qualification you've achieved?,Und welchen _höchsten_ Ausbildungsabschluss haben Sie?,31,"If you graduated abroad, please state a comparable degree.",Bei Abschluss im Ausland geben Sie bitte einen vergleichbaren Abschluss an.,,,Q0: restype=3,,,cat
+scp,w3,Q73,ppaidwork_n,"Have you done any paid work during the last 7 days, even if it was only for an hour or a few hours?","Haben Sie während der letzten 7 Tage irgendeine bezahlte Arbeit ausgeübt, auch wenn diese nur für eine Stunde oder für wenige Stunden war?",1+99,"Please also respond with “Yes” if you would normally have worked in the last 7 days but have been temporarily absent, for example, due to annual leave, illness, bad weather or other reasons.","Bitte antworten Sie auch mit „Ja“, wenn Sie in den letzten 7 Tagen normalerweise gearbeitet hätten, aber zum Beispiel wegen Urlaub, Krankheit, schlechtem Wetter oder anderen Gründen zeitweise abwesend waren. ",,,Q0: restype=3,,,cat
+scp,w3,Q74,106,Which of the following sources of income do you personally receive currently?,Welche der folgenden Einkünfte beziehen Sie persönlich derzeit?,,Please select _everything_ that applies.,"Bitte geben Sie _alles_ an, was zutrifft.",,,Q0: restype=3,,,txt
+scp,w3,Q74,pincsource01_n,Earned income,Erwerbseinkommen,,,,,,,,,bin
+scp,w3,Q74,pincsource02_n,"Retirement, pension (Widow’s/widower’s/orphan’s pension)","Rente, Pension (auch Witwenrente, Waisenrente)",,,,,,,,,bin
+scp,w3,Q74,pincsource03_n,Unemployment benefits (“ALG I” – also while attending further education/retraining or while receiving a transitional allowance),Arbeitslosengeld (“ALG I” – auch bei Fortbildung / Umschulung oder Übergangsgeld),,,,,,,,,bin
+scp,w3,Q74,pincsource04_n,BAföG grant/scholarship/vocational training allowance,"BAföG, Stipendium, Berufsausbildungsbeihilfe",,,,,,,,,bin
+scp,w3,Q74,pincsource05_n,"Maintenance payments from former spouse or life partner/including child support, advance maintenance payment from child maintenance funds","Unterhalt vom früheren Ehepartner oder Lebenspartner/ einschließlich Kindesunterhalt, Unterhaltszahlung aus Unterhaltsvorschusskassen",,,,,,,,,bin
+scp,w3,Q74,pincsource06_n,Other support from persons who do not live in the household,"Sonstige Unterstützung von Personen, die nicht im Haushalt leben",,,,,,,,,bin
+scp,w3,Q74,pnoincsource_n,None of these,Nichts davon,,,,,,,,,bin
+scp,w3,Q75,109,"How much did you earn last month? If possible, please specify both:
+
+– gross earnings, i.e. wages or salaries before deducting taxes and social security
+
+– net earnings, i.e. the amount after deducting taxes and contributions to pension, unemployment and health insurance","Wie hoch war Ihr Arbeitsverdienst im letzten Monat? Bitte geben Sie nach Möglichkeit beides an:
+
+- den Bruttoverdienst, das heißt Lohn oder Gehalt vor Abzug von Steuern und Sozialversicherung
+
+- den Nettoverdienst, das heißt den Betrag nach Abzug von Steuern und Beiträgen zur Rentenversicherung, Arbeitslosen- und Krankenversicherung",,"If you received extra income such as vacation pay or back pay, please do not include this. Please do include overtime pay. If you are self-employed: Please estimate your monthly income before and after taxes.
+
+Please enter income from pensions in the following question.","Wenn Sie im letzten Monat Sonderzahlungen hatten, z.B. Urlaubsgeld oder Nachzahlungen, rechnen Sie diese bitte nicht mit. Entgelt für Überstunden rechnen Sie dagegen mit. Falls Sie selbständig sind: Bitte schätzen Sie Ihren monatlichen Gewinn vor und nach Steuern.
+
+Einkünfte aus Rente oder Pension geben Sie bitte in der Folgefrage an.",,,Q0: restype=3,,,txt
+scp,w3,Q75,110,Last month's work earnings were ...,Der Arbeitsverdienst betrug im letzten Monat …,,,,,,,,,txt
+scp,w3,Q75,plabincbrut_n,gross [...] Euro,brutto [...] Euro,,,,,,,,,int
+scp,w3,Q75,plabincnet_n,net [...] Euro,netto [...] Euro,,,,,,,,,int
+scp,w3,Q75,pnolabinc_n,I was not employed last month.,War im letzten Monat nicht erwerbstätig.,,,,,,,,,bin
+scp,w3,Q76,118,Apart from the earnings from your job: What is your other personal income per month?,Außer Ihrem Arbeitsverdienst: Wie hoch sind Ihre weiteren persönlichen Einkünfte im Monat?,,"Please also include income from persions, but leave out Arbeitslosengeld II or Bürgergeld.
+
+If you cannot specify the exact monthly amount, please give an estimate.
+
+Household money, pocket money or gifts of money from household members should not be included.","Geben Sie hier bitte auch Ihre Einkünfte aus Rente oder Pension an. Nicht gemeint sind Arbeitslosengeld II oder Bürgergeld.
+
+Wenn Sie den monatlichen Betrag nicht genau sagen können, geben Sie bitte einen Schätzbetrag an.
+
+Haushaltsgeld, Taschengeld oder Geldgeschenke von Haushaltsmitgliedern sollen nicht mitgerechnet werden.",,,Q0: restype=3,,,txt
+scp,w3,Q76,potherinc_n,In total: [...] Euros per month,Zusammengenommen: [...] Euro im Monat,,,,,,,,,int
+scp,w3,Q77,pempstat_n,In what employment situation are you _mainly_ at the moment?,In welcher Erwerbssituation sind Sie derzeit _hauptsächlich_?,49,"Retirees or individuals in the federal volunteer service (Bundesfreiwilligendienst) who also work in addition to this, please state your job here.","Rentner oder Personen im Bundesfreiwilligendienst, die zusätzlich eine Erwerbstätigkeit ausüben, geben hier bitte die Erwerbstätigkeit an.",,,Q0: restype=3,,,cat
+scp,w3,Q78,pgainemp,Were you once in full-time or part-time employment?,Waren Sie früher einmal voll- oder teilzeiterwerbstätig?,1+99,,,,,Q0 & Q77: restype=3 & pempstat_n=5:13,,,cat
+scp,w3,Q79,pparentalpt_n,Is this part-time employment under the German Parental Allowances and Parental Leave Act (BEEG)?,"Ist das eine Teilzeitbeschäftigung nach dem Gesetz zur Elternteilzeit (nach Bundeselterngeld- und Elternzeitgesetz, BEEG)?",1+99,,,,,Q0 & Q77: restype=3 & pempstat_n=2,,,cat
+scp,w3,Q80,pminijob_n,"Is this marginal employment according to the €520 or €1,600 regulation (mini-job or midi-job)?",Ist das eine geringfügige Beschäftigung nach der 520- bzw. 1.600-Euro-Regelung (Mini- bzw. Midi-Job)?,32,,,,,Q0 & Q77: restype=3 & pempstat_n=3,,,cat
+scp,w3,Q81,pminipension_n,Do you make a voluntary pension contribution for your Mini-Job?,Leisten Sie für Ihren Mini-Job die freiwillige Beitragsaufstockung zur Rentenversicherung?,1+99,,,,,Q0 & Q80: restype=3 & pminijob_n=1,,,cat
+scp,w3,Q82,pshorttime_n,Are you currently employed in short-time work?,Sind Sie aktuell in Kurzarbeit?,1+99,,,,,Q0 & Q77: restype=3 & pempstat_n=1:3,,,cat
+scp,w3,Q83,122,"Next, we are looking at your current main occupation.",Nun haben wir weitere Fragen zu Ihrer derzeitigen Haupterwerbstätigkeit.,,,,,,Q0 & Q77: restype=3 & pempstat_n=1:3,,,txt
+scp,w3,Q83,pempcond01_n,Do you work for a public sector employer?,"Gehört der Betrieb, in dem Sie arbeiten, zum öffentlichen Dienst?",1+99,,,,,,,,cat
+scp,w3,Q83,pempcond02_n,"In your position at work, do you supervise others? In other words, do people work under your direction?","Sind Sie anderen bei der Arbeit leitend vorgesetzt, d.h. dass Personen nach Ihren Anweisungen arbeiten?",1+99,,,,,,,,cat
+scp,w3,Q83,pempcond03_n,"Is this work through a temporary employment agency (Zeitarbeit, Leiharbeit)?",Handelt es sich um ein Zeitarbeits- bzw. Leiharbeitsverhältnis?,1+99,,,,,,,,cat
+scp,w3,Q84,pcontract_n,Do you have a fixed-term or permanent employment contract?,Haben Sie einen unbefristeten Arbeitsvertrag oder ein befristetes Arbeitsverhältnis?,38,,,,,Q0 & Q77: restype=3 & pempstat_n=1:3,,,cat
+scp,w3,Q85,123,"When did you start working for your current employer?
+
+Since:","Seit wann sind Sie bei Ihrem jetzigen Arbeitgeber beschäftigt?
+
+Seit:",,,,,,Q0 & Q77: restype=3 & pempstat_n=1:4,,,txt
+scp,w3,Q85,phiremonth_n,Month: […],Monat: […],,,,,,,,,int
+scp,w3,Q85,phireyear_n,Year: […],Jahr: […],,,,,,,,,int
+scp,w3,Q86,pfirmsize_n,"Approximately how many people does the company employ as a whole?
+
+This does not refer to a local unit of the company, but to the entire company.","Wie viele Beschäftigte hat das Gesamtunternehmen etwa?
+
+Nicht gemeint ist hierbei gegebenenfalls die lokale Betriebsstätte.",39,,,,,Q0 & Q77: restype=3 & pempstat_n=1:4,,,cat
+scp,w3,Q87,128,How many hours per week are stipulated in your contract (excluding overtime)?,Wie viele Wochenstunden beträgt Ihre vereinbarte Arbeitszeit ohne Überstunden?,,Rounding fractions to the first decimal place.,Bitte geben Sie maximal eine Stelle nach dem Komma ein.,,,Q0 & Q77: restype=3 & pempstat_n=1:4,,,txt
+scp,w3,Q87,pworkhrscontr_n,[...] hours per week,[...] Stunden pro Woche,,,,,,,,,int
+scp,w3,Q87,pworkhrscontr_n_NA,,,108,,,,,,,,cat
+scp,w3,Q88,133,"What is the average of your actual working hours per week including any overtime?
+
+If you are self-employed: What are your average working hours per week?","Und wie viele Stunden beträgt im Durchschnitt Ihre tatsächliche Arbeitszeit pro Woche einschließlich eventueller Überstunden?
+
+Falls Sie selbständig sind: Wie viel beträgt im Durchschnitt Ihre Arbeitszeit pro Woche?",,,,,,Q0 & Q77: restype=3 & pempstat_n=1:4,,,txt
+scp,w3,Q88,pworkhrsact_n,[…] hours per week,[...] Stunden pro Woche,,,,,,,,,int
+scp,w3,Q89,poccupation_n,What is your current or most recent position/occupation?,Welche berufliche Tätigkeit üben Sie derzeit aus bzw. haben Sie zuletzt ausgeübt?,,"Please state the exact title (if possible in German). For example, do not write „kaufmännische Angestellte” (clerk), but „Speditionskauffrau” (shipping clerk); not „Arbeiter” (blue-collar worker), but „Maschinenschlosser” (machine metalworker). If you are a civil servant, please give your official title, for example, „Polizeimeister” (police chief) or „Studienrat” (secondary school teacher). If you are an apprentice or in vocational training, please state the occupation for which you were trained.","Bitte geben Sie die genaue Tätigkeitsbezeichnung an, also z.B. nicht „kaufmännische/r Angestellte/r“, sondern: „Speditionskauffrau/mann“, nicht „Arbeiter/in“, sondern: „Maschinenschlosser/in“. Wenn Sie Beamte/r sind, geben Sie bitte Ihre Amtsbezeichnung an, z.B. „Polizeimeister/in“, oder „Studienrat/rätin“. Wenn Sie in Ausbildung sind, geben Sie bitte Ihren Ausbildungsberuf an. ",,,Q0 & Q77 & Q78: restype=3 & (pempstat_n=1:5 | pgainemp=1),,,chr
+scp,w3,Q90,psector_n,What sector of business or industry is/was your company or institution active in for the most part?,In welchem Wirtschaftszweig/welcher Branche/welchem Dienstleistungsbereich ist bzw. war das Unternehmen bzw. die Einrichtung überwiegend tätig?,,"Please state the exact sector in German. For example, do not write “Industrie” (industry), but “Elektroindustrie” (electronics industry); not “Handel” (trade), but “Einzelhandel” (retail trade); not “öffentlicher Dienst” (public service), but “Krankenhaus” (hospital).","Bitte geben Sie die genaue Bezeichnung an, z. B. nicht „Industrie“, sondern „Elektroindustrie“; nicht „Handel“, sondern „Einzelhandel“; nicht „öffentlicher Dienst“, sondern „Krankenhaus“.",,,Q0 & Q77 & Q78: restype=3 & (pempstat_n=1:5 | pgainemp=1),,,chr
+scp,w3,Q91,poccstat_n,In what professional position are/were you _primarily_ employed last?,In welcher beruflichen Stellung sind Sie derzeit bzw. waren Sie zuletzt _hauptsächlich_ beschäftigt?,33,,,,,Q0 & Q77 & Q78: restype=3 & (pempstat_n=1:5 | pgainemp=1),,,cat
+scp,w3,Q92,pselfemp2_n,What kind of self-employed person are/were you?,Zu welcher Art von Selbständigen gehören/gehörten Sie?,34,,,,,Q0 & Q91: restype=3 & poccstat_n=1,,,cat
+scp,w3,Q93,355,How many employees do you currently have or have you had recently?,Wie viele Mitarbeitende haben Sie derzeit bzw. hatten Sie zuletzt?,,,,,,"Q0 & Q92: restype=3 & pselfemp2_n=1,4,5,6,9,10,11",,,txt
+scp,w3,Q93,pnemploy_n,Employees: […],Mitarbeitende: […],,,,,,,,,int
+scp,w3,Q94,pcivil_n,What kind of civil servant are/were you?,Zu welcher Art von Beamten gehören/gehörten Sie?,35,,,,,Q0 & Q91: restype=3 & poccstat_n=2,,,cat
+scp,w3,Q95,pempl_n,What kind of employee are/were you?,Zu welcher Art von Angestellten gehören/gehörten Sie?,36,,,,,Q0 & Q91: restype=3 & poccstat_n=3,,,cat
+scp,w3,Q96,pworker_n,What kind of worker are/were you?,Zu welcher Art von Arbeitern gehören/gehörten Sie?,37,,,,,Q0 & Q91: restype=3 & poccstat_n=4,,,cat
+scp,w3,Q97v,pfatherhh,"The following section relates to your parents.
+
+Does your father live here in your household?","Im Folgenden geht es um Ihre Eltern.
+
+Lebt Ihr Vater hier im Haushalt?",56,,,,,Q0: restype=3,,,cat
+scp,w3,Q98v,143,What year was your father born?,In welchem Jahr wurde Ihr Vater geboren?,,"If you cannot specify the exact year of birth, please estimate it.","Wenn Sie das genaue Geburtsjahr nicht angeben können, schätzen Sie bitte.",,,Q0 & Q97v: restype=3 & pfatherhh !=3,,,txt
+scp,w3,Q98v,pfatherbirth,Year of birth: [...],Geburtsjahr: [...],,,,,,,,,int
+scp,w3,Q99v,pfathcountry,In what country was your father born?,In welchem Land wurde Ihr Vater geboren?,77,,,,,Q0 & Q97v: restype=3 & pfatherhh !=3,,,cat
+scp,w3,Q100v,pfathothcount,In which other country?,In welchem anderen Land wurde ihr Vater geboren?,,Please give the country’s present-day German name.,"Geben Sie bitte die heutige, deutsche Bezeichnung an.",,,Q0 & Q97v & Q99v: restype=3 & pfatherhh !=3 & pfathcountry=2,,,chr
+scp,w3,Q101v,pfatheredu01,What is the highest school-leaving certificate that your father has achieved?,Welchen höchsten Schulabschluss hat Ihr Vater erworben?,93,"If he graduated abroad, please state the comparable degree.",Bei Abschluss im Ausland geben Sie bitte den vergleichbaren Abschluss an.,,,Q0 & Q97v: restype=3 & pfatherhh !=3,,,cat
+scp,w3,Q102v,pfatheredu02,Did your father complete vocational training or a university degree?,Hat Ihr Vater eine berufliche Ausbildung oder ein Studium abgeschlossen?,94,"If he graduated abroad, please state the comparable degree.",Bei Abschluss im Ausland geben Sie bitte den vergleichbaren Abschluss an.,,,Q0 & Q97v: restype=3 & pfatherhh !=3,,,cat
+scp,w3,Q103v,pfatherocc01,Which of the following categories describes your father’s occupational status when you were 15 years old?,"In welcher beruflichen Stellung war Ihr Vater, als Sie 15 Jahre alt waren?",58,,,,,Q0 & Q97v: restype=3 & pfatherhh !=3,,,cat
+scp,w3,Q103v_a,pfatherocc02,What kind of worker was your father when you were 15 years old?,"Zu welcher Art von Arbeitern gehörte Ihr Vater, als Sie 15 Jahre alt waren?",95,,,,,Q0 & Q97v & Q103v: restype=3 & pfatherhh !=3 & pfatherocc01=1,,,cat
+scp,w3,Q103v_b,pfatherocc03,What kind of employee was your father when you were 15 years old?,"Zu welcher Art von Angestellten gehörte Ihr Vater, als Sie 15 Jahre alt waren?",96,,,,,Q0 & Q97v & Q103v: restype=3 & pfatherhh !=3 & pfatherocc01=2,,,cat
+scp,w3,Q103v_c,pfatherocc04,What kind of civil servant was your father when you were 15 years old?,"Zu welcher Art von Beamten gehörte Ihr Vater, als Sie 15 Jahre alt waren?",35,,,,,Q0 & Q97v & Q103v: restype=3 & pfatherhh !=3 & pfatherocc01=3,,,cat
+scp,w3,Q103v_d,pfatherocc05_2,What kind of self-employed was your father when you were 15 years old?,"Zu welcher Art von Selbständigen gehörte Ihr Vater, als Sie 15 Jahre alt waren?",97,,,,,Q0 & Q97v & Q103v: restype=3 & pfatherhh !=3 & pfatherocc01=4,,,cat
+scp,w3,Q104v,pfoccupation,When you were fifteen years old what occupational status did your father hold?,"Welche berufliche Tätigkeit übte Ihr Vater aus, als Sie 15 Jahre alt waren?",,"Please specify the exact job title, thus not “commercial employee” but “forwarding agent”, not “worker” but “fitter”. If your father was a civil servant when you were 15 years of age, please specify his official title, e.g. “police officer” or “senior secondary school teacher”.","Bitte geben Sie die genaue Tätigkeitsbezeichnung an, also z.B. nicht „kaufmännischer Angestellter“, sondern: „Speditionskaufmann“, nicht „Arbeiter“, sondern: „Maschinenschlosser“. Wenn Ihr Vater, als Sie 15 Jahre alt waren, Beamter war, geben Sie bitte die Amtsbezeichnung an, z.B. „Polizeimeister“, oder „Studienrat“.",,,Q0 & Q97v & Q103v: restype=3 & pfatherhh !=3 & pfatherocc01 !=5 & pfatherocc01 !=6,,,chr
+scp,w3,Q97m,pmotherhh,Does your mother live in this household?,Lebt Ihre Mutter hier im Haushalt?,56a,,,,,Q0: restype=3,,,cat
+scp,w3,Q98m,151,What year was your mother born?,In welchem Jahr wurde Ihre Mutter geboren?,,"If you cannot specify the exact year of birth, please estimate it.","Wenn Sie das genaue Geburtsjahr nicht angeben können, schätzen Sie bitte.",,,Q0 & Q97m: restype=3 & pmotherhh !=3,,,txt
+scp,w3,Q98m,pmotherbirth,Year of birth: [...],Geburtsjahr: [...],,,,,,,,,int
+scp,w3,Q99m,pmothcountry,In what country was your mother born?,In welchem Land wurde Ihre Mutter geboren?,77,,,,,Q0 & Q97m: restype=3 & pmotherhh !=3,,,cat
+scp,w3,Q100m,pmothothcount,In which other country?,In welchem anderen Land wurde Ihre Mutter geboren?,,Please give the country’s present-day German name.,"Geben Sie bitte die heutige, deutsche Bezeichnung an.",,,Q0 & Q97m & Q99m: restype=3 & pmotherhh !=3 & pmothcountry=2,,,chr
+scp,w3,Q101m,pmotheredu01,What is the highest school-leaving certificate that your mother has achieved?,Welchen höchsten Schulabschluss hat Ihre Mutter erworben?,93,"If she graduated abroad, please state the comparable degree.",Bei Abschluss im Ausland geben Sie bitte den vergleichbaren Abschluss an.,,,Q0 & Q97m: restype=3 & pmotherhh !=3,,,cat
+scp,w3,Q102m,pmotheredu02,Did your mother complete vocational training or a degree course?,Hat Ihre Mutter eine berufliche Ausbildung oder ein Studium abgeschlossen?,94,"If she graduated abroad, please state the comparable degree.",Bei Abschluss im Ausland geben Sie bitte den vergleichbaren Abschluss an.,,,Q0 & Q97m: restype=3 & pmotherhh !=3,,,cat
+scp,w3,Q103m,pmotherocc01,Which of the following categories describes your mother's occupational status when you were 15 years old?,"In welcher beruflichen Stellung war Ihre Mutter, als Sie 15 Jahre alt waren?",58a,,,,,Q0 & Q97m: restype=3 & pmotherhh !=3,,,cat
+scp,w3,Q103m_a,pmotherocc02,What kind of worker was your mother when you were 15 years old?,"Zu welcher Art von Arbeiterinnen gehörte Ihre Mutter, als Sie 15 Jahre alt waren?",95a,,,,,Q0 & Q97m & Q103m: restype=3 & pmotherhh !=3 & pmotherocc01=1,,,cat
+scp,w3,Q103m_b,pmotherocc03,What kind of employee was your mother when you were 15 years old?,"Zu welcher Art von Angestellten gehörte Ihre Mutter, als Sie 15 Jahre alt waren?",96a,,,,,Q0 & Q97m & Q103m: restype=3 & pmotherhh !=3 & pmotherocc01=2,,,cat
+scp,w3,Q103m_c,pmotherocc04,What kind of civil servant was your mother when you were 15 years old?,"Zu welcher Art von Beamtinnen gehörte Ihre Mutter, als Sie 15 Jahre alt waren?",35,,,,,Q0 & Q97m & Q103m: restype=3 & pmotherhh !=3 & pmotherocc01=3,,,cat
+scp,w3,Q103m_d,pmotherocc05_2,What kind of self-employed was your mother when you were 15 years old?,"Zu welcher Art von Selbständigen gehörte Ihre Mutter, als Sie 15 Jahre alt waren?",97a,,,,,Q0 & Q97m & Q103m: restype=3 & pmotherhh !=3 & pmotherocc01=4,,,cat
+scp,w3,Q104m,pmoccupation,"When you were fifteen years old, what was the occupational status of your mother?","Welche berufliche Tätigkeit übte Ihre Mutter aus, als Sie 15 Jahre alt waren?",,"Please specify the exact job title, thus not “commercial employee” but “forwarding agent”, not “worker” but “fitter”. If your mother was a civil servant when you were 15 years of age, please specify her official title, e.g. “police officer” or “senior secondary school teacher”.","Bitte geben Sie die genaue Tätigkeitsbezeichnung an, also z.B. nicht „kaufmännische Angestellte“, sondern: „Speditionskauffrau“, nicht „Arbeiterin“, sondern: „Maschinenschlosserin“. Wenn Ihre Mutter, als Sie 15 Jahre alt waren, Beamtin war, geben Sie bitte die Amtsbezeichnung an, z.B. „Polizeimeisterin“, oder „Studienrätin“.",,,Q0 & Q97m & Q103m: restype=3 & pmotherhh !=3 & pmotherocc01 !=5 & pmotherocc01 !=6,,,chr
+scp,w3,Q105,159,"Thinking about your childhood and adolescence, what played a major role in your upbringing?","Wenn Sie an Ihre Kindheit und Jugend denken, was hat in Ihrer Erziehung eine große Rolle gespielt?",,,,,,Q0 & Q97v & Q97m: restype=3 & (pfatherhh !=3 | pmotherhh !=3),,,txt
+scp,w3,Q105,160,My parents set a high value on me…,"Meinen Eltern war wichtig, …",,,,,,,,,txt
+scp,w3,Q105,pedugoal01,… having good manners.,… dass ich gute Manieren habe.,98a,,,,,,,,cat
+scp,w3,Q105,pedugoal02,… being independent and self-reliant.,… dass ich unabhängig und selbständig bin.,98,,,,,Q105: pedugoal01 !=6,,,cat
+scp,w3,Q105,pedugoal03,… working hard to achieve success.,… dass ich hart für Erfolge arbeite.,98,,,,,Q105: pedugoal01 !=6,,,cat
+scp,w3,Q105,pedugoal04,… having a sense of responsibility.,… dass ich Verantwortungsgefühl besitze.,98,,,,,Q105: pedugoal01 !=6,,,cat
+scp,w3,Q105,pedugoal05,… being imaginative.,… dass ich phantasievoll bin.,98,,,,,Q105: pedugoal01 !=6,,,cat
+scp,w3,Q105,pedugoal06,… showing respect and tolerance towards others.,… dass ich andere achte und toleriere.,98,,,,,Q105: pedugoal01 !=6,,,cat
+scp,w3,Q105,pedugoal07,… being economical.,… dass ich sparsam bin.,98,,,,,Q105: pedugoal01 !=6,,,cat
+scp,w3,Q105,pedugoal08,… being determined and persistent.,… dass ich entschlossen und ausdauernd bin.,98,,,,,Q105: pedugoal01 !=6,,,cat
+scp,w3,Q105,pedugoal09,… being religious.,… dass ich religiös bin.,98,,,,,Q105: pedugoal01 !=6,,,cat
+scp,w3,Q105,pedugoal10,… being selfless and helpful.,… dass ich selbstlos und hilfsbereit bin.,98,,,,,Q105: pedugoal01 !=6,,,cat
+scp,w3,Q105,pedugoal11,… being obedient.,… dass ich gehorsam bin.,98,,,,,Q105: pedugoal01 !=6,,,cat
+scp,w3,Q106a,161,How often did your parents behave as follows towards you when you were a child?,"Wie oft haben Ihre Eltern Ihnen gegenüber die folgenden Verhaltensweisen gezeigt, als Sie ein Kind waren?",,,,,,Q0 & Q97v & Q105: restype=3 & pfatherhh !=3 & pedugoal01 !=6,,,txt
+scp,w3,Q106a,162,My father …,Mein Vater …,,,,,,,,,txt
+scp,w3,Q106a,pfathbeh01,… explained to me why rules should be obeyed.,"… hat mir erklärt, warum man sich an Regeln halten sollte.",99a,,,,,,,,cat
+scp,w3,Q106a,pfathbeh02,… scolded and criticised me.,… hat mit mir geschimpft und mich kritisiert.,99,,,,,Q106a: pfathbeh01 !=6,,,cat
+scp,w3,Q106a,pfathbeh03,… punished me without any explanation.,"… hat mich bestraft, ohne es mir zu erklären.",99,,,,,Q106a: pfathbeh01 !=6,,,cat
+scp,w3,Q106a,pfathbeh04,… encouraged me to open up about my problems.,"… hat mich ermutigt, über meine Probleme zu sprechen.",99,,,,,Q106a: pfathbeh01 !=6,,,cat
+scp,w3,Q106a,pfathbeh05,… punished me physically.,… hat mich mit körperlichen Mitteln bestraft.,99,,,,,Q106a: pfathbeh01 !=6,,,cat
+scp,w3,Q106a,pfathbeh06,… encouraged me to express my opinion.,"… hat mich ermutigt, meine Meinung zu äußern.",99,,,,,Q106a: pfathbeh01 !=6,,,cat
+scp,w3,Q106a,pfathbeh07,... threatened me with punishment more often than actually imposing it.,"… hat mir häufiger Strafen angedroht, als sie tatsächlich zu verhängen.",99,,,,,Q106a: pfathbeh01 !=6,,,cat
+scp,w3,Q106a,pfathbeh08,... wasn’t as nice to me when I disagreed with him.,"… war weniger nett zu mir, wenn ich anderer Meinung war als er.",99,,,,,Q106a: pfathbeh01 !=6,,,cat
+scp,w3,Q106b,163,My mother …,Meine Mutter …,,,,,,Q0 & Q97m & Q105: restype=3 & pmotherhh !=3 & pedugoal01 !=6,,,txt
+scp,w3,Q106b,pmothbeh01,… explained to me why rules should be obeyed.,"… hat mir erklärt, warum man sich an Regeln halten sollte.",99b,,,,,,,,cat
+scp,w3,Q106b,pmothbeh02,… scolded and criticised me.,… hat mit mir geschimpft und mich kritisiert.,99,,,,,Q106b: pmothbeh01 !=6,,,cat
+scp,w3,Q106b,pmothbeh03,… punished me without any explanation.,"… hat mich bestraft, ohne es mir zu erklären.",99,,,,,Q106b: pmothbeh01 !=6,,,cat
+scp,w3,Q106b,pmothbeh04,… encouraged me to open up about my problems.,"… hat mich ermutigt, über meine Probleme zu sprechen.",99,,,,,Q106b: pmothbeh01 !=6,,,cat
+scp,w3,Q106b,pmothbeh05,… punished me physically.,… hat mich mit körperlichen Mitteln bestraft.,99,,,,,Q106b: pmothbeh01 !=6,,,cat
+scp,w3,Q106b,pmothbeh06,… encouraged me to express my opinion.,"… hat mich ermutigt, meine Meinung zu äußern.",99,,,,,Q106b: pmothbeh01 !=6,,,cat
+scp,w3,Q106b,pmothbeh07,... threatened me with punishment more often than actually imposing it.,"… hat mir häufiger Strafen angedroht, als sie tatsächlich zu verhängen.",99,,,,,Q106b: pmothbeh01 !=6,,,cat
+scp,w3,Q106b,pmothbeh08,... wasn’t as nice to me when I disagreed with her.,"… war weniger nett zu mir, wenn ich anderer Meinung war als sie.",99,,,,,Q106b: pmothbeh01 !=6,,,cat
+scp,w3,Q107,preligion,Whether you are a member of a church or religious community or not: do you feel that you belong to a particular religion or confession?,"Unabhängig davon, ob Sie Mitglied oder Angehöriger einer Kirche oder Religionsgemeinschaft sind, fühlen Sie sich einer bestimmten Religion oder Konfession zugehörig?",100,,,,,Q0: restype=3,,,cat
+scp,w3,Q108,psubjhealth_n,How would you describe your current health?,Wie würden Sie Ihren gegenwärtigen Gesundheitszustand beschreiben?,26,,,,,Q0: restype=3,,,cat
+scp,w3,Q109,pdisability_n,Have you been officially assessed as being severely disabled (schwerbehindert) or partially incapable of work (erwerbsgemindert) for medical reasons?,Sind Sie nach amtlicher Feststellung erwerbsgemindert oder schwerbehindert?,1+99,,,,,Q0: restype=3,,,cat
+scp,w3,Q109a,pdisabdegree_n,What is the degree of your reduced capability to work (Erwerbsminderung) or disabilty (Schwerbehinderung)?,Bitte geben Sie den Grad der Behinderung bzw. den Grad der Minderung der Erwerbsfähigkeit an:,29,,,,,Q0 & Q109: restype=3 & pdisability_n=1,,,cat
+scp,w3,Q110,164,"How many people live permanently in your household, children, and _yourself included_?","Wie viele Personen leben ständig in Ihrem Haushalt, Kinder und _Sie selbst mit eingeschlossen_?",,,,,,Q0: restype=3,,,txt
+scp,w3,Q110,phhsize_n,Number: [...] people in household,Anzahl: [...] Personen im Haushalt,,,,,,,,,int
+scp,w3,Q111,169,"How many persons who live in your household all the time (_including yourself_), …","Wie viele Personen, die ständig in Ihrem Haushalt leben (_Sie selbst mit eingeschlossen_), …",,,,,,Q0 & Q110: restype=3 & (phhsize_n>1 | (phhsize_n=-1 | phhsize_n=-9)),,,txt
+scp,w3,Q111,170,... are aged 18 or over?,… sind 18 Jahre oder älter?,,,,,,,,,txt
+scp,w3,Q111,phhage01_n,Number: [...] people,Anzahl: [...] Personen,,,,,,,,,int
+scp,w3,Q111,171,... are children under the age of 14?,… sind Kinder unter 14 Jahre?,,,,,,,,,txt
+scp,w3,Q111,phhage02_n,Number: [...] people,Anzahl: [...] Personen,,,,,,,,,int
+scp,w3,Q111,phhage03_n,There are no children under the age of 14 in my household,Keine Kinder unter 14 Jahren im Haushalt,,,,,,,,,bin
+scp,w3,M2.4,1005,Offspring demographics (AP),Demographie der Kinder (AP),,,,,,,,,txt
+scp,w3,Q112,pownchild01,Do you have or have you had children who are _not_ living in your household (anymore)?,"Haben oder hatten Sie eigene Kinder, die _nicht oder nicht mehr_ mit Ihnen im Haushalt leben?",1+99,"Please think abou your biological and adopted children here, but also foster and stepchildren.","Gemeint sind eigene leibliche Kinder und Adoptivkinder, sowie Pflegekinder und Stiefkinder.",,,Q0: restype=1,,,cat
+scp,w3,Q113,178,How many children are or were that?,Wie viele Kinder sind oder waren das?,,,,,,Q0 & Q112: restype=1 & pownchild01=1,,,txt
+scp,w3,Q113,pownchild02,Number: […],Anzahl: […],,,,,,,,,int
+scp,w3,Q114,182,"Please list these children who are not living in your household (anymore).
+
+Start with the oldest child.","Bitte tragen Sie diese Kinder, die nicht oder nicht mehr in Ihrem Haushalt leben, ein.
+
+Beginnen Sie mit dem ältesten Kind.",,,,,,Q0 & Q112: restype=1 & pownchild01=1,,,txt
+scp,w3,Q114a,183,What is the first name of the [number of loop iteration]. child?,Wie lautet der Vorname des [Nr. Schleifendurchlauf]. Kindes?,,"Instead of the first name, you can also enter an abbreviation. ",Anstelle des Vornamens können Sie auch ein Kürzel eintragen,,,Q0 & Q112: restype=1 & pownchild01=1,,,txt
+scp,w3,Q114a,pchildnameX,First name of the child: […],Vorname des Kindes: […],,,,,,,,,chr
+scp,w3,Q114b,pchildgendX,What gender is [first name number of loop iteration]?,Welches Geschlecht hat [Vorname Nr. Schleifendurchlauf]?,27,,,,,Q0 & Q112: restype=1 & pownchild01=1,,,cat
+scp,w3,Q114c,186,"What month and year was [first name number of loop iteration] born?
+
+Date of birth:","In welchem Monat und Jahr ist [Vorname Nr. Schleifendurchlauf] geboren?
+
+Geburtsdatum: ",,,,,,Q0 & Q112: restype=1 & pownchild01=1,,,txt
+scp,w3,Q114c,pchildbmnthX,Month of birth: […],Geburtsmonat: […],,,,,,,,,int
+scp,w3,Q114c,pchildbyearX,Year of birth: […],Geburtsjahr: […],,,,,,,,,int
+scp,w3,Q114d,pchildresidX,Where does [first name number of loop iteration] live today?,Wo wohnt [Vorname Nr. Schleifendurchlauf] heute?,40a,,,,,Q0 & Q112: restype=1 & pownchild01=1,,,cat
+scp,w3,Q114e,pchildallX,"Are there any other children not or no longer living in the household that you have not listed yet?
+
+Listed so far:
+
+[number of loop iteration]. [first name number of loop iteration], [gender number of loop iteration]","Gibt es noch weitere Kinder, die nicht oder nicht mehr in Ihrem Haushalt leben und die Sie noch nicht eingetragen haben?
+
+Bisher erfasst:
+
+[Nr. Schleifendurchlauf]. [Vorname Nr. Schleifendurchlauf], [Geschlecht Nr. Schleifendurchlauf]",101,,,,,Q0 & Q112: restype=1 & pownchild01=1,,,cat
+scp,w3,M2.5,1006,"Offspring demographics (HM, NHM)","Demographie der Kinder (HM, NHM)",,,,,,,,,txt
+scp,w3,Q115,pownchild01_n,Do you have or have you had children?,Haben oder hatten Sie eigene Kinder?,1+99,"Please think abou your biological and adopted children here, but also foster and stepchildren.","Gemeint sind eigene leibliche Kinder und Adoptivkinder, sowie Pflegekinder und Stiefkinder.",,,Q0: restype=2:3,,,cat
+scp,w3,Q116,194,How many children are or were that?,Wie viele Kinder sind oder waren das?,,,,,,Q0 & Q115: restype=2:3 & pownchild01_n=1,,,txt
+scp,w3,Q116,pownchild02_n,Number: […],Anzahl: […],,,,,,,,,int
+scp,w3,Q117,198,"Please enter these children.
+
+Start with the oldest child.","Bitte tragen Sie diese Kinder ein.
+
+Beginnen Sie mit dem ältesten Kind.",,,,,,Q0 & Q115: restype=2:3 & pownchild01_n=1,,,txt
+scp,w3,Q117a,199,What is the first name of the [number of loop iteration]. child?,Wie lautet der Vorname des [Nr. Schleifendurchlauf]. Kindes?,,"Instead of the first name, you can also enter an abbreviation. ",Anstelle des Vornamens können Sie auch ein Kürzel eintragen,,,Q0 & Q115: restype=2:3 & pownchild01_n=1,,,txt
+scp,w3,Q117a,pchildnameX_n,First name of the child: […],Vorname der Kindes: […],,,,,,,,,chr
+scp,w3,Q117b,pchildgendX_n,What gender is [first name number of loop iteration]?,Welches Geschlecht hat [Vorname Nr. Schleifendurchlauf]?,27,,,,,Q0 & Q115: restype=2:3 & pownchild01_n=1,,,cat
+scp,w3,Q117c,202,"What month and year was [first name number of loop iteration] born?
+
+Date of birth:","In welchem Monat und Jahr ist [Vorname Nr. Schleifendurchlauf] geboren?
+
+Geburtsdatum: ",,,,,,Q0 & Q115: restype=2:3 & pownchild01_n=1,,,txt
+scp,w3,Q117c,pchildbmnthX_n,Month of birth: […],Geburtsmonat: […],,,,,,,,,int
+scp,w3,Q117c,pchildbyearX_n,Year of birth: […],Geburtsjahr: […],,,,,,,,,int
+scp,w3,Q117d,pchildresidX_n,Where does [first name number of loop iteration] live today?,Wo wohnt [Vorname Nr. Schleifendurchlauf] heute?,40,,,,,Q0 & Q115: restype=2:3 & pownchild01_n=1,,,cat
+scp,w3,Q117e,pchildallX_n,"Are there any other children not or no longer living in the household that you have not listed yet?
+
+Listed so far:
+
+[number of loop iteration]. [first name number of loop iteration], [gender number of loop iteration]","Gibt es noch weitere Kinder, die nicht oder nicht mehr in Ihrem Haushalt leben und die Sie noch nicht eingetragen haben?
+
+Bisher erfasst:
+
+[Nr. Schleifendurchlauf]. [Vorname Nr. Schleifendurchlauf], [Geschlecht Nr. Schleifendurchlauf]",101,,,,,Q0 & Q115: restype=2:3 & pownchild01_n=1,,,cat
+scp,w3,M2.6,1007,"Changes in family situation (AP, HM)","Änderungen der familiären Situation (AP, HM)",,,,,,,,,txt
+scp,w3,Q118,210,"Has your family situation changed since January 1, 2022?","Hat sich an Ihrer familiären Situation seit dem 1. Januar 2022 etwas verändert? Geben Sie bitte an, ob einer der folgenden Punkte zutrifft.",,Please select _everything_ that applies.,"Bitte geben Sie _alles_ an, was zutrifft.",,,Q0: restype=1:2,,,txt
+scp,w3,Q118,plifevent01,Started a new relationship,Habe neuen Partner/neue Partnerin,,,,,,,,,bin
+scp,w3,Q118,plifevent02,Moved in with a new partner,Bin mit Partner/Partnerin zusammengezogen,,,,,,,,,bin
+scp,w3,Q118,plifevent03,Got married (also same-sex relationship),Habe geheiratet,,,,,,,,,bin
+scp,w3,Q118,plifevent04,Became a father/mother (again),Bin (erneut) Vater/Mutter geworden,,,,,,,,,bin
+scp,w3,Q118,plifevent05,A child entered the household,Kind kam in den Haushalt,,,,,,,,,bin
+scp,w3,Q118,plifevent06,My son or daughter left the household,Sohn/Tochter hat den Haushalt verlassen,,,,,,,,,bin
+scp,w3,Q118,plifevent07,I seperated from my spouse/partner,Habe mich von Ehepartner/Lebenspartner getrennt,,,,,,,,,bin
+scp,w3,Q118,plifevent08,I got divorced (also same-sex partnership),Wurde geschieden (auch eingetragene gleichgeschlechtliche Ehen),,,,,,,,,bin
+scp,w3,Q118,plifevent09,My spouse/partner died,Ehepartner/Lebenspartner ist verstorben,,,,,,,,,bin
+scp,w3,Q118,plifevent10,Father died,Vater ist verstorben,,,,,,,,,bin
+scp,w3,Q118,plifevent11,Mother died,Mutter ist verstorben,,,,,,,,,bin
+scp,w3,Q118,plifevent12,Child died,Kind ist verstorben,,,,,,,,,bin
+scp,w3,Q118,plifevent13,Another person who lived in the household died,"Andere Person, die hier im Haushalt lebte, ist verstorben",,,,,,,,,bin
+scp,w3,Q118,plifevent14,Other family changes,Sonstige familiäre Veränderung,,,,,,,,,bin
+scp,w3,Q118,pnolifevent,"No, none of these","Nein, nichts davon",,,,,,,,,bin
+scp,w3,Q118a,213,Since when have you had a new partner?,Seit wann haben Sie einen neuen Partner/eine neue Partnerin?,,"Please refer to the most recent change since January 1, 2022.",Bitte beziehen Sie sich auf die letzte Veränderung seit dem 1. Januar 2022.,,,Q0 & Q118: restype=1:2 & plifevent01=1,,,txt
+scp,w3,Q118a,plifevmth01,_Month:_,_Monat:_,102,,,,,,,,cat
+scp,w3,Q118a,plifevyr01,_Year:_,_Jahr:_,103,,,,,,,,cat
+scp,w3,Q118b,214,When did you move in with your partner?,Wann sind Sie mit Ihrem Partner/Ihrer Partnerin zusammengezogen?,,"Please refer to the most recent change since January 1, 2022.",Bitte beziehen Sie sich auf die letzte Veränderung seit dem 1. Januar 2022.,,,Q0 & Q118: restype=1:2 & plifevent02=1,,,txt
+scp,w3,Q118b,plifevmth02,_Month:_,_Monat:_,102,,,,,,,,cat
+scp,w3,Q118b,plifevyr02,_Year:_,_Jahr:_,103,,,,,,,,cat
+scp,w3,Q118c,215,When did you get married?,Wann haben Sie geheiratet?,,"Please refer to the most recent change since January 1, 2022.",Bitte beziehen Sie sich auf die letzte Veränderung seit dem 1. Januar 2022.,,,Q0 & Q118: restype=1:2 & plifevent03=1,,,txt
+scp,w3,Q118c,plifevmth03,_Month:_,_Monat:_,102,,,,,,,,cat
+scp,w3,Q118c,plifevyr03,_Year:_,_Jahr:_,103,,,,,,,,cat
+scp,w3,Q118d,216,When did you become a father/mother (again)?,Wann sind Sie (erneut) Vater/Mutter geworden?,,"Please refer to the most recent change since January 1, 2022.",Bitte beziehen Sie sich auf die letzte Veränderung seit dem 1. Januar 2022.,,,Q0 & Q118: restype=1:2 & plifevent04=1,,,txt
+scp,w3,Q118d,plifevmth04,_Month:_,_Monat:_,102,,,,,,,,cat
+scp,w3,Q118d,plifevyr04,_Year:_,_Jahr:_,103,,,,,,,,cat
+scp,w3,Q118e,217,When did your child arrive in your household?,Wann kam das Kind in den Haushalt?,,"Please refer to the most recent change since January 1, 2022.",Bitte beziehen Sie sich auf die letzte Veränderung seit dem 1. Januar 2022.,,,Q0 & Q118: restype=1:2 & plifevent05=1,,,txt
+scp,w3,Q118e,plifevmth05,_Month:_,_Monat:_,102,,,,,,,,cat
+scp,w3,Q118e,plifevyr05,_Year:_,_Jahr:_,103,,,,,,,,cat
+scp,w3,Q118f,218,When did your son/daughter leave your household?,Wann hat der Sohn/die Tochter den Haushalt verlassen?,,"Please refer to the most recent change since January 1, 2022.",Bitte beziehen Sie sich auf die letzte Veränderung seit dem 1. Januar 2022.,,,Q0 & Q118: restype=1:2 & plifevent06=1,,,txt
+scp,w3,Q118f,plifevmth06,_Month:_,_Monat:_,102,,,,,,,,cat
+scp,w3,Q118f,plifevyr06,_Year:_,_Jahr:_,103,,,,,,,,cat
+scp,w3,Q118g,219,When did you separate from your spouse/partner?,Wann haben Sie sich vom Ehepartner/Lebenspartner getrennt?,,"Please refer to the most recent change since January 1, 2022.",Bitte beziehen Sie sich auf die letzte Veränderung seit dem 1. Januar 2022.,,,Q0 & Q118: restype=1:2 & plifevent07=1,,,txt
+scp,w3,Q118g,plifevmth07,_Month:_,_Monat:_,102,,,,,,,,cat
+scp,w3,Q118g,plifevyr07,_Year:_,_Jahr:_,103,,,,,,,,cat
+scp,w3,Q118h,220,When did you get divorced?,Wann wurden Sie geschieden?,,"Please refer to the most recent change since January 1, 2022.",Bitte beziehen Sie sich auf die letzte Veränderung seit dem 1. Januar 2022.,,,Q0 & Q118: restype=1:2 & plifevent08=1,,,txt
+scp,w3,Q118h,plifevmth08,_Month:_,_Monat:_,102,,,,,,,,cat
+scp,w3,Q118h,plifevyr08,_Year:_,_Jahr:_,103,,,,,,,,cat
+scp,w3,Q118i,221,When did your spouse/partner die?,Wann ist Ihr Ehepartner/Lebenspartner verstorben?,,"Please refer to the most recent change since January 1, 2022.",Bitte beziehen Sie sich auf die letzte Veränderung seit dem 1. Januar 2022.,,,Q0 & Q118: restype=1:2 & plifevent09=1,,,txt
+scp,w3,Q118i,plifevmth09,_Month:_,_Monat:_,102,,,,,,,,cat
+scp,w3,Q118i,plifevyr09,_Year:_,_Jahr:_,103,,,,,,,,cat
+scp,w3,Q118j,222,When did your father die?,Wann ist Ihr Vater verstorben?,,"Please refer to the most recent change since January 1, 2022.",Bitte beziehen Sie sich auf die letzte Veränderung seit dem 1. Januar 2022.,,,Q0 & Q118: restype=1:2 & plifevent10=1,,,txt
+scp,w3,Q118j,plifevmth10,_Month:_,_Monat:_,102,,,,,,,,cat
+scp,w3,Q118j,plifevyr10,_Year:_,_Jahr:_,103,,,,,,,,cat
+scp,w3,Q118k,223,When did your mother die?,Wann ist Ihre Mutter verstorben?,,"Please refer to the most recent change since January 1, 2022.",Bitte beziehen Sie sich auf die letzte Veränderung seit dem 1. Januar 2022.,,,Q0 & Q118: restype=1:2 & plifevent11=1,,,txt
+scp,w3,Q118k,plifevmth11,_Month:_,_Monat:_,102,,,,,,,,cat
+scp,w3,Q118k,plifevyr11,_Year:_,_Jahr:_,103,,,,,,,,cat
+scp,w3,Q118l,224,When did your child die?,Wann ist das Kind verstorben?,,"Please refer to the most recent change since January 1, 2022.",Bitte beziehen Sie sich auf die letzte Veränderung seit dem 1. Januar 2022.,,,Q0 & Q118: restype=1:2 & plifevent12=1,,,txt
+scp,w3,Q118l,plifevmth12,_Month:_,_Monat:_,102,,,,,,,,cat
+scp,w3,Q118l,plifevyr12,_Year:_,_Jahr:_,103,,,,,,,,cat
+scp,w3,Q118m,225,When did the other person who lived here in the household die?,"Wann ist die andere Person, die hier im Haushalt lebte, verstorben?",,"Please refer to the most recent change since January 1, 2022.",Bitte beziehen Sie sich auf die letzte Veränderung seit dem 1. Januar 2022.,,,Q0 & Q118: restype=1:2 & plifevent13=1,,,txt
+scp,w3,Q118m,plifevmth13,_Month:_,_Monat:_,102,,,,,,,,cat
+scp,w3,Q118m,plifevyr13,_Year:_,_Jahr:_,103,,,,,,,,cat
+scp,w3,Q118n,226,What other change has occurred within your family? When did that occur?,Welche sonstige familiäre Veränderung ist eingetreten? Und wann war das?,,"Please refer to the most recent change since January 1, 2022.",Bitte beziehen Sie sich auf die letzte Veränderung seit dem 1. Januar 2022.,,,Q0 & Q118: restype=1:2 & plifevent14=1,,,txt
+scp,w3,Q118n,plifevoth14,_Type of Change:_,_Art der Veränderung:_,,,,,,,,,chr
+scp,w3,Q118n,plifevmth14,_Month:_,_Monat:_,102,,,,,,,,cat
+scp,w3,Q118n,plifevyr14,_Year:_,_Jahr:_,103,,,,,,,,cat
+scp,w3,M3,1008,Household questionnaire (AP),Haushaltsfragebogen (AP),,,,,,,,,txt
+scp,w3,INTRO_HH,231,We now have some questions that relate to your household as a whole. You may also consult with other people from your household when responding to these questions.,"Nun folgen Fragen, die sich auf Ihren Haushalt insgesamt beziehen. Sie können sich zu diesen Fragen auch gerne mit weiteren Personen aus Ihrem Haushalt beraten.",,,,,,Q0: restype=1,,,txt
+scp,w3,Q119,233,Please enter all other persons living in your household _apart from yourself_. Start with the oldest person.,Bitte tragen Sie alle weiteren im Haushalt lebenden Personen _außer Ihnen selbst_ ein. Beginnen Sie mit der ältesten Person.,,,,,,Q0 & Q37: restype=1 & (phhsize>1 | (phhsize=-1 | phhsize=-9)),,,txt
+scp,w3,Q119a,234,What is the [number of loop iteration] person’s first name?,Wie lautet der Vorname der [Nr. Schleifendurchlauf] Person?,,"Instead of the first name, you can also enter an abbreviation. ",Anstelle des Vornamens können Sie auch ein Kürzel eintragen,,,Q0 & Q37: restype=1 & (phhsize>1 | (phhsize=-1 | phhsize=-9)),,,txt
+scp,w3,Q119a,hpnameX,First name of person: […],Vorname der Person: […],,,,,,,,,chr
+scp,w3,Q119b,hpsexX,What gender is [first name number of loop iteration]?,Welches Geschlecht hat [Vorname Nr. Schleifendurchlauf]?,27,,,,,Q0 & Q37: restype=1 & (phhsize>1 | (phhsize=-1 | phhsize=-9)),,,cat
+scp,w3,Q119c,hprelatX,What is the relationship between [first name number of loop iteration] and you?,In welcher Beziehung steht [Vorname Nr. Schleifendurchlauf] zu Ihnen?,41,,,,,Q0 & Q37: restype=1 & (phhsize>1 | (phhsize=-1 | phhsize=-9)),,,cat
+scp,w3,Q119d,237,"What month and year was [first name number of loop iteration] born?
+
+Date of birth:","In welchem Monat und Jahr ist [Vorname Nr. Schleifendurchlauf] geboren?
+
+Geburtsdatum: ",,,,,,Q0 & Q37: restype=1 & (phhsize>1 | (phhsize=-1 | phhsize=-9)),,,txt
+scp,w3,Q119d,hpbmnthX,Month of birth: […],Geburtsmonat: [...],,,,,,,,,int
+scp,w3,Q119d,hpbyearX,Year of birth: [...],Geburtsjahr: […],,,,,,,,,int
+scp,w3,Q119e,hpallX,"Are there any other people living in the household _apart from yourself_ that you have not listed yet?
+
+Listed so far:
+
+[number of loop iteration]. [first name number of loop iteration], [gender number of loop iteration]","Gibt es noch weitere im Haushalt lebende Personen _außer Ihnen selbst_, die Sie noch nicht eingetragen haben?
+
+Bisher erfasst:
+
+[Nr. Schleifendurchlauf]. [Vorname Nr. Schleifendurchlauf], [Geschlecht Nr. Schleifendurchlauf]",90a,,,,,Q0 & Q37: restype=1 & (phhsize>1 | (phhsize=-1 | phhsize=-9)),,,cat
+scp,w3,Q120,hcareneed,"Does someone in your household require constant care or assistance due to age, sickness, disability or medical treatment?","Gibt es in Ihrem Haushalt jemand, der aus Alters- oder Krankheitsgründen oder wegen einer Behinderung dauernd hilfe- oder pflegebedürftig ist?",1+99,,,,,Q0: restype=1,,,cat
+scp,w3,Q121,hcarebenefits,Does the person in need of care receive long-term care insurance benefits (Pflegeversicherung)?,Erhält die hilfebedürftige Person Leistungen aus der Pflegeversicherung?,1+99,,,,,Q0 & Q120: restype=1 & hcareneed=1,,,cat
+scp,w3,Q122,hcarelevel,What “degree of care” (Pflegegrad) has the person requiring assistance or care been assessed to need?,Welcher Pflegegrad wurde für die hilfebedürftige Person anerkannt?,42,,,,,Q0 & Q121: restype=1 & hcarebenefits=1,,,cat
+scp,w3,Q123_1,confirm_dwelling,"Last time you stated that you live in your current dwelling since [pre_hmoveinmth] [pre_hmoveinyr].
+
+Does that still apply?","Das letzte Mal haben Sie angegeben, dass Sie seit [pre_hmoveinmth] [pre_hmoveinyr] in Ihrer jetzigen Wohnung leben.
+
+Trifft das weiterhin zu?",1+99,,,,,Q0 & pgmode & PRELOADS_9 & PRELOADS_10 & PRELOADS_11 & PRELOADS_12 & PRELOADS_13 & PRELOADS_14: restype=1 & pgmode=300 & pre_hmoveinmth=1:12 & pre_hmoveinyr !=-1:-10 & pre_hflatsize !=-1:-10 & pre_hhousetype=1:7 & (pre_hdorm01=2 | (pre_hdorm01=1 & pre_hdorm02=1:3)),,,cat
+scp,w3,Q123,245,When did you move into your dwelling?,Seit wann leben Sie in Ihrer jetzigen Wohnung?,,,,,,Q0 & pgmode & PRELOADS_9 & PRELOADS_10 & PRELOADS_11 & PRELOADS_12 & PRELOADS_13 & PRELOADS_14 & Q123_1: restype=1 & pgmode=210 | (pre_hmoveinmth=-1:-10 | pre_hmoveinyr=-1:-10 | pre_hflatsize=-1:-10 | pre_hhousetype=-1:-10 | pre_hdorm01=-1:-10 | (pre_hdorm01=1 & (pre_hdorm02=4 | pre_hdorm02=-1:-10 )) | confirm_dwelling !=1),,,txt
+scp,w3,Q123,hmoveinmth,Since: [...] Month,Seit: [...] Monat,,,,,,,,,int
+scp,w3,Q123,hmoveinyr,Since: [...] Year,Seit: [...] Jahr,,,,,,,,,int
+scp,w3,Q124,250,How large is the total living space in this dwelling?,Wie groß ist die Wohnfläche dieser Wohnung insgesamt?,,,,,,Q0 & pgmode & PRELOADS_9 & PRELOADS_10 & PRELOADS_11 & PRELOADS_12 & PRELOADS_13 & PRELOADS_14 & Q123_1: restype=1 & pgmode=210 | (pre_hmoveinmth=-1:-10 | pre_hmoveinyr=-1:-10 | pre_hflatsize=-1:-10 | pre_hhousetype=-1:-10 | pre_hdorm01=-1:-10 | (pre_hdorm01=1 & (pre_hdorm02=4 | pre_hdorm02=-1:-10 )) | confirm_dwelling !=1),,,txt
+scp,w3,Q124,hflatsize,Living space [...] square metres,Wohnfläche [...] qm,,,,,,,,,int
+scp,w3,Q125,hhousetype,What kind of building do you live in?,"Was ist das für ein Haustyp, in dem Sie hier wohnen?",43,,,,,Q0 & pgmode & PRELOADS_9 & PRELOADS_10 & PRELOADS_11 & PRELOADS_12 & PRELOADS_13 & PRELOADS_14 & Q123_1: restype=1 & pgmode=210 | (pre_hmoveinmth=-1:-10 | pre_hmoveinyr=-1:-10 | pre_hflatsize=-1:-10 | pre_hhousetype=-1:-10 | pre_hdorm01=-1:-10 | (pre_hdorm01=1 & (pre_hdorm02=4 | pre_hdorm02=-1:-10 )) | confirm_dwelling !=1),,,cat
+scp,w3,Q126,hdorm01,Is it a boarding house or similar accommodation?,Handelt es sich um ein Wohnheim oder eine ähnliche Unterkunft?,1+99,,,,,Q0 & pgmode & PRELOADS_9 & PRELOADS_10 & PRELOADS_11 & PRELOADS_12 & PRELOADS_13 & PRELOADS_14 & Q123_1: restype=1 & pgmode=210 | (pre_hmoveinmth=-1:-10 | pre_hmoveinyr=-1:-10 | pre_hflatsize=-1:-10 | pre_hhousetype=-1:-10 | pre_hdorm01=-1:-10 | (pre_hdorm01=1 & (pre_hdorm02=4 | pre_hdorm02=-1:-10 )) | confirm_dwelling !=1),,,cat
+scp,w3,Q127,hdorm02,"What kind of group housing (dorm, shelter, boarding house, etc.) is it?",Um was für ein Wohnheim handelt es sich?,44,,,,,Q0 & pgmode & PRELOADS_9 & PRELOADS_10 & PRELOADS_11 & PRELOADS_12 & PRELOADS_13 & PRELOADS_14 & Q123_1 & Q126: restype=1 & pgmode=210 | (pre_hmoveinmth=-1:-10 | pre_hmoveinyr=-1:-10 | pre_hflatsize=-1:-10 | pre_hhousetype=-1:-10 | pre_hdorm01=-1:-10 | (pre_hdorm01=1 & (pre_hdorm02=4 | pre_hdorm02=-1:-10 )) | confirm_dwelling !=1) & hdorm01=1,,,cat
+scp,w3,Q127a,hothdorm,What kind of other residence/accommodation is it?,Um was für ein sonstiges Heim/sonstige Unterkunft handelt es sich?,,Please enter.,Bitte eintragen.,,,Q0 & pgmode & PRELOADS_9 & PRELOADS_10 & PRELOADS_11 & PRELOADS_12 & PRELOADS_13 & PRELOADS_14 & Q123_1 & Q127: restype=1 & pgmode=210 | (pre_hmoveinmth=-1:-10 | pre_hmoveinyr=-1:-10 | pre_hflatsize=-1:-10 | pre_hhousetype=-1:-10 | pre_hdorm01=-1:-10 | (pre_hdorm01=1 & (pre_hdorm02=4 | pre_hdorm02=-1:-10 )) | confirm_dwelling !=1) & hdorm02=4,,,chr
+scp,w3,Q128,htenancy,"Are you the main tenant, subletter, or owner?","Bewohnen Sie diese Wohnung als Hauptmieter, Untermieter oder Eigentümer?",45,"If you have the right to reside there rent-free or if you have lifelong tenancy, please answer under main tenant.",Mietfreies Wohnrecht oder Nießbrauch tragen Sie bitte bei Hauptmieter ein.,,,Q0: restype=1,,,cat
+scp,w3,Q129,257,What is your monthly rent?,Wie hoch ist derzeit die monatliche Miete?,,,,,,Q0 & Q128: restype=1 & htenancy=1:2,,,txt
+scp,w3,Q129,hrentcold,Cold rent [...] euros,Kaltmiete [...] Euro,,,,,,,,,int
+scp,w3,Q129,hrentwarm,Warm rent [...] euros,Warmmiete [...] Euro,,,,,,,,,int
+scp,w3,Q129,hnorent,,,46,,,,,,,,cat
+scp,w3,Q130,hheatincl,Is heating included in the rent stated above?,Sind die Heizkosten in dem eben genannten Mietpreis enthalten?,1+99,,,,,Q0 & Q128: restype=1 & htenancy=1:2,,,cat
+scp,w3,Q131,264,What are your average monthly heating costs (including hot water)?,Wie hoch sind die durchschnittlichen Heizkosten (einschließlich Warmwasser) pro Monat?,,"If you don’t know the exact amount, please state or estimate your monthly heating payment.","Falls Betrag nicht genau bekannt, geben Sie bitte die Heizkostenpauschale an oder schätzen Sie.",,,Q0 & Q128: restype=1 & htenancy=1:2,,,txt
+scp,w3,Q131,265,[…] euros per month,[…] Euro pro Monat,,,,,,,,,int
+scp,w3,Q131,hheatcost01,,,110,,,,,,,,bin
+scp,w3,Q132,helectincl,Is electricity included in the rent stated above?,Sind die Stromkosten in dem eben genannten Mietpreis enthalten?,1+99,,,,,Q0 & Q128: restype=1 & htenancy=1:2,,,cat
+scp,w3,Q133,268,What are your monthly electricity costs?,Wie hoch sind die durchschnittlichen Stromkosten pro Monat?,,"If you don’t know the exact amount, please state or estimate your monthly electricity payment.","Falls Betrag nicht genau bekannt, geben Sie bitte die Stromkostenpauschale an oder schätzen Sie.",,,Q0 & Q128: restype=1 & htenancy=1:2,,,txt
+scp,w3,Q133,269,[…] euros per month,[…] Euro pro Monat,,,,,,,,,int
+scp,w3,Q133,helectcost01,,,111,,,,,,,,bin
+scp,w3,Q134,272,What were your heating costs (including hot water) in the last calendar year?,Wie hoch waren die Heizkosten (einschließlich Warmwasser) im letzten Kalenderjahr?,,If you don’t know the exact amount: please estimate!,Falls Betrag nicht genau bekannt: bitte schätzen!,,,Q0 & Q128: restype=1 & htenancy=3,,,txt
+scp,w3,Q134,273,[…] euros per year,[…] Euro im Jahr,,,,,,,,,int
+scp,w3,Q134,hheatcost02,,,110,,,,,,,,bin
+scp,w3,Q135,276,What were your electricity costs in the last calendar year?,Wie hoch waren die Stromkosten im letzten Kalenderjahr?,,If you don’t know the exact amount: please estimate!,Falls Betrag nicht genau bekannt: bitte schätzen!,,,Q0 & Q128: restype=1 & htenancy=3,,,txt
+scp,w3,Q135,277,[…] euros per year,[…] Euro im Jahr,,,,,,,,,int
+scp,w3,Q135,helectcost02,,,112,,,,,,,,bin
+scp,w3,Q136,hbuildloan1,"Do you still owe money, for example, on loans or a mortgage, for the dwelling / building you live in?",Haben Sie für diese selbstgenutzte Wohnung/dieses selbstgenutzte Haus noch finanzielle Belastungen aus der Abzahlung von Hypotheken und Bauspardarlehen?,1+99,,,,,Q0 & Q128: restype=1 & htenancy=3,,,cat
+scp,w3,Q137,280,How much do you pay per month on _these_ loans?,"Wie hoch ist der monatliche Betrag für Tilgung und Zinsen, den Sie für _dieses/diese_ Darlehen zu leisten haben?",,"If you don't know the exact amount, please estimate!",Falls Betrag hier und in den folgenden Fragen nicht genau bekannt: Bitte schätzen!,,,Q0 & Q136: restype=1 & hbuildloan1=1,,,txt
+scp,w3,Q137,hbloan1int,[...] Euros per month,[...] Euro im Monat,,,,,,,,,int
+scp,w3,Q138,hrentincyn,Did you or someone in your household receive income from letting or leasing property (land/dwelling) in the year 2022?,Hatten Sie oder eine andere Person im Haushalt im Jahr 2022 Einnahmen aus Vermietung oder Verpachtung von Grund- oder Hausbesitz?,1+99,"Please state actual income, not the value of tax subsidies for owner-occupied housing.","Gemeint sind tatsächliche Einnahmen, nicht der steuerliche Wert für die Eigennutzung.",,,Q0: restype=1,,,cat
+scp,w3,Q139,283,What was your total income from renting and leasing in 2022?,Wie hoch waren die Gesamteinnahmen aus Vermietung und Verpachtung im Jahr 2022?,,"If you don't know the exact amount, please estimate!",Falls Betrag nicht genau bekannt: Bitte schätzen!,,,Q0 & Q138: restype=1 & hrentincyn=1,,,txt
+scp,w3,Q139,hrentinc,[...] euros in the year 2022,[...] Euro im Jahr 2022,,,,,,,,,int
+scp,w3,Q140,hrepaircostyn,Did you have any expenses for maintenance or modernization of the properties you let or leased in the year 2022?,Sind für diese vermieteten oder verpachteten Objekte im Jahr 2022 Kosten für Instandhaltung und Modernisierung entstanden?,1+99,,,,,Q0 & Q138: restype=1 & hrentincyn=1,,,cat
+scp,w3,Q141,286,What were the maintenance and modernisation costs that were incurred in 2022 for these rented or leased properties?,"Wie hoch waren im Jahr 2022 die Kosten für Instandhaltung und Modernisierung, die für diese vermieteten oder verpachteten Objekte entstanden sind?",,"If you don't know the exact amount, please estimate!",Falls Betrag nicht genau bekannt: Bitte schätzen!,,,Q0 & Q140: restype=1 & hrepaircostyn=1,,,txt
+scp,w3,Q141,hrepaircost,[...] euros in the year 2022,[...] Euro im Jahr 2022,,,,,,,,,int
+scp,w3,Q142,hbuildloan2,"Were there any loan, mortgage, or interest payments for these properties you let or leased in the year 2022?",Gab es für diese vermieteten oder verpachteten Objekte im Jahr 2022 Tilgungszahlungen und Zinsen für Hypotheken oder Bauspardarlehen?,1+99,,,,,Q0 & Q138: restype=1 & hrentincyn=1,,,cat
+scp,w3,Q143,289,How much were your capital and interest repayments on these rented or leased properties in 2022?,Wie hoch waren im Jahr 2022 die Zahlungen für Tilgung und Zinsen für diese vermieteten oder verpachteten Objekte?,,"If you don't know the exact amount, please estimate!",Falls Betrag nicht genau bekannt: Bitte schätzen!,,,Q0 & Q142: restype=1 & hbuildloan2=1,,,txt
+scp,w3,Q143,hbloan2int,[...] euros in the year 2022,[...] Euro im Jahr 2022,,,,,,,,,int
+scp,w3,Q144,hothloan,Are you or is someone in your household currently paying back loans and interest on loans that you took out for large purchases or other expenditures?,"Müssen Sie oder ein anderes Haushaltsmitglied derzeit Rückzahlungen und Zinsen für Kredite leisten, die Sie für Anschaffungen oder sonstige Ausgaben aufgenommen haben?",1+99,"Please do not include loan, mortgage, or interest payments stated in answer to previous questions.","Nicht gemeint sind hier Tilgung und Zinsen für Hypotheken oder Bauspardarlehen, die Sie vorher schon angegeben haben.",,,Q0: restype=1,,,cat
+scp,w3,Q145,292,How much do you have to pay per month to repay _these_ loans (including interest)?,"Wie hoch ist der monatliche Betrag, der für die Rückzahlung _dieser_ Kredite (einschließlich Zinsen) verwendet wird?",,"Please do not include loan, mortgage, or interest payments stated in answer to previous questions.
+
+If you don't know the exact amount: please estimate!","Nicht gemeint sind hier Tilgung und Zinsen für Hypotheken oder Bauspardarlehen, die Sie vorher schon angegeben haben.
+
+Falls nicht genau bekannt: Bitte schätzen!",,,Q0 & Q144: restype=1 & hothloan=1,,,txt
+scp,w3,Q145,hothloanint,Loan repayment (include interest payments): [...] Euros per month,Kredit-Rückzahlung (einschließlich Zinsen): [...] Euro im Monat,,,,,,,,,int
+scp,w3,Q146,295,Did you or a member of your household own one or more of the following assets in 2022?,Besaßen Sie oder andere Personen im Haushalt im Jahr 2022 eine oder mehrere der folgenden Wertanlagen?,,Please select _everything_ that applies.,"Bitte geben Sie _alles_ an, was zutrifft.",,,Q0: restype=1,,,txt
+scp,w3,Q146,hasset01,Savings account (Sparbuch/Spargirokonto/Tagesgeldkonto),"Sparbuch, Spargirokonto oder Tagesgeldkonto ",,,,,,,,,bin
+scp,w3,Q146,hasset02,"Savings plan to build a home (Bausparvertrag), Life insurance","Bausparverträge, Lebensversicherungen",,,,,,,,,bin
+scp,w3,Q146,hasset03,"Fixed-interest securities e.g. saving bonds, mortgage bonds and federal savings bonds","Festverzinsliche Wertpapiere wie Sparbriefe, Pfandbriefe, Bundesschatzbriefe und Anleihen",,,,,,,,,bin
+scp,w3,Q146,hasset04,"Other securities (e.g. stocks, funds, bonds, equity options)","Andere Wertpapiere wie Aktien, Fonds und Optionsscheine",,,,,,,,,bin
+scp,w3,Q146,hasset05,Company assets (in your own company or other companies),Betriebsvermögen bei eigenen Unternehmen und Beteiligungen an Unternehmen,,,,,,,,,bin
+scp,w3,Q146,hnoasset,"No, none of these",Keine dieser Wertanlagen,,,,,,,,,bin
+scp,w3,Q147,298,"What was your overall income from interest, dividends, profits and profit distributions from all of your household's investments in 2022?","Wie hoch waren, alles in allem, die Einnahmen aus Zinsen, Dividenden, Gewinnen und Gewinnausschüttungen aus allen Wertanlagen Ihres Haushalts im Jahr 2022?",,,,,,Q0 & Q144: restype=1 & (hasset01=1 | hasset02=1 | hasset03=1 | hasset04=1 | hasset05=1),,,txt
+scp,w3,Q147,hreturns,[...] euros,[...] Euro,,,,,,,,,int
+scp,w3,Q147,hreturns_NA,,,109,,,,,,,,bin
+scp,w3,Q148,hreturnsprox,"Please estimate the amount of income from interest, dividends, profits, and profit distribution from all investments of value in your household in 2022.","Bitte schätzen Sie den Betrag der Einnahmen aus Zinsen, Dividenden, Gewinnen und Gewinnausschüttungen aus allen Wertanlagen Ihres Haushalts im Jahr 2022.",47,,,,,Q0 & Q147: restype=1 & (hreturns=-1 | hreturns=-9 | hreturns_NA=-1),,,cat
+scp,w3,Q149,hwealth,"If you were to roughly add up the total assets of your household (financial and material assets including your home and rented residential property), what would you estimate as their total value?","Wenn Sie einmal überschlägig das gesamte Vermögen Ihres Haushalts zusammenrechnen (Geld- und Sachvermögen einschließlich des selbst genutzten und vermieteten Wohneigentums), wie hoch schätzen Sie den Gesamtwert?",48,"Please indicate the applicable magnitude. Please deduct any mortgages, loans or credit that you may have taken out.","Geben Sie bitte die zutreffende Größenordnung an. Eventuell aufgenommene Hypotheken, Darlehen oder Kredite ziehen Sie dabei bitte ab.",,,Q0: restype=1,,,cat
+scp,w3,Q150a1,hchildben01,Are you or is another member of your household _currently_ receiving child benefit?,Erhalten Sie oder ein anderes Haushaltsmitglied _derzeit_ Kindergeld?,1+99,,,,,Q0: restype=1,,,cat
+scp,w3,Q150a2,303,How much child benefits do you or another household member _currently_ receive per month and for how many children?,Wie viel Kindergeld erhalten Sie oder ein anderes Haushaltsmitglied _derzeit_ im Monat und für wie viele Kinder?,,,,,,Q0 & Q150a1: restype=1 & hchildben01=1,,,txt
+scp,w3,Q150a2,hchildben02,[...] Euros per month (possibly without supplement),[...] Euro im Monat (ggf. ohne Zuschlag),,,,,,,,,int
+scp,w3,Q150a2,hchildben03,[...] child(ren),[...] Kind(er),,,,,,,,,int
+scp,w3,Q150b1,hchildallow01,"Are you or is another member of your household _currently_ receiving supplementary child benefit (Kinderzuschlag, which is paid to low-income households in addition to the child benefit, Kindergeld)?",Erhalten Sie oder ein anderes Haushaltsmitglied _derzeit_ Kinderzuschlag (zusätzlich zum Kindergeld beantragte Leistung für Niedrigeinkommenshaushalte)?,1+99,We are not referring here to benefits that are part of the educational package.,Hier nicht gemeint sind Leistungen aus dem Bildungs- und Teilhabepaket,,,Q0: restype=1,,,cat
+scp,w3,Q150b2,308,How much children’s allowance do you or another household member _currently_ receive per month?,Wie viel Kinderzuschlag erhalten Sie oder ein anderes Haushaltsmitglied _derzeit_ im Monat?,,We are not referring here to benefits that are part of the educational package.,Hier nicht gemeint sind Leistungen aus dem Bildungs- und Teilhabepaket,,,Q0 & Q150b1: restype=1 & hchildallow01=1,,,txt
+scp,w3,Q150b2,hchildallow02,[...] Euros per month,[...] Euro im Monat,,,,,,,,,int
+scp,w3,Q150c1,heduben01,Are you or is another member of your household _currently_ receiving benefits from the educational and participation package for one or several children?,Erhalten Sie oder ein anderes Haushaltsmitglied _derzeit_ Leistungen aus dem Bildungs- und Teilhabepaket für eines oder mehrere Kinder?,1+99,,,,,Q0: restype=1,,,cat
+scp,w3,Q150c2,311,How much money do you or another household member _currently_ receive per month from the Education and Participation Package for one or more children?,Wie viel Geld erhalten Sie oder ein anderes Haushaltsmitglied _derzeit_ im Monat aus dem Bildungs- und Teilhabepaket für eines oder mehrere Kinder?,,,,,,Q0 & Q150c1: restype=1 & heduben01=1,,,txt
+scp,w3,Q150c2,heduben02,[...] Euros per month,[...] Euro im Monat,,,,,,,,,int
+scp,w3,Q150d1,halg2_01,Are you or is another household member _currently_ receiving unemployment benefit II (Bürgergeld) including social benefit and accommodation expenses?,Erhalten Sie oder ein anderes Haushaltsmitglied _derzeit_ Arbeitslosengeld II (Bürgergeld) einschließlich Sozialgeld und Unterkunftskosten?,1+99,,,,,Q0: restype=1,,,cat
+scp,w3,Q150d2,314,How much unemployment benefit II (Bürgergeld) including income support and accommodation costs do you or another household member _currently_ receive per month?,Wie viel Arbeitslosengeld II (Bürgergeld) einschließlich Sozialgeld und Unterkunftskosten erhalten Sie oder ein anderes Haushaltsmitglied _derzeit_ im Monat?,,,,,,Q0 & Q150d1: restype=1 & halg2_01=1,,,txt
+scp,w3,Q150d2,halg2_02,[...] Euros per month,[...] Euro im Monat,,,,,,,,,int
+scp,w3,Q150e1,hcareinsur01,Are you or is another household member _currently_ receiving long-term care insurance benefits?,Erhalten Sie oder ein anderes Haushaltsmitglied _derzeit_ Leistungen der Pflegeversicherung?,1+99,,,,,Q0: restype=1,,,cat
+scp,w3,Q150e2,317,How much long-term care insurance benefits do you or another household member _currently_ receive per month?,Wie viel Leistungen der Pflegeversicherung erhalten Sie oder ein anderes Haushaltsmitglied _derzeit_ im Monat?,,,,,,Q0 & Q150e1: restype=1 & hcareinsur01=1,,,txt
+scp,w3,Q150e2,hcareinsur02,[...] Euros per month,[...] Euro im Monat,,,,,,,,,int
+scp,w3,Q150f1,hlifesup01,Are you or is another member of your household _currently_ receiving ongoing subsistence allowance/assistance in special circumstances?,Erhalten Sie oder ein anderes Haushaltsmitglied _derzeit_ laufende Hilfe zum Lebensunterhalt/Hilfe in besonderen Lebenslagen (ggf. mit Unterkunftskosten)?,1+99,,,,,Q0: restype=1,,,cat
+scp,w3,Q150f2,320,How much income support/assistance in special circumstances (possibly with accommodation costs) do you or another household member _currently_ receive per month?,Wie viel Hilfe zum Lebensunterhalt/Hilfe in besonderen Lagen (ggf. mit Unterkunftskosten) erhalten Sie oder ein anderes Haushaltsmitglied _derzeit_ im Monat?,,,,,,Q0 & Q150f1: restype=1 & hlifesup01=1,,,txt
+scp,w3,Q150f2,hlifesup02,[...] Euros per month,[...] Euro im Monat,,,,,,,,,int
+scp,w3,Q150g1,hsocialben01,Are you or is another member of your houeshold _currently_ receiving basic income support for the elderly/those with reduced earning capacity (possibly with accommodation costs)?,Erhalten Sie oder ein anderes Haushaltsmitglied _derzeit_ Grundsicherung im Alter und bei Erwerbsminderung (ggf. mit Unterkunftskosten)?,1+99,,,,,Q0: restype=1,,,cat
+scp,w3,Q150g2,323,How much old age pension or disability pension (possibly with accommodation costs) do you or another household member _currently_ receive per month?,Wie viel Grundsicherung im Alter und bei Erwerbsminderung (ggf. mit Unterkunftskosten) erhalten Sie oder ein anderes Haushaltsmitglied _derzeit_ im Monat?,,,,,,Q0 & Q150g1: restype=1 & hsocialben01=1,,,txt
+scp,w3,Q150g2,hsocialben02,[...] Euros per month,[...] Euro im Monat,,,,,,,,,int
+scp,w3,Q150h1,hhousallow01,Are you or is another member of your household _currently_ receiving housing allowance (rent and expenses benefit)?,Erhalten Sie oder ein anderes Haushaltsmitglied _derzeit_ Wohngeld (Miet- und Lastenzuschuss)?,1+99,If not included in accommodation expenses under Arbeitslosengeld II / monthly subsistence... / basic income support for the elderly,Falls nicht in den Unterkunftskosten von Arbeitslosengeld II/Laufender Hilfe/ Grundsicherung im Alter enthalten,,,Q0: restype=1,,,cat
+scp,w3,Q150h2,326,How much housing allowance (rent and expenses benefit) do you or another household member _currently_ receive per month?,Wie viel Wohngeld (Miet- und Lastenzuschuss) erhalten Sie oder ein anderes Haushaltsmitglied _derzeit_ im Monat?,,If not included in accommodation expenses under unemployment benefit II / monthly subsistence... / basic income support for the elderly,Falls nicht in den Unterkunftskosten von ALG II/Laufender Hilfe/ Grundsicherung im Alter enthalten,,,Q0 & Q150h1: restype=1 & hhousallow01=1,,,txt
+scp,w3,Q150h2,hhousallow02,[...] Euros per month,[...] Euro im Monat,,,,,,,,,int
+scp,w3,Q151,329,If you look at the total income of all of the members of your household: what is your monthly household income today?,Wenn Sie alle Einkommensarten zusammennehmen: Wie hoch ist das monatliche Netto-Einkommen Ihres Haushalts insgesamt?,,"We are referring here to the total income of all persons who contribute to the household income.
+
+Thus, the sum total of wages, salary, income from self-employment or pension - after deducting taxes and social security contributions in each case.
+
+Also include any additional payments such as housing or child benefit, income from renting, leasing and other income.
+
+In the case of the self-employed, we are referring here to the average net income of the household minus operating expenses.
+
+If you don’t know exactly: Please estimate the monthly amount.","Gemeint ist das gesamte Einkommen aller Personen, die zum Haushaltseinkommen beitragen.
+
+Also die Summe aus Lohn, Gehalt, Einkommen aus selbständiger Tätigkeit, Rente oder Pension - jeweils nach Abzug der Steuern und Sozialversicherungsbeiträge.
+
+Rechnen Sie auch eventuelle Zusatzzahlungen wie Wohn- oder Kindergeld, Einkommen aus Vermietung, Verpachtung und sonstige Einkünfte hinzu.
+
+Bei Selbständigen ist das durchschnittliche Netto-Einkommen des Haushalts abzüglich der Betriebsausgaben gemeint.
+
+Falls nicht genau bekannt: Bitte schätzen Sie den monatlichen Betrag.",,,Q0: restype=1,,,txt
+scp,w3,Q151,hhhincnet,Monthly household income: [...] Euros per month,Monatliches Haushaltseinkommen: [...] Euro im Monat,,,,,,Q0: restype=1,,,int
+scp,w3,Q152,333,Does your household usually have a certain amount of money left at the end of the month that you can put aside or into a savings account?,"Bleibt Ihnen in der Regel monatlich ein gewisser Betrag übrig, den Sie sparen oder zurücklegen können?",,,,,,Q0: restype=1,,,txt
+scp,w3,Q152,334,"This could consist of regular deposits into savings for _asset accumulation_, for example: bank savings plans, Riester or Rürup retirement plans, other private pension plans, building loan agreements, endowment life insurance policies, or government-subsidized asset accumulation savings plans.
+
+We are also referring to _“saving for a rainy day”_—for major purchases or for emergencies—as well as saving to pay off loans ahead of schedule.","Dabei kann es sich um regelmäßige Spareinlagen zur _Vermögensbildung_ handeln, wie zum Beispiel: Banksparpläne, Riester- oder Rüruprenten, andere private Rentenverträge, Bausparverträge, Kapitallebensversicherungen oder Sparen in Form von vermögenswirksamen Leistungen.
+
+Es geht aber auch um _vorsorgliches Sparen_, zum Beispiel für größere Anschaffungen oder Notlagen; dazu gehört auch Sparen für die Sondertilgung laufender Kredite. ",,Please select all answers that apply.,Bitte alles Zutreffende angeben.,,,,,,txt
+scp,w3,Q152,hsaving01,"Yes, savings for asset accumulation","Ja, zur Vermögensbildung",,,,,,,,,bin
+scp,w3,Q152,hsaving02,"Yes, precautionary savings","Ja, zum vorsorglichen Sparen",,,,,,,,,bin
+scp,w3,Q152,hnosaving,"No, none of these","Nein, nichts davon",,,,,,,,,bin
+scp,w3,Q152a,337,How much do you usually have left over each month that you can save or set aside for _wealth formation_?,"Welcher Betrag bleibt Ihnen in der Regel monatlich, den Sie zur _Vermögensbildung_ sparen oder zurücklegen können?",,"These can be regular savings for wealth formation, such as: bank savings plans, Riester or Rürup pension schemes, other private annuity contracts, building loan contracts, endowment policies or savings in the form of capital-forming benefits.","Dabei kann es sich um regelmäßige Spareinlagen zur Vermögensbildung handeln, wie zum Beispiel: Banksparpläne, Riester- oder Rüruprenten, andere private Rentenverträge, Bausparverträge, Kapitallebensversicherungen oder Sparen in Form von vermögenswirksamen Leistungen.",,,Q0 & Q152: restype=1 & hsaving01=1,,,txt
+scp,w3,Q152a,hsavaccum,For wealth formation: [...] Euros per month,Zur Vermögensbildung: [...] Euro im Monat,,,,,,,,,int
+scp,w3,Q152b,340,How much do you usually have left over each month that you can set aside for saving for _unexpected expenses_?,"Welcher Betrag bleibt Ihnen in der Regel monatlich, den Sie zum _vorsorglichen Sparen_ zurücklegen können?",,"We are referring here, for example, to saving for major purchases or emergencies; this also includes saving for unscheduled repayment of current loans.","Dabei geht es um zum Beispiel um Sparen für größere Anschaffungen oder Notlagen, dazu gehört auch Sparen für die Sondertilgung laufender Kredite.",,,Q0 & Q152: restype=1 & hsaving02=1,,,txt
+scp,w3,Q152b,hsavprecaut,For saving for unexpected expenses: [...] Euros per month,Zum vorsorglichen Sparen: [...] Euro im Monat,,,,,,,,,int
+scp,w3,Q153,otherunnamedwphh,"In order to obtain a reliable picture of the coexistence of people in Germany, we would like to interview everyone in your household who is at least 18 years old if possible.
+
+Please enter all household members aged 18 and over _who have not yet received a questionnaire in our study_. In order to be able to invite these other people to the study, we will need their first name, surname, age and gender.
+
+As a thank you gift for participating, these other people will also receive €10 after the survey.","Um ein zuverlässiges Bild des Zusammenlebens der Menschen in Deutschland zu gewinnen, möchten wir möglichst alle Personen in Ihrem Haushalt befragen, die mindestens 18 Jahre alt sind.
+
+Bitte tragen Sie alle Haushaltsmitglieder ab 18 Jahren ein, _die noch keinen Fragebogen in unserer Studie erhalten haben_. Um diese weiteren Personen zur Studie einladen zu können, benötigen wir jeweils den Vornamen, den Nachnamen, das Alter und das Geschlecht.
+
+Als Dankeschön für die Teilnahme erhalten auch diese weiteren Personen im Anschluss an die Befragung 10 Euro. ",104,,,,,Q0: restype=1,,,cat
+scp,w3,Q153a,otherunnamedwphh_firstnameX,Name of the person*:,Vorname der Person*:,,,,,,Q0 & Q153: restype=1 & otherunnamedwphh=1,,,bin
+scp,w3,Q153a,otherunnamedwphh_lastnameX,Surname of the person*:,Nachname der Person*:,,,,,,,,,bin
+scp,w3,Q153a,otherunnamedwphh_ageX,age*:,Alter der Person*:,,,,,,,,,int
+scp,w3,Q153a,otherunnamedwphh_genderX,gender,Geschlecht der Person:,27,,,,,,,,cat
+scp,w3,Q153b,otherunnamedwphh_check,"Are there any other persons aged 18 and over living in your household other than yourself _who have not yet received a questionnaire from us_ and who you have not yet entered?
+
+Previously recorded:
+
+[number of loop iteration]. [first name number of loop iteration], [gender number of loop iteration]","Gibt es noch weitere im Haushalt lebende Personen ab 18 Jahren außer Ihnen selbst, _die noch keinen Fragebogen von uns erhalten haben_ und die Sie noch nicht eingetragen haben?
+
+Bisher erfasst:
+
+[Nr. Schleifendurchlauf]. [Vorname Nr. Schleifendurchlauf], [Geschlecht Nr. Schleifendurchlauf]",106,,,,,"Q0 & Q153 & Q153a: restype=1 & otherunnamedwphh=1 & otherunnamedwphh_firstnameX != -1, -9 & otherunnamedwphh_lastnameX != -1, -9 & otherunnamedwphh_genderX != -1, -9 & [number of loop iteration]=1:9",,,cat
+scp,w3,M4,1009,Closing questions,Abschließende Fragen,,,,,,,,,txt
+scp,w3,Q154,ppanelcons,"Further surveys are planned for this scientific study. In order to be able to reach you again, we have to retain your address. The Data Protection Act only allows the storage of your address if you agree to it. Your address will be kept separate from the questionnaire and will be used solely for further surveys in the “Living in Germany” study. Participation in a further survey will be voluntary, of course.
+
+Your address will never be associated with your responses.
+
+Your information will remain absolutely anonymous.
+
+Your continued support for our study is very important. We will be very grateful if you continue to support us.
+
+Do you agree to do so?","In dieser wissenschaftlichen Studie sind weitere Befragungen geplant. Um Sie dazu wieder zu erreichen, müssen wir Ihre Adresse aufbewahren. Das Datenschutzgesetz erlaubt die Speicherung Ihrer Adresse nur, wenn Sie damit einverstanden sind. Ihre Adresse wird getrennt vom Fragebogen und ausschließlich für weitere Befragungen in der Studie „Zusammenleben in Deutschland“ aufgehoben. Die Mitwirkung an einer weiteren Befragung ist wiederum selbstverständlich freiwillig.
+
+Ihre Adresse wird niemals mit Ihren Antworten in Verbindung gebracht.
+
+Ihre Angaben bleiben absolut anonym.
+
+Ihre weitere Unterstützung für unsere Studie ist sehr wichtig. Wir sind sehr dankbar, wenn Sie uns weiterhin unterstützen.
+
+Sind Sie einverstanden?",107,,,,,Q0: restype=3,,,cat
+scp,w3,Q155,hsameadress,Are you still living at the same address to which we sent your letter?,"Leben Sie noch an derselben Adresse, die wir im Brief an Sie verwendet haben?",1+99,,,,,Q0 & pgmode: restype=1:2 & pgmode=300,,,cat
+scp,w3,Q155a,pemail01,In order to have your details completely and to be able to reach you even better in the future: please enter your own e-mail address.,"Damit wir Ihre Angaben vollständig haben und Sie in Zukunft noch besser erreichen können, tragen Sie bitte Ihre eigene E-Mail-Adresse ein.",,"If possible, only you should be personally reachable at this e-mail address.",Unter dieser E-Mail-Adresse sollten möglichst nur Sie persönlich erreichbar sein.,,,Q0 & Q155 & pgmode: restype=1:2 & (hsameadress=1 | pgmode=210),,,txt
+scp,w3,Q155b,pemail02,"Please provide us with your updated contact information. Your own e-mail address, at which we can reach you personally, is particularly important.","Bitte teilen Sie uns Ihre aktualisierten Kontaktinformationen mit. Wichtig ist hierbei auch Ihre eigene E-Mail-Adresse, unter der wir Sie persönlich erreichen können.",,,,,,Q0 & Q155 & pgmode: restype=1:2 & (hsameadress=2 | hsameadress=-1 | hsameadress=-9 | pgmode=210),,,txt
+scp,w3,Q156,352,"To ensure data quality, we would like to know what device types you used to participate in our survey?","Zur Sicherung der Datenqualität würden wir gerne wissen, mit welchen Gerätetypen Sie an unserer Befragung teilgenommen haben?",,Please select _everything_ that applies.,"Bitte geben Sie _alles_ an, was zutrifft.",,,pgmode: pgmode=300,,,txt
+scp,w3,Q156,pdevice01,Stationary computer/PC,Stationärer Computer/PC,,,,,,,,,bin
+scp,w3,Q156,pdevice02,Laptop/Notebook,Laptop/Notebook,,,,,,,,,bin
+scp,w3,Q156,pdevice03,Tablet,Tablet,,,,,,,,,bin
+scp,w3,Q156,pdevice04,Smartphone,Smartphone,,,,,,,,,bin
+scp,w3,Q156,pdevice05,Other device types,Anderer Gerätetyp,,,,,,,,,bin
+scp,w3,Q156a,353,What other type of device did you use for input?,Welchen anderen Gerätetyp haben Sie zur Eingabe verwendet?,,,,,,Q156: pdevice05=1,,,txt
+scp,w3,Q156a,pothdevice,Other device types: […],Anderer Gerätetyp: […],,,,,,,,,chr
 scp,w2,M1,1000,Basic information and controls,Grundinformationen und Steuerungen,,,,,,,,,txt
 scp,w2,pgmode,pgmode,Survey Mode,Erhebungsmodus,pgmode,,,,,,,,cat
 scp,w2,Q0,restype,Type of respondent,Befragtentyp,59,,,,,,,,cat
@@ -1450,22 +2323,22 @@ scp,w1_2,Q24,pschwartz03,"This person thinks it is important that every person i
 scp,w1_2,Q24,pschwartz04,It is very important to this person to show his or her abilities. He or she wants people to admire what he or she does.,"Es ist der Person wichtig, ihre Fähigkeiten zu zeigen. Sie möchte, dass die Leute bewundern, was sie tut.",24,,,,,,,,cat
 scp,w1_2,Q24,pschwartz05,It is important to this person to live in secure surroundings. He or she avoids anything that might endanger his or her safety.,"Es ist der Person wichtig, in einem sicheren Umfeld zu leben. Sie vermeidet alles, was ihre Sicherheit gefährden könnte.",24,,,,,,,,cat
 scp,w1_2,Q24,pschwartz06,This person likes surprises and is always looking for new things to do. He or she thinks it is important to do lots of different things in life.,"Die Person mag Überraschungen und hält immer Ausschau nach neuen Aktivitäten. Sie denkt, dass im Leben Abwechslung wichtig ist.",24,,,,,,,,cat
-scp,w1_2,Q24,pschwartz07,"This person believes that people should do what they're told. He or she thinks people should follow rules at all times, even when no-one is watching.","Die Person glaubt, dass die Menschen tun sollten, was man ihnen sagt. Sie denkt, dass Menschen sich immer an Regeln halten sollten, selbst dann, wenn es niemand sieht.",24,,,,,,,,cat
+scp,w1_2,Q24,pschwartz07,"This person believes that people should do what they're told. He or she thinks people should follow rules at all times, even when no-one is watching.","Die Person glaubt, dass die Menschen tun sollten, was man ihnen sagt. Sie denkt, dass Menschen sich immer an Regeln halten sollten, selbst dann, wenn es niemand sieht.",24a,,,,,,,,cat
 scp,w1_2,Q24,pschwartz08,"
-It is important to this person to listen to people who are different from him or her. Even when he or she disagrees with them, he or she still wants to understand them.","Es ist der Person wichtig, Menschen zuzuhören, die anders sind als sie. Auch wenn sie anderer Meinung ist als andere, will sie die anderen trotzdem verstehen.",24,,,,,,,,cat
-scp,w1_2,Q24,pschwartz09,It is important to this person to be humble and modest. He or she tries not to draw attention to him- or herself.,"Es ist der Person wichtig, zurückhaltend und bescheiden zu sein. Sie versucht, die Aufmerksamkeit nicht auf sich zu lenken.",24,,,,,,,,cat
-scp,w1_2,Q24,pschwartz10,Having a good time is important to this person. He or she likes to “spoil” him- or herself.,"Für die Person ist es wichtig, Spaß zu haben. Sie gönnt sich selbst gerne etwas.",24,,,,,,,,cat
-scp,w1_2,Q24,pschwartz11,It is important to this person to make his or her own decisions about what he or she does. He or she likes to be free and not depend on others.,"Es ist der Person wichtig, selbst zu entscheiden, was sie tut. Sie ist gerne frei und unabhängig von anderen.",24,,,,,,,,cat
+It is important to this person to listen to people who are different from him or her. Even when he or she disagrees with them, he or she still wants to understand them.","Es ist der Person wichtig, Menschen zuzuhören, die anders sind als sie. Auch wenn sie anderer Meinung ist als andere, will sie die anderen trotzdem verstehen.",24a,,,,,,,,cat
+scp,w1_2,Q24,pschwartz09,It is important to this person to be humble and modest. He or she tries not to draw attention to him- or herself.,"Es ist der Person wichtig, zurückhaltend und bescheiden zu sein. Sie versucht, die Aufmerksamkeit nicht auf sich zu lenken.",24a,,,,,,,,cat
+scp,w1_2,Q24,pschwartz10,Having a good time is important to this person. He or she likes to “spoil” him- or herself.,"Für die Person ist es wichtig, Spaß zu haben. Sie gönnt sich selbst gerne etwas.",24a,,,,,,,,cat
+scp,w1_2,Q24,pschwartz11,It is important to this person to make his or her own decisions about what he or she does. He or she likes to be free and not depend on others.,"Es ist der Person wichtig, selbst zu entscheiden, was sie tut. Sie ist gerne frei und unabhängig von anderen.",24a,,,,,,,,cat
 scp,w1_2,Q24,pschwartz12,It is very important to this person to help the people around him or her. He or she wants to care for their well-being.,"Es ist der Person sehr wichtig, den Menschen um sie herum zu helfen. Sie will für deren Wohl sorgen.",24a,,,,,,,,cat
-scp,w1_2,Q24,pschwartz13,Being very successful is important to this person. He or she hopes people will recognize his or her achievements.,"Es ist der Person wichtig, sehr erfolgreich zu sein. Sie hofft, dass die Leute ihre Leistungen anerkennen. ",24a,,,,,,,,cat
-scp,w1_2,Q24,pschwartz14,It is important to this person that the government insures his or her safety against all threats. He or she wants the state to be strong so it can defend its citizens.,"Es ist der Person wichtig, dass der Staat ihre persönliche Sicherheit vor allen Bedrohungen gewährleistet. Sie will einen starken Staat, der seine Bürger verteidigt.",24a,,,,,,,,cat
-scp,w1_2,Q24,pschwartz15,This person looks for adventures and likes to take risks. He or she wants to have an exciting life.,Die Person sucht das Abenteuer und geht gerne Risiken ein. Sie will ein aufregendes Leben haben.,24a,,,,,,,,cat
-scp,w1_2,Q24,pschwartz16,It is important to this person always to behave properly. He or she wants to avoid doing anything people would say is wrong.,"Es ist der Person wichtig, sich jederzeit korrekt zu verhalten. Sie vermeidet es, Dinge zu tun, die andere Leute für falsch halten könnten.",24a,,,,,,,,cat
-scp,w1_2,Q24,pschwartz17,It is important to this person to be in charge and tell others what to do. He or she wants people to do what he or she says.,"Es ist der Person wichtig, dass andere sie respektieren. Sie will, dass die Leute tun, was sie sagt.",24a,,,,,,,,cat
+scp,w1_2,Q24,pschwartz13,Being very successful is important to this person. He or she hopes people will recognize his or her achievements.,"Es ist der Person wichtig, sehr erfolgreich zu sein. Sie hofft, dass die Leute ihre Leistungen anerkennen. ",24b,,,,,,,,cat
+scp,w1_2,Q24,pschwartz14,It is important to this person that the government insures his or her safety against all threats. He or she wants the state to be strong so it can defend its citizens.,"Es ist der Person wichtig, dass der Staat ihre persönliche Sicherheit vor allen Bedrohungen gewährleistet. Sie will einen starken Staat, der seine Bürger verteidigt.",24b,,,,,,,,cat
+scp,w1_2,Q24,pschwartz15,This person looks for adventures and likes to take risks. He or she wants to have an exciting life.,Die Person sucht das Abenteuer und geht gerne Risiken ein. Sie will ein aufregendes Leben haben.,24b,,,,,,,,cat
+scp,w1_2,Q24,pschwartz16,It is important to this person always to behave properly. He or she wants to avoid doing anything people would say is wrong.,"Es ist der Person wichtig, sich jederzeit korrekt zu verhalten. Sie vermeidet es, Dinge zu tun, die andere Leute für falsch halten könnten.",24b,,,,,,,,cat
+scp,w1_2,Q24,pschwartz17,It is important to this person to be in charge and tell others what to do. He or she wants people to do what he or she says.,"Es ist der Person wichtig, dass andere sie respektieren. Sie will, dass die Leute tun, was sie sagt.",24b,,,,,,,,cat
 scp,w1_2,Q24,pschwartz18,It is important to this person to be loyal to his or her friends. He or she wants to devote himself or herself to people close to him or her.,"Es ist der Person wichtig, ihren Freunden gegenüber loyal zu sein. Sie will sich für Menschen einsetzen, die ihr nahe stehen.",24b,,,,,,,,cat
-scp,w1_2,Q24,pschwartz19,This person strongly believes that people should care for nature. Looking after the environment is important to him or her.,"Die Person ist fest davon überzeugt, dass die Menschen sich um die Natur kümmern sollten. Umweltschutz ist ihr wichtig.",24b,,,,,,,,cat
-scp,w1_2,Q24,pschwartz20,Tradition is important to this person. He or she tries to follow the customs handed down by his or her religion or family.,"Tradition ist der Person wichtig. Sie versucht, sich an die Sitten und Gebräuche zu halten, die ihr von ihrer Religion oder ihrer Familie überliefert wurden.",24b,,,,,,,,cat
-scp,w1_2,Q24,pschwartz21,This person seeks every chance he or she can to have fun. It is important to him or her to do things that give him or her pleasure.,"Die Person lässt keine Gelegenheit aus, Spaß zu haben. Es ist ihr wichtig, Dinge zu tun, die ihr Vergnügen bereiten.",24b,,,,,,,,cat
+scp,w1_2,Q24,pschwartz19,This person strongly believes that people should care for nature. Looking after the environment is important to him or her.,"Die Person ist fest davon überzeugt, dass die Menschen sich um die Natur kümmern sollten. Umweltschutz ist ihr wichtig.",24c,,,,,,,,cat
+scp,w1_2,Q24,pschwartz20,Tradition is important to this person. He or she tries to follow the customs handed down by his or her religion or family.,"Tradition ist der Person wichtig. Sie versucht, sich an die Sitten und Gebräuche zu halten, die ihr von ihrer Religion oder ihrer Familie überliefert wurden.",24c,,,,,,,,cat
+scp,w1_2,Q24,pschwartz21,This person seeks every chance he or she can to have fun. It is important to him or her to do things that give him or her pleasure.,"Die Person lässt keine Gelegenheit aus, Spaß zu haben. Es ist ihr wichtig, Dinge zu tun, die ihr Vergnügen bereiten.",24c,,,,,,,,cat
 scp,w1_2,Q25,25,To what extent do you agree with the following 6 statements?,Inwiefern stimmen Sie den folgenden 6 Aussagen zu?,,,,,,,,,txt
 scp,w1_2,Q25,pnarcism01,I deserve to be seen as a great personality.,"Ich habe es verdient, als große Persönlichkeit angesehen zu werden.",23,,,,,,,,cat
 scp,w1_2,Q25,pnarcism02,Being a very special person gives me a lot of strength.,"Ich ziehe viel Kraft daraus, eine ganz besondere Person zu sein.",23,,,,,,,,cat
@@ -1623,7 +2496,7 @@ scp,w1_2,Q64,85,How much do you pay per month on these loans?,"Wie hoch ist der 
 scp,w1_2,Q64,hbloan1int,[...] euros per month,[...] Euro im Monat,,,,,,,,,int
 scp,w1_2,Q65,hrentincyn,Did you or someone in your household receive income from letting or leasing property (land/dwelling) in the year 2020?,Hatten Sie oder eine andere Person im Haushalt im Jahr 2020 Einnahmen aus Vermietung oder Verpachtung von Grund- oder Hausbesitz?,12,"Please state actual income, not the value of tax subsidies for owner-occupied housing.","Gemeint sind tatsächliche Einnahmen, nicht der steuerliche Wert für die Eigennutzung.",,,restype: restype=1,,,cat
 scp,w1_2,Q66,87,What was your total income from renting and leasing in 2020?,Wie hoch waren die Gesamteinnahmen aus Vermietung und Verpachtung im Jahr 2020?,,"If you don't know the exact amount, please estimate!",Falls Betrag nicht genau bekannt: Bitte schätzen!,,,restype & Q65: (restype=1) & (hrentincyn=1),,,txt
-scp,w1_2,Q66,hrentinc,[... euros in the year 2020,[...] Euro im Jahr 2020,,,,,,restype & Q65: (restype=1) & (hrentincyn=1),,,int
+scp,w1_2,Q66,hrentinc,[...] euros in the year 2020,[...] Euro im Jahr 2020,,,,,,restype & Q65: (restype=1) & (hrentincyn=1),,,int
 scp,w1_2,Q67,hrepaircostyn,Did you have any expenses for maintenance or modernization of the properties you let or leased in the year 2020?,Sind für diese vermieteten oder verpachteten Objekte im Jahr 2020 Kosten für Instandhaltung und Modernisierung entstanden?,12,,,,,restype & Q65: (restype=1) & (hrentincyn=1),,,cat
 scp,w1_2,Q68,89,What were the maintenance and modernisation costs that were incurred in 2020 for these rented or leased properties?,"Wie hoch waren im Jahr 2020 die Kosten für Instandhaltung und Modernisierung, die für diese vermieteten oder verpachteten Objekte entstanden sind?",,"If you don't know the exact amount, please estimate!",Falls Betrag nicht genau bekannt: Bitte schätzen!,,,restype & Q67: (restype=1) & (hrepaircostyn=1),,,txt
 scp,w1_2,Q68,hrepaircost,[...] euros in the year 2020,[...] Euro im Jahr 2020,,,,,,,,,int
@@ -1633,8 +2506,7 @@ scp,w1_2,Q70,hbloan2int,[...] euros in the year 2020,[...] Euro im Jahr 2020,,,,
 scp,w1_2,Q71,hothloan,Are you or is someone in your household currently paying back loans and interest on loans that you took out for large purchases or other expenditures?,"Müssen Sie oder ein anderes Haushaltsmitglied derzeit Rückzahlungen und Zinsen für Kredite leisten, die Sie für Anschaffungen oder sonstige Ausgaben aufgenommen haben?",12,"Please do not include loan, mortgage, or interest payments stated in answer to previous questions.","Nicht gemeint sind hier Tilgung und Zinsen für Hypotheken oder Bauspardarlehen, die Sie vorher schon angegeben haben.",,,restype: restype=1,,,cat
 scp,w1_2,Q72,93,How much do you have to pay per month to repay _these_ loans (including interest)?,"Wie hoch ist der monatliche Betrag, der für die Rückzahlung _dieser_ Kredite (einschließlich Zinsen) verwendet wird?",,"Please do not include loan, mortgage, or interest payments stated in answer to previous questions.
 If you don't know the exact amount: please estimate!","Nicht gemeint sind hier Tilgung und Zinsen für Hypotheken oder Bauspardarlehen, die Sie vorher schon angegeben haben. Falls nicht genau bekannt: Bitte schätzen!",,,restype & Q71: (restype=1) & (hothloan=1),,,txt
-scp,w1_2,Q72,94,Loan repayment (include interest payments),Kredit-Rückzahlung (einschließlich Zinsen):,,,,,,,,,txt
-scp,w1_2,Q72,hothloanint,[...] euros per month,[...] Euro im Monat,,,,,,restype & Q71: (restype=1) & (hothloan=1),,,int
+scp,w1_2,Q72,hothloanint,Loan repayment (include interest payments): [...] euros per month,Kredit-Rückzahlung (einschließlich Zinsen): [...] Euro im Monat,,,,,,restype & Q71: (restype=1) & (hothloan=1),,,int
 scp,w1_2,Q73,96,Which of the following savings or investment securities did you or others in the household own in 2020?,Welche der folgenden Wertanlagen besaßen Sie oder andere Personen im Haushalt im Jahr 2020?,,Please indicate everything that applies.,"Bitte geben Sie alles an, was zutrifft.",,,restype: restype=1,,,txt
 scp,w1_2,Q73,hasset01,Savings account (Sparbuch/Spargirokonto/Tagesgeldkonto),"Sparbuch, Spargirokonto oder Tagesgeldkonto ",,,,,,,,,bin
 scp,w1_2,Q73,hasset02,"Savings plan to build a home (Bausparvertrag), Life insurance","Bausparverträge, Lebensversicherungen",,,,,,,,,bin
@@ -1717,9 +2589,9 @@ scp,w1_2,Q81_2,otherunnamedwphh_check,"Are there any other persons aged 18 and o
 
 Previously recorded:
 
-[Vorname Nr. Schleifendurchlauf], [Geschlecht Nr. Schleifendurchlauf]","Gibt es noch weitere im Haushalt lebende Personen ab 18 Jahren _außer Ihnen selbst_, die Sie noch nicht eingetragen haben?
+[number of loop iteration]. [first name number of loop iteration], [gender number of loop iteration]","Gibt es noch weitere im Haushalt lebende Personen ab 18 Jahren _außer Ihnen selbst_, die Sie noch nicht eingetragen haben?
 
 Bisher erfasst:
 
-[Vorname Nr. Schleifendurchlauf], [Geschlecht Nr. Schleifendurchlauf]",0009,,,,,Q81: otherunnamedwphh=1 & [Nr. Schleifendurchlauf] !=10,,,cat
-scp,w1_2,Q80,hsameaddress,Are you still living at the same address to which we sent your letter?,"Leben Sie noch an derselben Adresse, die wir im Brief an Sie verwendet haben? ",12,,,,,,,,cat
+[Nr. Schleifendurchlauf]. [Vorname Nr. Schleifendurchlauf], [Geschlecht Nr. Schleifendurchlauf]",0009,,,,,Q81: otherunnamedwphh=1 & [Nr. Schleifendurchlauf] !=10,,,cat
+scp,w1_2,Q80,hsameadress,Are you still living at the same address to which we sent your letter?,"Leben Sie noch an derselben Adresse, die wir im Brief an Sie verwendet haben? ",12,,,,,,,,cat
