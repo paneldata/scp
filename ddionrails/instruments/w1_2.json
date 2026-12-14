@@ -117,7 +117,7 @@
             },
             {
               "value": 2,
-              "label": "Other HM",
+              "label": "Other person in HH",
               "label_de": "Weitere Person im HH"
             }
           ],
@@ -3838,7 +3838,7 @@
             },
             {
               "value": 3,
-              "label": "No, he did not complete training or a university degree",
+              "label": "No, she did not complete training or a university degree",
               "label_de": "Nein, keine abgeschlossene Ausbildung"
             }
           ],
@@ -4306,7 +4306,7 @@
             },
             {
               "value": 3,
-              "label": "No, he did not complete training or a university degree",
+              "label": "No, she did not complete training or a university degree",
               "label_de": "Nein, keine abgeschlossene Ausbildung"
             }
           ],
@@ -4925,7 +4925,7 @@
           "answers": [
             {
               "value": 1,
-              "label": "Often",
+              "label": "Never",
               "label_de": "Nie"
             },
             {
@@ -10376,7 +10376,7 @@
         },
         {
           "item": "hrentinc",
-          "text": "[... euros in the year 2020",
+          "text": "[...] euros in the year 2020",
           "text_de": "[...] Euro im Jahr 2020",
           "filter": "restype & Q65: (restype=1) & (hrentincyn=1)",
           "scale": "int",
@@ -10564,20 +10564,12 @@
           "number": ""
         },
         {
-          "item": "94",
-          "text": "Loan repayment (include interest payments)",
-          "text_de": "Kredit-Rückzahlung (einschließlich Zinsen):",
-          "scale": "txt",
-          "sn": 1,
-          "number": ""
-        },
-        {
           "item": "hothloanint",
-          "text": "[...] euros per month",
-          "text_de": "[...] Euro im Monat",
+          "text": "Loan repayment (include interest payments): [...] euros per month",
+          "text_de": "Kredit-Rückzahlung (einschließlich Zinsen): [...] Euro im Monat",
           "filter": "restype & Q71: (restype=1) & (hothloan=1)",
           "scale": "int",
-          "sn": 2,
+          "sn": 1,
           "number": ""
         }
       ],
@@ -11561,13 +11553,13 @@
     "Q81_2": {
       "question": "Q81_2",
       "name": "Q81_2",
-      "label": "Are there any other persons aged 18 and over living in your household _other than yourself_ who you have not yet entered? \n\nPreviously recorded:\n\n[Vorname Nr. Schleifendurchlauf], [Geschlecht Nr. Schleifendurchlauf]",
-      "label_de": "Gibt es noch weitere im Haushalt lebende Personen ab 18 Jahren _außer Ihnen selbst_, die Sie noch nicht eingetragen haben?\n\nBisher erfasst:\n\n[Vorname Nr. Schleifendurchlauf], [Geschlecht Nr. Schleifendurchlauf]",
+      "label": "Are there any other persons aged 18 and over living in your household _other than yourself_ who you have not yet entered? \n\nPreviously recorded:\n\n[number of loop iteration]. [first name number of loop iteration], [gender number of loop iteration]",
+      "label_de": "Gibt es noch weitere im Haushalt lebende Personen ab 18 Jahren _außer Ihnen selbst_, die Sie noch nicht eingetragen haben?\n\nBisher erfasst:\n\n[Nr. Schleifendurchlauf]. [Vorname Nr. Schleifendurchlauf], [Geschlecht Nr. Schleifendurchlauf]",
       "items": [
         {
           "item": "otherunnamedwphh_check",
-          "text": "Are there any other persons aged 18 and over living in your household _other than yourself_ who you have not yet entered? \n\nPreviously recorded:\n\n[Vorname Nr. Schleifendurchlauf], [Geschlecht Nr. Schleifendurchlauf]",
-          "text_de": "Gibt es noch weitere im Haushalt lebende Personen ab 18 Jahren _außer Ihnen selbst_, die Sie noch nicht eingetragen haben?\n\nBisher erfasst:\n\n[Vorname Nr. Schleifendurchlauf], [Geschlecht Nr. Schleifendurchlauf]",
+          "text": "Are there any other persons aged 18 and over living in your household _other than yourself_ who you have not yet entered? \n\nPreviously recorded:\n\n[number of loop iteration]. [first name number of loop iteration], [gender number of loop iteration]",
+          "text_de": "Gibt es noch weitere im Haushalt lebende Personen ab 18 Jahren _außer Ihnen selbst_, die Sie noch nicht eingetragen haben?\n\nBisher erfasst:\n\n[Nr. Schleifendurchlauf]. [Vorname Nr. Schleifendurchlauf], [Geschlecht Nr. Schleifendurchlauf]",
           "filter": "Q81: otherunnamedwphh=1 & [Nr. Schleifendurchlauf] !=10",
           "scale": "cat",
           "answers": [
@@ -11602,7 +11594,7 @@
       "label_de": "Leben Sie noch an derselben Adresse, die wir im Brief an Sie verwendet haben? ",
       "items": [
         {
-          "item": "hsameaddress",
+          "item": "hsameadress",
           "text": "Are you still living at the same address to which we sent your letter?",
           "text_de": "Leben Sie noch an derselben Adresse, die wir im Brief an Sie verwendet haben? ",
           "scale": "cat",
